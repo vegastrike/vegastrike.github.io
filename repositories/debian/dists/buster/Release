@@ -5,22 +5,22 @@ Codename: buster
 Components: main testing
 Architectures: all amd64
 Description: Vega Strike Official Packages for Debian (buster)
-Date: Wed, 25 Nov 2026 22:34:59 UTC
+Date: Tue, 01 Dec 2026 15:06:11 UTC
 MD5Sum:
  72e8be4670283aa9933c7cbf61b2f536 1791 main/binary-amd64/Packages
- 032e5a91184b2e993908096e3a62b4ae 572 main/binary-amd64/Packages.gz
+ 0324bf891d17c343ba40e643e0744e28 572 main/binary-amd64/Packages.gz
  7d9d28fc0ff62b146271e01f29ad5597 3689 main/binary-all/Packages
- e5212446494471971b87288417d21d67 791 main/binary-all/Packages.gz
+ 830e70c2c4c5ccf0aad0d5194047c18f 791 main/binary-all/Packages.gz
  969d6c0c1c123ae9e1a0ebb4fefa6b77 13626 testing/binary-amd64/Packages
- 7063619d000dc3ab8d730284f1e2204d 1741 testing/binary-amd64/Packages.gz
- 2c3d18cc854e5283a5950cdb4d61d4af 21348 testing/binary-all/Packages
- 9b79dd14a52952a7875c40c7f530d329 2647 testing/binary-all/Packages.gz
+ 52326e7fcf6e5dc601500134571466fd 1741 testing/binary-amd64/Packages.gz
+ d1e8675e9d7bc79a8170d392c6779f34 23157 testing/binary-all/Packages
+ b2ea501dda6395bf43cec936deb834e6 2894 testing/binary-all/Packages.gz
 SHA256:
  93a832cadaa538453c3c8f5efa461c4315dc2ed0bce1e00c12ca461e42a4a8e0 1791 main/binary-amd64/Packages
- ed1773aed2f3c08c4e8676b0bd916e4fe44f9d0e4059e0b35fdc4e37bf233fbf 572 main/binary-amd64/Packages.gz
+ f6f179af49ac821ac64db7b0abd07bcc499a74f6fce48292eaa513d2608565e5 572 main/binary-amd64/Packages.gz
  da87989e21f5c1ecc93889ca3d4985bf9f982ca5348ea90bb320fe9078ea68c7 3689 main/binary-all/Packages
- 1d3d7f8102359b3ab87344fd50889252bf3f7626453c2c7e5dd06593c4b12318 791 main/binary-all/Packages.gz
+ 51482d39a1e3b64d4c8533c03e29f0e853399ce5988e9e7d9a3a328a09a8d395 791 main/binary-all/Packages.gz
  6c0fef17a89f5b692a27eca8ae4610cfc9967e13e56aa9062129267e98c5c030 13626 testing/binary-amd64/Packages
- 4fc13c9dad27054b9af673c30159e755cbd65a579b5335d7e87d25862548dcae 1741 testing/binary-amd64/Packages.gz
- 74c0ae95adc8a21f11562204d6181e0870e88eea069fcef3fee585eae552dbf0 21348 testing/binary-all/Packages
- d9e3e3873815d73bc013fd358d3b1cbef1305331dff2bf62bfdf4f2b6c0eae1d 2647 testing/binary-all/Packages.gz
+ 99760890453802a68f47466f881c1c0d8d05e5b9d4440017d9ae32e1d8b77a6f 1741 testing/binary-amd64/Packages.gz
+ 3c89945099c74ab6261ae4608c353f70fe8d583798d68f1988f9ed2fd9fa8433 23157 testing/binary-all/Packages
+ 9e77dafb02a6d981d8a1fd93e7186356f6aed893f2d3000a86c2341ff4bf1c72 2894 testing/binary-all/Packages.gz

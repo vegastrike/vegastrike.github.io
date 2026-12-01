@@ -14674,5 +14674,383 @@
     "release_tag": "v0.1.0",
     "repo_source": "vsu-black-paralysis",
     "prerelease": true
+  },
+  {
+    "component": "assets",
+    "package_name": "pwcu",
+    "provides": [
+      "vs-pwcu-privateer"
+    ],
+    "display_name": "Privateer: Wing Commander Universe Assets",
+    "version": "0.10.0-alpha2",
+    "opengl": "any",
+    "distro": "fedora",
+    "distro_version": "43",
+    "arch": "noarch",
+    "pkg_type": "rpm",
+    "filename": "pwcu_0.10.0-alpha2-fedora-43.rpm",
+    "size": 339217500,
+    "sha256": "6f7b7c49ab3124e052f79fc628df559099e899155516defbb2515b7a3b6569e0",
+    "download_url": "https://github.com/pwcu/privateer_wcu/releases/download/v0.10.0-alpha2/pwcu_0.10.0-alpha2-fedora-43.rpm",
+    "release_tag": "v0.10.0-alpha2",
+    "repo_source": "privateer_wcu",
+    "prerelease": true
+  },
+  {
+    "component": "assets",
+    "package_name": "pwcu",
+    "provides": [
+      "vs-pwcu-privateer"
+    ],
+    "display_name": "Privateer: Wing Commander Universe Assets",
+    "version": "0.10.0-alpha2",
+    "opengl": "any",
+    "distro": "fedora",
+    "distro_version": "44",
+    "arch": "noarch",
+    "pkg_type": "rpm",
+    "filename": "pwcu_0.10.0-alpha2-fedora-44.rpm",
+    "size": 335998262,
+    "sha256": "81884c43fa24db42d65afac6663dac61f4c5d8abc2ab8934c62986c630e5ab45",
+    "download_url": "https://github.com/pwcu/privateer_wcu/releases/download/v0.10.0-alpha2/pwcu_0.10.0-alpha2-fedora-44.rpm",
+    "release_tag": "v0.10.0-alpha2",
+    "repo_source": "privateer_wcu",
+    "prerelease": true
+  },
+  {
+    "component": "assets",
+    "package_name": "pwcu",
+    "provides": [
+      "vs-pwcu-privateer"
+    ],
+    "display_name": "Privateer: Wing Commander Universe Assets",
+    "version": "0.10.0-alpha2",
+    "opengl": "any",
+    "distro": "fedora",
+    "distro_version": "45",
+    "arch": "noarch",
+    "pkg_type": "rpm",
+    "filename": "pwcu_0.10.0-alpha2-fedora-45.rpm",
+    "size": 335998262,
+    "sha256": "cc0fe47ee55fb73427521da9b9356137600b573ec508f607ca0cfe5f9f91593e",
+    "download_url": "https://github.com/pwcu/privateer_wcu/releases/download/v0.10.0-alpha2/pwcu_0.10.0-alpha2-fedora-45.rpm",
+    "release_tag": "v0.10.0-alpha2",
+    "repo_source": "privateer_wcu",
+    "prerelease": true
+  },
+  {
+    "component": "assets",
+    "package_name": "pwcu",
+    "provides": [
+      "vs-pwcu-privateer"
+    ],
+    "display_name": "Privateer: Wing Commander Universe Assets",
+    "version": "0.10.0-alpha2",
+    "opengl": "any",
+    "distro": "opensuse",
+    "distro_version": "16.0",
+    "arch": "noarch",
+    "pkg_type": "rpm",
+    "filename": "pwcu_0.10.0-alpha2-opensuse-leap-16.0.rpm",
+    "size": 339174335,
+    "sha256": "01b626fcc7c344e11b7223d082da6c4826ab8bf14ca8d3c5a16142d3140be32b",
+    "download_url": "https://github.com/pwcu/privateer_wcu/releases/download/v0.10.0-alpha2/pwcu_0.10.0-alpha2-opensuse-leap-16.0.rpm",
+    "release_tag": "v0.10.0-alpha2",
+    "repo_source": "privateer_wcu",
+    "prerelease": true
+  },
+  {
+    "component": "assets",
+    "package_name": "pwcu",
+    "provides": [
+      "vs-pwcu-privateer"
+    ],
+    "display_name": "Privateer: Wing Commander Universe Assets",
+    "version": "0.10.0-alpha2",
+    "opengl": "any",
+    "distro": "rocky",
+    "distro_version": "10.2",
+    "arch": "noarch",
+    "pkg_type": "rpm",
+    "filename": "pwcu_0.10.0-alpha2-rocky-10.2.rpm",
+    "size": 339269998,
+    "sha256": "486ec4e1a5283c2177b07b879d4d5e5853710f45a4f28f369a864362cc41c893",
+    "download_url": "https://github.com/pwcu/privateer_wcu/releases/download/v0.10.0-alpha2/pwcu_0.10.0-alpha2-rocky-10.2.rpm",
+    "release_tag": "v0.10.0-alpha2",
+    "repo_source": "privateer_wcu",
+    "prerelease": true
+  },
+  {
+    "component": "assets",
+    "package_name": "pwcu",
+    "provides": [
+      "vs-pwcu-privateer"
+    ],
+    "display_name": "Privateer: Wing Commander Universe Assets",
+    "version": "0.10.0-alpha2",
+    "opengl": "any",
+    "distro": "debian",
+    "distro_version": "all",
+    "arch": "all",
+    "pkg_type": "deb",
+    "filename": "pwcu_0.10.0-alpha2.deb",
+    "size": 362863120,
+    "sha256": "25dbc71288fa79cce62878de8ccf6b4d8adbba5c74bedd66ebd657b1552af5c2",
+    "download_url": "https://github.com/pwcu/privateer_wcu/releases/download/v0.10.0-alpha2/pwcu_0.10.0-alpha2.deb",
+    "release_tag": "v0.10.0-alpha2",
+    "repo_source": "privateer_wcu",
+    "prerelease": true
+  },
+  {
+    "component": "assets",
+    "package_name": "pwcu",
+    "provides": [
+      "vs-pwcu-privateer"
+    ],
+    "display_name": "Privateer: Wing Commander Universe Assets",
+    "version": "0.10.0-alpha1",
+    "opengl": "any",
+    "distro": "fedora",
+    "distro_version": "43",
+    "arch": "noarch",
+    "pkg_type": "rpm",
+    "filename": "pwcu_0.10.0-alpha1-fedora-43.rpm",
+    "size": 339217500,
+    "sha256": "3e49af463ad02428a4f14404a34f7ba340f7e83a1d26a9276d5a348a569488a4",
+    "download_url": "https://github.com/pwcu/privateer_wcu/releases/download/v0.10.0-alpha1/pwcu_0.10.0-alpha1-fedora-43.rpm",
+    "release_tag": "v0.10.0-alpha1",
+    "repo_source": "privateer_wcu",
+    "prerelease": true
+  },
+  {
+    "component": "assets",
+    "package_name": "pwcu",
+    "provides": [
+      "vs-pwcu-privateer"
+    ],
+    "display_name": "Privateer: Wing Commander Universe Assets",
+    "version": "0.10.0-alpha1",
+    "opengl": "any",
+    "distro": "fedora",
+    "distro_version": "44",
+    "arch": "noarch",
+    "pkg_type": "rpm",
+    "filename": "pwcu_0.10.0-alpha1-fedora-44.rpm",
+    "size": 335998262,
+    "sha256": "fc184b56f58f926d28e0fd5721675161dd6a67ed2cdacb0f01763cfe47f8c8f9",
+    "download_url": "https://github.com/pwcu/privateer_wcu/releases/download/v0.10.0-alpha1/pwcu_0.10.0-alpha1-fedora-44.rpm",
+    "release_tag": "v0.10.0-alpha1",
+    "repo_source": "privateer_wcu",
+    "prerelease": true
+  },
+  {
+    "component": "assets",
+    "package_name": "pwcu",
+    "provides": [
+      "vs-pwcu-privateer"
+    ],
+    "display_name": "Privateer: Wing Commander Universe Assets",
+    "version": "0.10.0-alpha1",
+    "opengl": "any",
+    "distro": "fedora",
+    "distro_version": "45",
+    "arch": "noarch",
+    "pkg_type": "rpm",
+    "filename": "pwcu_0.10.0-alpha1-fedora-45.rpm",
+    "size": 335998262,
+    "sha256": "4b7bc2f7ee0b7d39f404c66f8b150def172c870fb309f3e0b557f9456115dc4e",
+    "download_url": "https://github.com/pwcu/privateer_wcu/releases/download/v0.10.0-alpha1/pwcu_0.10.0-alpha1-fedora-45.rpm",
+    "release_tag": "v0.10.0-alpha1",
+    "repo_source": "privateer_wcu",
+    "prerelease": true
+  },
+  {
+    "component": "assets",
+    "package_name": "pwcu",
+    "provides": [
+      "vs-pwcu-privateer"
+    ],
+    "display_name": "Privateer: Wing Commander Universe Assets",
+    "version": "0.10.0-alpha1",
+    "opengl": "any",
+    "distro": "opensuse",
+    "distro_version": "16.0",
+    "arch": "noarch",
+    "pkg_type": "rpm",
+    "filename": "pwcu_0.10.0-alpha1-opensuse-leap-16.0.rpm",
+    "size": 339173778,
+    "sha256": "98784de1f78065390715dbb5c25f392222ac1fb0ed335030afaec2bba3f29758",
+    "download_url": "https://github.com/pwcu/privateer_wcu/releases/download/v0.10.0-alpha1/pwcu_0.10.0-alpha1-opensuse-leap-16.0.rpm",
+    "release_tag": "v0.10.0-alpha1",
+    "repo_source": "privateer_wcu",
+    "prerelease": true
+  },
+  {
+    "component": "assets",
+    "package_name": "pwcu",
+    "provides": [
+      "vs-pwcu-privateer"
+    ],
+    "display_name": "Privateer: Wing Commander Universe Assets",
+    "version": "0.10.0-alpha1",
+    "opengl": "any",
+    "distro": "rocky",
+    "distro_version": "10.2",
+    "arch": "noarch",
+    "pkg_type": "rpm",
+    "filename": "pwcu_0.10.0-alpha1-rocky-10.2.rpm",
+    "size": 339269998,
+    "sha256": "1276e46704c1d24f03c5c0ed2febc288ee1726a01d18ee16d34bf519b4caa73b",
+    "download_url": "https://github.com/pwcu/privateer_wcu/releases/download/v0.10.0-alpha1/pwcu_0.10.0-alpha1-rocky-10.2.rpm",
+    "release_tag": "v0.10.0-alpha1",
+    "repo_source": "privateer_wcu",
+    "prerelease": true
+  },
+  {
+    "component": "assets",
+    "package_name": "pwcu",
+    "provides": [
+      "vs-pwcu-privateer"
+    ],
+    "display_name": "Privateer: Wing Commander Universe Assets",
+    "version": "0.10.0-alpha1",
+    "opengl": "any",
+    "distro": "debian",
+    "distro_version": "all",
+    "arch": "all",
+    "pkg_type": "deb",
+    "filename": "pwcu_0.10.0-alpha1.deb",
+    "size": 362863120,
+    "sha256": "0e91cdbe40ad87571b49d22d111c0c3edbbe9b8c9fc180debbd0eaf1f43fd133",
+    "download_url": "https://github.com/pwcu/privateer_wcu/releases/download/v0.10.0-alpha1/pwcu_0.10.0-alpha1.deb",
+    "release_tag": "v0.10.0-alpha1",
+    "repo_source": "privateer_wcu",
+    "prerelease": true
+  },
+  {
+    "component": "assets",
+    "package_name": "pwcu",
+    "provides": [
+      "vs-pwcu-privateer"
+    ],
+    "display_name": "Privateer: Wing Commander Universe Assets",
+    "version": "0.8.1",
+    "opengl": "any",
+    "distro": "fedora",
+    "distro_version": "43",
+    "arch": "noarch",
+    "pkg_type": "rpm",
+    "filename": "pwcu_0.8.1-fedora-43.rpm",
+    "size": 338268808,
+    "sha256": "6f40f1676044b24846da7719ee09119365cbd10fd24666567ee3e317579e9341",
+    "download_url": "https://github.com/pwcu/privateer_wcu/releases/download/v0.8.1/pwcu_0.8.1-fedora-43.rpm",
+    "release_tag": "v0.8.1",
+    "repo_source": "privateer_wcu",
+    "prerelease": true
+  },
+  {
+    "component": "assets",
+    "package_name": "pwcu",
+    "provides": [
+      "vs-pwcu-privateer"
+    ],
+    "display_name": "Privateer: Wing Commander Universe Assets",
+    "version": "0.8.1",
+    "opengl": "any",
+    "distro": "fedora",
+    "distro_version": "44",
+    "arch": "noarch",
+    "pkg_type": "rpm",
+    "filename": "pwcu_0.8.1-fedora-44.rpm",
+    "size": 335600934,
+    "sha256": "c378208a7acae7ef2edfa9bc43719cd86d9a3d2368a0eac2f9678defc5f1f48e",
+    "download_url": "https://github.com/pwcu/privateer_wcu/releases/download/v0.8.1/pwcu_0.8.1-fedora-44.rpm",
+    "release_tag": "v0.8.1",
+    "repo_source": "privateer_wcu",
+    "prerelease": true
+  },
+  {
+    "component": "assets",
+    "package_name": "pwcu",
+    "provides": [
+      "vs-pwcu-privateer"
+    ],
+    "display_name": "Privateer: Wing Commander Universe Assets",
+    "version": "0.8.1",
+    "opengl": "any",
+    "distro": "fedora",
+    "distro_version": "45",
+    "arch": "noarch",
+    "pkg_type": "rpm",
+    "filename": "pwcu_0.8.1-fedora-45.rpm",
+    "size": 335600934,
+    "sha256": "ff8024693c26b45d8fd95a00d6dda337f39405104490a319f5678263492ec0b2",
+    "download_url": "https://github.com/pwcu/privateer_wcu/releases/download/v0.8.1/pwcu_0.8.1-fedora-45.rpm",
+    "release_tag": "v0.8.1",
+    "repo_source": "privateer_wcu",
+    "prerelease": true
+  },
+  {
+    "component": "assets",
+    "package_name": "pwcu",
+    "provides": [
+      "vs-pwcu-privateer"
+    ],
+    "display_name": "Privateer: Wing Commander Universe Assets",
+    "version": "0.8.1",
+    "opengl": "any",
+    "distro": "opensuse",
+    "distro_version": "16.0",
+    "arch": "noarch",
+    "pkg_type": "rpm",
+    "filename": "pwcu_0.8.1-opensuse-leap-16.0.rpm",
+    "size": 338236945,
+    "sha256": "b20d866d56342b8f76aab6fe019bb5f31b3dc2c1a983ecb55c898eeb158e708a",
+    "download_url": "https://github.com/pwcu/privateer_wcu/releases/download/v0.8.1/pwcu_0.8.1-opensuse-leap-16.0.rpm",
+    "release_tag": "v0.8.1",
+    "repo_source": "privateer_wcu",
+    "prerelease": true
+  },
+  {
+    "component": "assets",
+    "package_name": "pwcu",
+    "provides": [
+      "vs-pwcu-privateer"
+    ],
+    "display_name": "Privateer: Wing Commander Universe Assets",
+    "version": "0.8.1",
+    "opengl": "any",
+    "distro": "rocky",
+    "distro_version": "10.2",
+    "arch": "noarch",
+    "pkg_type": "rpm",
+    "filename": "pwcu_0.8.1-rocky-10.2.rpm",
+    "size": 338263139,
+    "sha256": "6bccc1746bfa91e88621ed797ded8717d91c597e9ce98ac2ae83b4731f082bd8",
+    "download_url": "https://github.com/pwcu/privateer_wcu/releases/download/v0.8.1/pwcu_0.8.1-rocky-10.2.rpm",
+    "release_tag": "v0.8.1",
+    "repo_source": "privateer_wcu",
+    "prerelease": true
+  },
+  {
+    "component": "assets",
+    "package_name": "pwcu",
+    "provides": [
+      "vs-pwcu-privateer"
+    ],
+    "display_name": "Privateer: Wing Commander Universe Assets",
+    "version": "0.8.1",
+    "opengl": "any",
+    "distro": "debian",
+    "distro_version": "all",
+    "arch": "all",
+    "pkg_type": "deb",
+    "filename": "pwcu_0.8.1.deb",
+    "size": 362245138,
+    "sha256": "92f4e6be4ca57b1d19c2ce0fef84c441214de61434fc2b27462ef9826dea22fc",
+    "download_url": "https://github.com/pwcu/privateer_wcu/releases/download/v0.8.1/pwcu_0.8.1.deb",
+    "release_tag": "v0.8.1",
+    "repo_source": "privateer_wcu",
+    "prerelease": true
   }
 ]

@@ -5,22 +5,22 @@ Codename: noble
 Components: main testing
 Architectures: all amd64
 Description: Vega Strike Official Packages for Ubuntu (noble)
-Date: Wed, 25 Nov 2026 22:34:59 UTC
+Date: Tue, 01 Dec 2026 15:06:11 UTC
 MD5Sum:
  bd1d9bd807175ad919d9809aaa4315af 1187 main/binary-amd64/Packages
- c7c6952bd05b73391e47301fb9afe758 502 main/binary-amd64/Packages.gz
+ a0fe1b77da0f59dbac88ebc11e7ed12a 502 main/binary-amd64/Packages.gz
  7d9d28fc0ff62b146271e01f29ad5597 3689 main/binary-all/Packages
- e5212446494471971b87288417d21d67 791 main/binary-all/Packages.gz
+ 830e70c2c4c5ccf0aad0d5194047c18f 791 main/binary-all/Packages.gz
  87018de357067511b47163d831cc8eea 8619 testing/binary-amd64/Packages
- 87a6ef0e0ebd0e81955c4cf7fc5b13fb 1254 testing/binary-amd64/Packages.gz
- 2c3d18cc854e5283a5950cdb4d61d4af 21348 testing/binary-all/Packages
- 9b79dd14a52952a7875c40c7f530d329 2647 testing/binary-all/Packages.gz
+ 0b44a06e7cdd63551ccaff38535c16f5 1254 testing/binary-amd64/Packages.gz
+ d1e8675e9d7bc79a8170d392c6779f34 23157 testing/binary-all/Packages
+ b2ea501dda6395bf43cec936deb834e6 2894 testing/binary-all/Packages.gz
 SHA256:
  2c39c7741c6672bef438f9af3c1aa03a0e8d18bcf6f878d2c7d34d8a782ecb35 1187 main/binary-amd64/Packages
- 99742ca6c71fd1e72993c530ab6d2073a0b433cf07eb532d730837e575ef6264 502 main/binary-amd64/Packages.gz
+ 6fc4ecd9e9b9219bfe9cef8ccd4837491395e51f11c32dc92da2dc777ec84da0 502 main/binary-amd64/Packages.gz
  da87989e21f5c1ecc93889ca3d4985bf9f982ca5348ea90bb320fe9078ea68c7 3689 main/binary-all/Packages
- 1d3d7f8102359b3ab87344fd50889252bf3f7626453c2c7e5dd06593c4b12318 791 main/binary-all/Packages.gz
+ 51482d39a1e3b64d4c8533c03e29f0e853399ce5988e9e7d9a3a328a09a8d395 791 main/binary-all/Packages.gz
  14f3487d20868c7a4c4fdf3678b61d6608317c042afd4995f24711d4035e4a13 8619 testing/binary-amd64/Packages
- 688fff6ce8de6787c81f8def5e5b2e93a44b0d2b97faa63dab02ae3dbbab4a3e 1254 testing/binary-amd64/Packages.gz
- 74c0ae95adc8a21f11562204d6181e0870e88eea069fcef3fee585eae552dbf0 21348 testing/binary-all/Packages
- d9e3e3873815d73bc013fd358d3b1cbef1305331dff2bf62bfdf4f2b6c0eae1d 2647 testing/binary-all/Packages.gz
+ 92a846f3fe45bfe6508051c7b454f42c2eee3b5e67e79e0d7f1416f45a436059 1254 testing/binary-amd64/Packages.gz
+ 3c89945099c74ab6261ae4608c353f70fe8d583798d68f1988f9ed2fd9fa8433 23157 testing/binary-all/Packages
+ 9e77dafb02a6d981d8a1fd93e7186356f6aed893f2d3000a86c2341ff4bf1c72 2894 testing/binary-all/Packages.gz
