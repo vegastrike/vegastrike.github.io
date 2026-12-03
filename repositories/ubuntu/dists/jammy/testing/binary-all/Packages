@@ -541,3 +541,51 @@ Homepage: https://www.vega-strike.org
 Description: VSU: Black Paralysis Assets
  Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
  fight, and explore in a vast universe.
+
+Package: pwcu
+Version: 0.10.0~alpha2-1
+Architecture: all
+Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
+Installed-Size: 354358
+Filename: https://github.com/pwcu/privateer_wcu/releases/download/v0.10.0-alpha2/pwcu_0.10.0-alpha2.deb
+Size: 362863120
+SHA256: 25dbc71288fa79cce62878de8ccf6b4d8adbba5c74bedd66ebd657b1552af5c2
+Section: games
+Priority: optional
+Provides: vs-pwcu-privateer
+Homepage: https://www.vega-strike.org
+Description: Privateer: Wing Commander Universe Assets
+ Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
+ fight, and explore in a vast universe.
+
+Package: pwcu
+Version: 0.10.0~alpha1-1
+Architecture: all
+Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
+Installed-Size: 354358
+Filename: https://github.com/pwcu/privateer_wcu/releases/download/v0.10.0-alpha1/pwcu_0.10.0-alpha1.deb
+Size: 362863120
+SHA256: 0e91cdbe40ad87571b49d22d111c0c3edbbe9b8c9fc180debbd0eaf1f43fd133
+Section: games
+Priority: optional
+Provides: vs-pwcu-privateer
+Homepage: https://www.vega-strike.org
+Description: Privateer: Wing Commander Universe Assets
+ Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
+ fight, and explore in a vast universe.
+
+Package: pwcu
+Version: 0.8.1-1
+Architecture: all
+Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
+Installed-Size: 353755
+Filename: https://github.com/pwcu/privateer_wcu/releases/download/v0.8.1/pwcu_0.8.1.deb
+Size: 362245138
+SHA256: 92f4e6be4ca57b1d19c2ce0fef84c441214de61434fc2b27462ef9826dea22fc
+Section: games
+Priority: optional
+Provides: vs-pwcu-privateer
+Homepage: https://www.vega-strike.org
+Description: Privateer: Wing Commander Universe Assets
+ Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
+ fight, and explore in a vast universe.

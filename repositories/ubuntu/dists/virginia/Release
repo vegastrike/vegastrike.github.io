@@ -5,22 +5,22 @@ Codename: virginia
 Components: main testing
 Architectures: all amd64
 Description: Vega Strike Official Packages for Ubuntu (virginia)
-Date: Wed, 25 Nov 2026 22:34:59 UTC
+Date: Tue, 01 Dec 2026 15:06:11 UTC
 MD5Sum:
  1f4f3b2a8c634e9f5268199530b1b413 1199 main/binary-amd64/Packages
- 1874981b9999787d250988b6f8443b27 507 main/binary-amd64/Packages.gz
+ 7d6f6136256e86921e8ca72b613cbb0e 507 main/binary-amd64/Packages.gz
  7d9d28fc0ff62b146271e01f29ad5597 3689 main/binary-all/Packages
- e5212446494471971b87288417d21d67 791 main/binary-all/Packages.gz
+ 830e70c2c4c5ccf0aad0d5194047c18f 791 main/binary-all/Packages.gz
  d95c4f1a9033e02b236e708402ccc2af 6827 testing/binary-amd64/Packages
- b3e0e330ae839ee33307c0eb1e2f5246 1062 testing/binary-amd64/Packages.gz
- 2c3d18cc854e5283a5950cdb4d61d4af 21348 testing/binary-all/Packages
- 9b79dd14a52952a7875c40c7f530d329 2647 testing/binary-all/Packages.gz
+ aaf72e63b43cc069c90a2627e3b3aa0c 1062 testing/binary-amd64/Packages.gz
+ d1e8675e9d7bc79a8170d392c6779f34 23157 testing/binary-all/Packages
+ b2ea501dda6395bf43cec936deb834e6 2894 testing/binary-all/Packages.gz
 SHA256:
  ecc6a496fe935a5b018c6b85d95fbb5053b3424115f1a93229bea12d35e30fee 1199 main/binary-amd64/Packages
- 0a1295db6a4675956d6d4bbaec3e8c56b22343ccdb944133baec41d1ac982848 507 main/binary-amd64/Packages.gz
+ d6951067cf4dde7bf801816f23e77066fa598c46ee6cd0859196f6139ed85aea 507 main/binary-amd64/Packages.gz
  da87989e21f5c1ecc93889ca3d4985bf9f982ca5348ea90bb320fe9078ea68c7 3689 main/binary-all/Packages
- 1d3d7f8102359b3ab87344fd50889252bf3f7626453c2c7e5dd06593c4b12318 791 main/binary-all/Packages.gz
+ 51482d39a1e3b64d4c8533c03e29f0e853399ce5988e9e7d9a3a328a09a8d395 791 main/binary-all/Packages.gz
  7c6064f017775290f6a9e37573b38effc187640b85872b0522aa5c2cd36f5845 6827 testing/binary-amd64/Packages
- 82679cb481d7a5be381e6e20d471af797579af80484fc0f9bdceabf8e56572ff 1062 testing/binary-amd64/Packages.gz
- 74c0ae95adc8a21f11562204d6181e0870e88eea069fcef3fee585eae552dbf0 21348 testing/binary-all/Packages
- d9e3e3873815d73bc013fd358d3b1cbef1305331dff2bf62bfdf4f2b6c0eae1d 2647 testing/binary-all/Packages.gz
+ da16da19768ffc51ae5c22e69bbf5364fc2474045a79fcb27e33727dba4e10d7 1062 testing/binary-amd64/Packages.gz
+ 3c89945099c74ab6261ae4608c353f70fe8d583798d68f1988f9ed2fd9fa8433 23157 testing/binary-all/Packages
+ 9e77dafb02a6d981d8a1fd93e7186356f6aed893f2d3000a86c2341ff4bf1c72 2894 testing/binary-all/Packages.gz
