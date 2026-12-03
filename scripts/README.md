@@ -36,7 +36,7 @@ python3 scripts/generate_repositories.py --build
 
 ### Automated Updates
 
-The GitHub Actions workflow `.github/workflows/update_repositories.yml` runs weekly and can also be triggered manually via `workflow_dispatch` to keep repository metadata in sync with new Vega Strike releases.
+The GitHub Actions workflow `.github/workflows/update_repositories.yml` runs weekly and can also be triggered manually via `workflow_dispatch` to open a Pull Request whenever new Vega Strike releases or checksum cache updates are detected (with an optional `force_rebuild` input for manual runs).
 
 ### Checksums Cache (`_data/checksums_cache.json`)
 
