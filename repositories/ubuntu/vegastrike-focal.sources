@@ -1,0 +1,5 @@
+Types: deb
+URIs: https://www.vega-strike.org/repositories/ubuntu
+Suites: focal
+Components: main
+Trusted: yes

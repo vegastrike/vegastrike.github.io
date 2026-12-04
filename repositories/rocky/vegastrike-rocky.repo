@@ -2,6 +2,7 @@
 name=Vega Strike - Rocky Linux $releasever - $basearch
 baseurl=https://www.vega-strike.org/repositories/rocky/$releasever/$basearch/
 enabled=1
+skip_if_unavailable=1
 gpgcheck=0
 repo_gpgcheck=0
 metadata_expire=1d
@@ -10,6 +11,7 @@ metadata_expire=1d
 name=Vega Strike Testing (Alphas & Betas) - Rocky Linux $releasever - $basearch
 baseurl=https://www.vega-strike.org/repositories/rocky-testing/$releasever/$basearch/
 enabled=0
+skip_if_unavailable=1
 gpgcheck=0
 repo_gpgcheck=0
 metadata_expire=1d

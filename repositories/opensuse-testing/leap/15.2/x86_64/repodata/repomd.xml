@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <repomd xmlns="http://linux.duke.edu/metadata/repo" xmlns:rpm="http://linux.duke.edu/metadata/rpm">
   <data type="primary">
-    <checksum type="sha256">c5ad2fe9f14c1eac85172a09041f2091f7842bbe8a6b42c63ed9fd427c9a5d80</checksum>
-    <open-checksum type="sha256">a88f361f1bbdee88d4e4e2ae63facbc1f6066cd0bacb665bbe1c7e00c9d1ac03</open-checksum>
+    <checksum type="sha256">8201b2fcc08db5571e843e61b1820e09000c79d5e987799825c15ce21ed5e890</checksum>
+    <open-checksum type="sha256">9b089617fedb5c89990ad5e525a976c5567e820567378ebc5f621c03451ab58f</open-checksum>
     <location href="repodata/primary.xml.gz"/>
-    <timestamp>1796137571</timestamp>
-    <size>2151</size>
-    <open-size>20461</open-size>
+    <timestamp>1796417033</timestamp>
+    <size>1659</size>
+    <open-size>10567</open-size>
   </data>
 </repomd>

@@ -31,12 +31,12 @@ jobs:
         id: fetch
         run: |
           python3 scripts/generate_repositories.py --fetch
-          if git diff --quiet -- _data/repositories.json _data/checksums_cache.json; then
+          if git diff --quiet -- _data/repositories.json _data/checksums_cache.json _data/package_metadata_cache.json; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
-            echo "No changes detected in release metadata or checksums cache."
+            echo "No changes detected in release metadata or caches."
           else
             echo "changed=true" >> "$GITHUB_OUTPUT"
-            echo "Release metadata or checksums cache updated."
+            echo "Release metadata or caches updated."
           fi
 
       - name: Build Linux Repositories
@@ -65,4 +65,5 @@ jobs:
           add-paths: |
             _data/repositories.json
             _data/checksums_cache.json
+            _data/package_metadata_cache.json
             repositories/

@@ -103,7 +103,7 @@
       <p><a href="/" class="site-nav">&larr; Back to Vega Strike Home</a> | <a href="/install/" class="site-nav">Installation Guide</a></p>
       <h1>Vega Strike Linux Repositories</h1>
       <p class="lead" style="color: #8b949e;">Official static repositories for Fedora, openSUSE, Rocky Linux / RHEL, Debian, and Ubuntu.</p>
-      <small style="color: #6e7681;">Updated: December 01, 2026 &bull; Packages served directly from GitHub Releases CDN</small>
+      <small style="color: #6e7681;">Updated: December 04, 2026 &bull; Packages served directly from GitHub Releases CDN</small>
     </div>
   </div>
 
@@ -141,8 +141,8 @@
         <h3>Fedora (DNF / RPM)</h3>
         
         <h4>1. Add the Repository File</h4>
-        <pre class="code-block"><code>sudo dnf config-manager --add-repo https://www.vega-strike.org/repositories/fedora/vegastrike-fedora.repo</code></pre>
-        <p><small>Or download: <a href="/repositories/fedora/vegastrike-fedora.repo" download class="site-nav">Download vegastrike-fedora.repo</a></small></p>
+        <pre class="code-block"><code>sudo curl -sSL https://www.vega-strike.org/repositories/fedora/vegastrike-fedora.repo -o /etc/yum.repos.d/vegastrike-fedora.repo</code></pre>
+        <p><small>Or with DNF5: <code>sudo dnf config-manager addrepo --from-repofile=https://www.vega-strike.org/repositories/fedora/vegastrike-fedora.repo</code> &bull; <a href="/repositories/fedora/vegastrike-fedora.repo" download class="site-nav">Download vegastrike-fedora.repo</a></small></p>
 
         <div class="channel-box channel-stable">
           <h4 class="channel-title" style="color: #56d364;">Stable Channel (Default)</h4>
@@ -162,7 +162,7 @@ sudo dnf install --enablerepo=vegastrike-testing vegastrike vsu-black-paralysis
 
 # Install Privateer: Wing Commander Universe (PWCU)
 sudo dnf install --enablerepo=vegastrike-testing vegastrike pwcu</code></pre>
-          <p><small>To permanently enable testing: <code>sudo dnf config-manager --set-enabled vegastrike-testing</code></small></p>
+          <p><small>To permanently enable testing (DNF5): <code>sudo dnf config-manager setopt vegastrike-testing.enabled=1</code></small></p>
         </div>
       </div>
 
@@ -196,8 +196,9 @@ sudo zypper install --from vegastrike-testing vegastrike pwcu</code></pre>
       <div role="tabpanel" class="tab-pane" id="rocky">
         <h3>Rocky Linux / RHEL / CentOS Stream (DNF)</h3>
 
-        <h4>1. Add the Repository</h4>
-        <pre class="code-block"><code>sudo dnf config-manager --add-repo https://www.vega-strike.org/repositories/rocky/vegastrike-rocky.repo</code></pre>
+        <h4>1. Enable EPEL &amp; Add the Repository</h4>
+        <pre class="code-block"><code>sudo dnf install epel-release
+sudo curl -sSL https://www.vega-strike.org/repositories/rocky/vegastrike-rocky.repo -o /etc/yum.repos.d/vegastrike-rocky.repo</code></pre>
 
         <div class="channel-box channel-stable">
           <h4 class="channel-title" style="color: #56d364;">Stable Channel (Default)</h4>
@@ -223,8 +224,9 @@ sudo dnf install --enablerepo=vegastrike-testing vegastrike pwcu</code></pre>
 
         <div class="channel-box channel-stable">
           <h4 class="channel-title" style="color: #56d364;">Stable Channel (Default)</h4>
-          <p>Configures the repository for stable releases (component <code>main</code>):</p>
-          <pre class="code-block"><code>sudo curl -sSL https://www.vega-strike.org/repositories/debian/vegastrike.sources -o /etc/apt/sources.list.d/vegastrike.sources
+          <p>Configures the repository for your Debian suite (component <code>main</code>):</p>
+          <pre class="code-block"><code>. /etc/os-release
+sudo curl -sSL "https://www.vega-strike.org/repositories/debian/vegastrike-${VERSION_CODENAME}.sources" -o /etc/apt/sources.list.d/vegastrike.sources
 sudo apt update
 sudo apt install vegastrike vegastrike-upon-the-coldest-sea</code></pre>
         </div>
@@ -232,7 +234,8 @@ sudo apt install vegastrike vegastrike-upon-the-coldest-sea</code></pre>
         <div class="channel-box channel-testing">
           <h4 class="channel-title" style="color: #e3b341;">Testing Channel (Alphas &amp; Betas: 0.10.x, 0.11.x, Black Paralysis, PWCU)</h4>
           <p>To enable preview testing builds (component <code>testing</code>):</p>
-          <pre class="code-block"><code>echo "deb [trusted=yes] https://www.vega-strike.org/repositories/debian $(lsb_release -cs) testing" | sudo tee /etc/apt/sources.list.d/vegastrike-testing.list
+          <pre class="code-block"><code>. /etc/os-release
+echo "deb [trusted=yes] https://www.vega-strike.org/repositories/debian ${VERSION_CODENAME} testing" | sudo tee /etc/apt/sources.list.d/vegastrike-testing.list
 sudo apt update
 
 # Install Upon the Coldest Sea, Black Paralysis, or PWCU:
@@ -248,14 +251,16 @@ sudo apt install vegastrike pwcu</code></pre>
 
         <div class="channel-box channel-stable">
           <h4 class="channel-title" style="color: #56d364;">Stable Channel (Default)</h4>
-          <pre class="code-block"><code>sudo curl -sSL https://www.vega-strike.org/repositories/ubuntu/vegastrike.sources -o /etc/apt/sources.list.d/vegastrike.sources
+          <pre class="code-block"><code>. /etc/os-release
+sudo curl -sSL "https://www.vega-strike.org/repositories/ubuntu/vegastrike-${VERSION_CODENAME}.sources" -o /etc/apt/sources.list.d/vegastrike.sources
 sudo apt update
 sudo apt install vegastrike vegastrike-upon-the-coldest-sea</code></pre>
         </div>
 
         <div class="channel-box channel-testing">
           <h4 class="channel-title" style="color: #e3b341;">Testing Channel (Alphas &amp; Betas: 0.10.x, 0.11.x, Black Paralysis, PWCU)</h4>
-          <pre class="code-block"><code>echo "deb [trusted=yes] https://www.vega-strike.org/repositories/ubuntu $(lsb_release -cs) testing" | sudo tee /etc/apt/sources.list.d/vegastrike-testing.list
+          <pre class="code-block"><code>. /etc/os-release
+echo "deb [trusted=yes] https://www.vega-strike.org/repositories/ubuntu ${VERSION_CODENAME} testing" | sudo tee /etc/apt/sources.list.d/vegastrike-testing.list
 sudo apt update
 
 # Install Upon the Coldest Sea, Black Paralysis, or PWCU:
