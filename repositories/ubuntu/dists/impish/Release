@@ -3,24 +3,16 @@ Label: Vega Strike Ubuntu Repository
 Suite: impish
 Codename: impish
 Components: main testing
-Architectures: all amd64
+Architectures: amd64
 Description: Vega Strike Official Packages for Ubuntu (impish)
-Date: Tue, 01 Dec 2026 15:06:11 UTC
+Date: Fri, 04 Dec 2026 20:43:53 UTC
 MD5Sum:
- 7ea8aeb6c95bc0d9ed27374b6efc00e7 1198 main/binary-amd64/Packages
- f17c791757e68865a633302e6055b7e5 499 main/binary-amd64/Packages.gz
- 7d9d28fc0ff62b146271e01f29ad5597 3689 main/binary-all/Packages
- 830e70c2c4c5ccf0aad0d5194047c18f 791 main/binary-all/Packages.gz
- 6909737c7dcdb7df40a54c61060b0bb5 6886 testing/binary-amd64/Packages
- 31a5f80b4c81599690c5d9368df56a13 1066 testing/binary-amd64/Packages.gz
- d1e8675e9d7bc79a8170d392c6779f34 23157 testing/binary-all/Packages
- b2ea501dda6395bf43cec936deb834e6 2894 testing/binary-all/Packages.gz
+ ba67b2d26c3a5542bd0c67da29b04195 6058 main/binary-amd64/Packages
+ 72621bc6e7085584645fc28c3d4f6ba1 1576 main/binary-amd64/Packages.gz
+ ad3e29a76a5f5bbcf203b191c504f435 23538 testing/binary-amd64/Packages
+ 00c55bd7436695e8ad024da2a5ef3afe 2803 testing/binary-amd64/Packages.gz
 SHA256:
- 55f873192afdc63402ab2df7f433c6da584810a092ce9cce464f8ea95b7ef01f 1198 main/binary-amd64/Packages
- f17ffa06be55fccb7924f2de1855db6e00208ff257388bffc3c9e95c18ec9b58 499 main/binary-amd64/Packages.gz
- da87989e21f5c1ecc93889ca3d4985bf9f982ca5348ea90bb320fe9078ea68c7 3689 main/binary-all/Packages
- 51482d39a1e3b64d4c8533c03e29f0e853399ce5988e9e7d9a3a328a09a8d395 791 main/binary-all/Packages.gz
- b6da7d3c830654076ed0646113dc9b4c207419a6feebd18abf5b6e1bccf51bb4 6886 testing/binary-amd64/Packages
- 6eeb12cbcd5ec2a4b0b42355ca77009959308bade45c6745c4026abb198c3464 1066 testing/binary-amd64/Packages.gz
- 3c89945099c74ab6261ae4608c353f70fe8d583798d68f1988f9ed2fd9fa8433 23157 testing/binary-all/Packages
- 9e77dafb02a6d981d8a1fd93e7186356f6aed893f2d3000a86c2341ff4bf1c72 2894 testing/binary-all/Packages.gz
+ 622b85291fff9d731a7f49852db936570b0474cc52bc36ae815dc9f855b92a24 6058 main/binary-amd64/Packages
+ a9fc0406125f11342bce7c7421a4614b0575f3e0283ff70be6b8cbb9a35fb790 1576 main/binary-amd64/Packages.gz
+ f8cfdbbd13e48f382cb3ac0a1274b62264c32abc82401a98d18c82216bd38a3f 23538 testing/binary-amd64/Packages
+ 4cfe8996be5e7797f098230c000504b583f24947b6aed97654fb47b1d5c9cba9 2803 testing/binary-amd64/Packages.gz

@@ -3,24 +3,16 @@ Label: Vega Strike Ubuntu Repository
 Suite: xenial
 Codename: xenial
 Components: main testing
-Architectures: all amd64
+Architectures: amd64
 Description: Vega Strike Official Packages for Ubuntu (xenial)
-Date: Tue, 01 Dec 2026 15:06:11 UTC
+Date: Fri, 04 Dec 2026 20:43:53 UTC
 MD5Sum:
- 8ba379c5b0c05016cd68ba09e6a89edd 1776 main/binary-amd64/Packages
- 292ec95f3db8e6aa908c7d698d1da16c 564 main/binary-amd64/Packages.gz
- 7d9d28fc0ff62b146271e01f29ad5597 3689 main/binary-all/Packages
- 830e70c2c4c5ccf0aad0d5194047c18f 791 main/binary-all/Packages.gz
- d072933ed0b1eca03e89708d24b7ede8 11634 testing/binary-amd64/Packages
- 7d1d8eac0d27afad88b5425e89d50a77 1490 testing/binary-amd64/Packages.gz
- d1e8675e9d7bc79a8170d392c6779f34 23157 testing/binary-all/Packages
- b2ea501dda6395bf43cec936deb834e6 2894 testing/binary-all/Packages.gz
+ 90119e5158533091e5fd6e9fc7584dca 5571 main/binary-amd64/Packages
+ 2896bc29c0c1e2c64e38a7aa3b8c8c91 1139 main/binary-amd64/Packages.gz
+ f380dd79ee685036ecb7843e5e1fca50 12023 testing/binary-amd64/Packages
+ a8423ee387837b3d0e2f9612d3a849f9 1925 testing/binary-amd64/Packages.gz
 SHA256:
- 9564121395bdcf113206d1b34fa3d56f9ba9aaa5d928a8cb628fc916ac89be8a 1776 main/binary-amd64/Packages
- 931087fb07a3ae08f0032865237da9e7483e08ca6bde51b95f01799b8eb42788 564 main/binary-amd64/Packages.gz
- da87989e21f5c1ecc93889ca3d4985bf9f982ca5348ea90bb320fe9078ea68c7 3689 main/binary-all/Packages
- 51482d39a1e3b64d4c8533c03e29f0e853399ce5988e9e7d9a3a328a09a8d395 791 main/binary-all/Packages.gz
- a599b9000b8ffc0b4fb6a4206648bb85a9abc53cb81722c1a451626f50ef52c3 11634 testing/binary-amd64/Packages
- 1e660eaa5eeb03a1f49937d08240324a6660d4eebf2f2016c0476a85ceb725d2 1490 testing/binary-amd64/Packages.gz
- 3c89945099c74ab6261ae4608c353f70fe8d583798d68f1988f9ed2fd9fa8433 23157 testing/binary-all/Packages
- 9e77dafb02a6d981d8a1fd93e7186356f6aed893f2d3000a86c2341ff4bf1c72 2894 testing/binary-all/Packages.gz
+ 3e1c3dfbbdd24ff679f211534e0941899b551a43c2f98d721951b424354725d9 5571 main/binary-amd64/Packages
+ a937ca421f34ef99aa32ef296d2dfceacf8a1aefb6ae6d41abff3b09c600ff2a 1139 main/binary-amd64/Packages.gz
+ c7927d2966145010ef6f8c560f45271c1a3db6f4296e9e2ff186a6bd77074c03 12023 testing/binary-amd64/Packages
+ 29b24ab57b71f7724b723c51e223858b01ffffcfaf239ae2542e4c8d3d87f224 1925 testing/binary-amd64/Packages.gz

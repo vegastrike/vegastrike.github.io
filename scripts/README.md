@@ -49,3 +49,7 @@ Package SHA256 checksums are tracked persistently in `_data/checksums_cache.json
 > **Maintainer Guide for Rebuilding Hashes**:
 > If a package's checksum in the cache ever becomes corrupted or needs to be refreshed, simply submit a Pull Request deleting that package's download URL entry from `_data/checksums_cache.json`.
 > On the next run of the generator (or weekly workflow run), the generator will detect that the entry is missing from the cache and will automatically re-download, recompute, and restore the verified hash.
+
+### Package Metadata Cache (`_data/package_metadata_cache.json`)
+
+Real RPM header metadata (`Name`, `Version`, `Release`, `Arch`, `Requires`, `Provides`, `Installed-Size`) and DEB `control` metadata (`Package`, `Version`, `Architecture`, `Depends`, `Provides`, `Installed-Size`) are extracted via HTTP `Range` requests (fetching only the leading package headers rather than full binary payloads) and cached persistently in `_data/package_metadata_cache.json`. As with the checksum cache, removing a package URL entry forces the generator to re-extract its headers on the next run.

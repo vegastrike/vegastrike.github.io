@@ -1,329 +1,424 @@
-Package: vegastrike
-Version: 0.9.0~alpha4-1
+Package: vsutcs
+Version: 0.10.0
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 74251
+Installed-Size: 1456819
+Depends: vega-strike
+Provides: vegastrike-upon-the-coldest-sea
+Filename: https://github.com/vegastrike/Assets-Production/releases/download/v0.10.0-alpha3/vsUTCS_0.10.0-alpha3.deb
+Size: 716647612
+SHA256: 6754db1334965cc30eed82c5c872a35b5e6768aca490d92738480cd08517b325
+Section: Amusements/Games
+Priority: optional
+Homepage: https://www.vega-strike.org
+Description: Vega Strike: Upon The Coldest Sea Assets
+ Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
+ fight, and explore in a vast universe.
+
+Package: vsutcs
+Version: 0.9.1
+Architecture: amd64
+Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
+Installed-Size: 1381205
+Depends: vega-strike
+Provides: vegastrike-upon-the-coldest-sea
+Filename: https://github.com/vegastrike/Assets-Production/releases/download/v0.9.1-beta3/vsUTCS_v0.9.1-beta3.deb
+Size: 694882558
+SHA256: 274f7f88e022a10d3873449daed33ad603f246da20354e5f9672e96c83d362e2
+Section: Amusements/Games
+Priority: optional
+Homepage: https://www.vega-strike.org
+Description: Vega Strike: Upon The Coldest Sea Assets
+ Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
+ fight, and explore in a vast universe.
+
+Package: vsutcs
+Version: 0.9.0
+Architecture: amd64
+Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
+Installed-Size: 1381079
+Depends: vega-strike
+Provides: vegastrike-upon-the-coldest-sea
+Filename: https://github.com/vegastrike/Assets-Production/releases/download/v0.9.0-beta2/vsUTCS_v0.9.0-beta2.deb
+Size: 694359692
+SHA256: fa10bb554d1d5549370ef75df08fd4fc6a306c7b25e272a2451be58bd8650394
+Section: Amusements/Games
+Priority: optional
+Homepage: https://www.vega-strike.org
+Description: Vega Strike: Upon The Coldest Sea Assets
+ Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
+ fight, and explore in a vast universe.
+
+Package: vsutcs
+Version: 0.8.1-beta1
+Architecture: amd64
+Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
+Installed-Size: 1378975
+Depends: vega-strike
+Provides: vegastrike-upon-the-coldest-sea
+Filename: https://github.com/vegastrike/Assets-Production/releases/download/v0.8.1-beta1/vsUTCS_v0.8.1-beta1.deb
+Size: 694612506
+SHA256: 2924f475ff9c6a1dfb54ae59ad473c8b3a5516f685fc89cecda31d4089a06d00
+Section: Amusements/Games
+Priority: optional
+Homepage: https://www.vega-strike.org
+Description: Vega Strike: Upon The Coldest Sea Assets
+ Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
+ fight, and explore in a vast universe.
+
+Package: vsutcs
+Version: 0.8.0-beta1
+Architecture: amd64
+Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
+Installed-Size: 1378975
+Depends: vega-strike
+Provides: vegastrike-upon-the-coldest-sea
+Filename: https://github.com/vegastrike/Assets-Production/releases/download/v0.8.0-beta1/vsUTCS_v0.8.0-beta1.deb
+Size: 694617094
+SHA256: 5c4e46ce02d563494c9625d9f00981cccf49e29dce472543931e1f2164ded5f6
+Section: Amusements/Games
+Priority: optional
+Homepage: https://www.vega-strike.org
+Description: Vega Strike: Upon The Coldest Sea Assets
+ Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
+ fight, and explore in a vast universe.
+
+Package: vsutcs
+Version: 0.8.0-alpha2
+Architecture: amd64
+Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
+Installed-Size: 1378975
+Depends: vega-strike
+Provides: vegastrike-upon-the-coldest-sea
+Filename: https://github.com/vegastrike/Assets-Production/releases/download/v0.8.0-alpha2/vsUTCS_v0.8.0-alpha2.deb
+Size: 694611232
+SHA256: 1a6cfe37848fb419b9a2f78ef56d5d5c651afbea88f539d0bd5110fe2f273377
+Section: Amusements/Games
+Priority: optional
+Homepage: https://www.vega-strike.org
+Description: Vega Strike: Upon The Coldest Sea Assets
+ Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
+ fight, and explore in a vast universe.
+
+Package: vsutcs
+Version: 0.8.0
+Architecture: amd64
+Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
+Installed-Size: 1378975
+Depends: vega-strike
+Provides: vegastrike-upon-the-coldest-sea
+Filename: https://github.com/vegastrike/Assets-Production/releases/download/v0.8.0-alpha1/vsUTCS_v0.8.0-alpha1.deb
+Size: 694618000
+SHA256: b6fd05e628c03ca27cb03677543e9726cb3cab64adc8dc4e7a3f29c7ec97cd02
+Section: Amusements/Games
+Priority: optional
+Homepage: https://www.vega-strike.org
+Description: Vega Strike: Upon The Coldest Sea Assets
+ Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
+ fight, and explore in a vast universe.
+
+Package: vsutcs
+Version: 0.7.1
+Architecture: amd64
+Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
+Installed-Size: 1378645
+Depends: vega-strike
+Provides: vegastrike-upon-the-coldest-sea
+Filename: https://github.com/vegastrike/Assets-Production/releases/download/v0.7.1-beta1/vsUTCS_v0.7.1-beta1.deb
+Size: 694593542
+SHA256: f63aa6f7d3802c2ede3b9e9127887bcd6b4ddc8a07d4a2e4fd114284930e1b7d
+Section: Amusements/Games
+Priority: optional
+Homepage: https://www.vega-strike.org
+Description: Vega Strike: Upon The Coldest Sea Assets
+ Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
+ fight, and explore in a vast universe.
+
+Package: vsutcs
+Version: 0.7.0
+Architecture: amd64
+Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
+Installed-Size: 1378645
+Depends: vega-strike
+Provides: vegastrike-upon-the-coldest-sea
+Filename: https://github.com/vegastrike/Assets-Production/releases/download/v0.7.0-beta4/vsUTCS_v0.7.0-beta4.deb
+Size: 694594228
+SHA256: 45176024b0a242d9731991dfba8f9c67bfb8fa60cdf59b9b1a5cc53782de7949
+Section: Amusements/Games
+Priority: optional
+Homepage: https://www.vega-strike.org
+Description: Vega Strike: Upon The Coldest Sea Assets
+ Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
+ fight, and explore in a vast universe.
+
+Package: vsutcs
+Version: 0.6.0
+Architecture: amd64
+Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
+Installed-Size: 1378606
+Depends: vega-strike
+Provides: vegastrike-upon-the-coldest-sea
+Filename: https://github.com/vegastrike/Assets-Production/releases/download/v0.6.1/vsUTCS_v0.6.1.deb
+Size: 694627678
+SHA256: 54de2a2bfb982a4828cc26876cca55265653c761e4a75363056d247a3c8646c7
+Section: Amusements/Games
+Priority: optional
+Homepage: https://www.vega-strike.org
+Description: Vega Strike: Upon The Coldest Sea Assets
+ Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
+ fight, and explore in a vast universe.
+
+Package: vsubp
+Version: 0.1.3
+Architecture: amd64
+Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
+Installed-Size: 136886
+Depends: vega-strike
+Provides: vsu-black-paralysis
+Filename: https://github.com/vegastrike/vsu-black-paralysis/releases/download/v0.1.3/vsubp_0.1.3.deb
+Size: 123774356
+SHA256: b066d667800d522daa62b2f01252a0173f23c511a1dea1ca63c81a7bd708020d
+Section: games
+Priority: optional
+Homepage: https://www.vega-strike.org
+Description: VSU: Black Paralysis Assets
+ Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
+ fight, and explore in a vast universe.
+
+Package: vsubp
+Version: 0.1.2
+Architecture: amd64
+Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
+Installed-Size: 136922
+Depends: vega-strike
+Provides: vsu-black-paralysis
+Filename: https://github.com/vegastrike/vsu-black-paralysis/releases/download/v0.1.2/vsubp_0.1.2.deb
+Size: 123789612
+SHA256: c3a974f9252564bf0685e4bd6730dfa117e55159b10184fb88f4601455aa32a6
+Section: games
+Priority: optional
+Homepage: https://www.vega-strike.org
+Description: VSU: Black Paralysis Assets
+ Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
+ fight, and explore in a vast universe.
+
+Package: vsubp
+Version: v0.1.1
+Architecture: amd64
+Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
+Installed-Size: 136922
+Depends: vega-strike
+Provides: vsu-black-paralysis
+Filename: https://github.com/vegastrike/vsu-black-paralysis/releases/download/v0.1.1/vsubp_v0.1.1.deb
+Size: 123780282
+SHA256: 8dc26869702fdd345a3a7103207e515a03d0d377f24991a559f906781784eb6c
+Section: games
+Priority: optional
+Homepage: https://www.vega-strike.org
+Description: VSU: Black Paralysis Assets
+ Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
+ fight, and explore in a vast universe.
+
+Package: vsubp
+Version: v0.1.0
+Architecture: amd64
+Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
+Installed-Size: 136922
+Depends: vega-strike
+Provides: vsu-black-paralysis
+Filename: https://github.com/vegastrike/vsu-black-paralysis/releases/download/v0.1.0/vsubp_v0.1.0.deb
+Size: 123776864
+SHA256: 6bde122f8fa84d0b22630aeda076fded77b457e3aa9b669aeb0aa190f9be1799
+Section: games
+Priority: optional
+Homepage: https://www.vega-strike.org
+Description: VSU: Black Paralysis Assets
+ Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
+ fight, and explore in a vast universe.
+
+Package: vega-strike
+Version: 0.9.0-alpha4
+Architecture: amd64
+Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
+Installed-Size: 291685
+Depends: freeglut3, libasound2, libasyncns0, libatk-bridge2.0-0, libatk1.0-0, libatomic1, libatspi2.0-0, libblkid1, libboost-atomic1.67.0, libboost-chrono1.67.0, libboost-date-time1.67.0, libboost-filesystem1.67.0, libboost-log1.67.0, libboost-python1.67.0, libboost-regex1.67.0, libboost-system1.67.0, libboost-thread1.67.0, libbsd0, libc6, libcairo-gobject2, libcairo2, libcap2, libdatrie1, libdbus-1-3, libepoxy0, libexpat1, libffi6, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgcc1, libgcrypt20, libgdk-pixbuf2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgtk-3-0, libharfbuzz0b, libice6, libicu63, libjpeg62-turbo, liblz4-1, liblzma5, libmount1, libogg0, libopenal1, libopengl0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.7, libsdl2-2.0-0, libselinux1, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwrap0, libx11-6, libx11-xcb1, libxau6, libxcb-render0, libxcb-shm0, libxcb1, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxss1, libxt6, libxtst6, libxxf86vm1, zlib1g
+Provides: vegastrike
 Filename: https://github.com/vegastrike/Vega-Strike-Engine-Source/releases/download/v0.9.0-alpha4/Vega-Strike_v0.9.0-alpha4-GLVND-Debian-buster_x86_64.deb
 Size: 76033454
 SHA256: 2da22e2c69f901861b8e4004538d3f1247a32aaa5574d1675d0099fc6969e8ae
-Section: games
+Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
 Description: Vega Strike Engine
  Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
  fight, and explore in a vast universe.
 
-Package: vegastrike
-Version: 0.9.0~alpha3-1
+Package: vega-strike
+Version: 0.9.0-alpha3
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 74251
+Installed-Size: 291685
+Depends: freeglut3, libasound2, libasyncns0, libatk-bridge2.0-0, libatk1.0-0, libatomic1, libatspi2.0-0, libblkid1, libboost-atomic1.67.0, libboost-chrono1.67.0, libboost-date-time1.67.0, libboost-filesystem1.67.0, libboost-log1.67.0, libboost-python1.67.0, libboost-regex1.67.0, libboost-system1.67.0, libboost-thread1.67.0, libbsd0, libc6, libcairo-gobject2, libcairo2, libcap2, libdatrie1, libdbus-1-3, libepoxy0, libexpat1, libffi6, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgcc1, libgcrypt20, libgdk-pixbuf2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgtk-3-0, libharfbuzz0b, libice6, libicu63, libjpeg62-turbo, liblz4-1, liblzma5, libmount1, libogg0, libopenal1, libopengl0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.7, libsdl2-2.0-0, libselinux1, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwrap0, libx11-6, libx11-xcb1, libxau6, libxcb-render0, libxcb-shm0, libxcb1, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxss1, libxt6, libxtst6, libxxf86vm1, zlib1g
+Provides: vegastrike
 Filename: https://github.com/vegastrike/Vega-Strike-Engine-Source/releases/download/v0.9.0-alpha3/Vega-Strike_v0.9.0-alpha3-GLVND-Debian-buster_x86_64.deb
 Size: 76033486
 SHA256: 6f7e78b91b3fcf0d053971bea29348a3cbf35ef4a94cfc11a49c3095cbb65a56
-Section: games
+Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
 Description: Vega Strike Engine
  Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
  fight, and explore in a vast universe.
 
-Package: vegastrike
-Version: 0.8.1~beta2-1
+Package: vega-strike
+Version: 0.8.1-beta2
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 90907
-Filename: https://github.com/vegastrike/Vega-Strike-Engine-Source/releases/download/v0.8.1-beta2/Vega-Strike_v0.8.1-beta2-py3-LEGACY-Debian-buster_x86_64.deb
-Size: 93089746
-SHA256: 7a07194f368ead9b501185a87ce20b226b6cad3918281823691e019662685b5f
-Section: games
-Priority: optional
-Homepage: https://www.vega-strike.org
-Description: Vega Strike Engine
- Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
- fight, and explore in a vast universe.
-
-Package: vegastrike
-Version: 0.8.1~beta2-1
-Architecture: amd64
-Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 90908
+Installed-Size: 399249
+Depends: freeglut3, libasound2, libasyncns0, libatk-bridge2.0-0, libatk1.0-0, libatomic1, libatspi2.0-0, libblkid1, libboost-atomic1.67.0, libboost-chrono1.67.0, libboost-date-time1.67.0, libboost-filesystem1.67.0, libboost-log1.67.0, libboost-python1.67.0, libboost-regex1.67.0, libboost-system1.67.0, libboost-thread1.67.0, libbsd0, libc6, libcaca0, libcairo-gobject2, libcairo2, libcap2, libdatrie1, libdbus-1-3, libepoxy0, libexpat1, libffi6, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgcc1, libgcrypt20, libgdk-pixbuf2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgtk-3-0, libharfbuzz0b, libice6, libicu63, libjpeg62-turbo, liblz4-1, liblzma5, libmount1, libncursesw6, libogg0, libopenal1, libopengl0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.7, libsdl1.2debian, libselinux1, libslang2, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libtinfo6, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwrap0, libx11-6, libx11-xcb1, libxau6, libxcb-render0, libxcb-shm0, libxcb1, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxt6, libxtst6, libxxf86vm1, zlib1g
+Provides: vegastrike
 Filename: https://github.com/vegastrike/Vega-Strike-Engine-Source/releases/download/v0.8.1-beta2/Vega-Strike_v0.8.1-beta2-py3-GLVND-Debian-buster_x86_64.deb
 Size: 93090066
 SHA256: c2882927a1bb2cc9b4c842859980e7ae80d5a366b5dbae80b9664777277ddf8b
-Section: games
+Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
 Description: Vega Strike Engine
  Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
  fight, and explore in a vast universe.
 
-Package: vegastrike
-Version: 0.8.1~beta1-1
+Package: vega-strike
+Version: 0.8.1-beta1
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 90908
+Installed-Size: 399249
+Depends: freeglut3, libasound2, libasyncns0, libatk-bridge2.0-0, libatk1.0-0, libatomic1, libatspi2.0-0, libblkid1, libboost-atomic1.67.0, libboost-chrono1.67.0, libboost-date-time1.67.0, libboost-filesystem1.67.0, libboost-log1.67.0, libboost-python1.67.0, libboost-regex1.67.0, libboost-system1.67.0, libboost-thread1.67.0, libbsd0, libc6, libcaca0, libcairo-gobject2, libcairo2, libcap2, libdatrie1, libdbus-1-3, libepoxy0, libexpat1, libffi6, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgcc1, libgcrypt20, libgdk-pixbuf2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgtk-3-0, libharfbuzz0b, libice6, libicu63, libjpeg62-turbo, liblz4-1, liblzma5, libmount1, libncursesw6, libogg0, libopenal1, libopengl0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.7, libsdl1.2debian, libselinux1, libslang2, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libtinfo6, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwrap0, libx11-6, libx11-xcb1, libxau6, libxcb-render0, libxcb-shm0, libxcb1, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxt6, libxtst6, libxxf86vm1, zlib1g
+Provides: vegastrike
 Filename: https://github.com/vegastrike/Vega-Strike-Engine-Source/releases/download/v0.8.1-beta1/Vega-Strike_v0.8.1-beta1-py3-GLVND-Debian-buster_x86_64.deb
 Size: 93090068
 SHA256: 1209c54ff7647d7e939814eaf1eeaf8b38e103c5021aa9cd7d967a5fd9b00947
-Section: games
+Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
 Description: Vega Strike Engine
  Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
  fight, and explore in a vast universe.
 
-Package: vegastrike
-Version: 0.8.0~beta1-1
+Package: vega-strike
+Version: 0.8.0-beta1
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 90907
-Filename: https://github.com/vegastrike/Vega-Strike-Engine-Source/releases/download/v0.8.0-beta1/Vega-Strike_v0.8.0-beta1-py3-LEGACY-Debian-buster_x86_64.deb
-Size: 93089788
-SHA256: 86a1ac8d4a485c50ac5adccf545f3017ed0d9d8e97ab8e1cf02ff886876b98f1
-Section: games
-Priority: optional
-Homepage: https://www.vega-strike.org
-Description: Vega Strike Engine
- Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
- fight, and explore in a vast universe.
-
-Package: vegastrike
-Version: 0.8.0~beta1-1
-Architecture: amd64
-Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 90908
+Installed-Size: 399249
+Depends: freeglut3, libasound2, libasyncns0, libatk-bridge2.0-0, libatk1.0-0, libatomic1, libatspi2.0-0, libblkid1, libboost-atomic1.67.0, libboost-chrono1.67.0, libboost-date-time1.67.0, libboost-filesystem1.67.0, libboost-log1.67.0, libboost-python1.67.0, libboost-regex1.67.0, libboost-system1.67.0, libboost-thread1.67.0, libbsd0, libc6, libcaca0, libcairo-gobject2, libcairo2, libcap2, libdatrie1, libdbus-1-3, libepoxy0, libexpat1, libffi6, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgcc1, libgcrypt20, libgdk-pixbuf2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgtk-3-0, libharfbuzz0b, libice6, libicu63, libjpeg62-turbo, liblz4-1, liblzma5, libmount1, libncursesw6, libogg0, libopenal1, libopengl0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.7, libsdl1.2debian, libselinux1, libslang2, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libtinfo6, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwrap0, libx11-6, libx11-xcb1, libxau6, libxcb-render0, libxcb-shm0, libxcb1, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxt6, libxtst6, libxxf86vm1, zlib1g
+Provides: vegastrike
 Filename: https://github.com/vegastrike/Vega-Strike-Engine-Source/releases/download/v0.8.0-beta1/Vega-Strike_v0.8.0-beta1-py3-GLVND-Debian-buster_x86_64.deb
 Size: 93090016
 SHA256: 4f915e3ba179a303e71778588ab6624503afaa58744d521e7bcf00be2cd75e4b
-Section: games
+Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
 Description: Vega Strike Engine
  Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
  fight, and explore in a vast universe.
 
-Package: vegastrike
-Version: 0.8.0~alpha5-1
+Package: vega-strike
+Version: 0.8.0-alpha5
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 90908
+Installed-Size: 399249
+Depends: freeglut3, libasound2, libasyncns0, libatk-bridge2.0-0, libatk1.0-0, libatomic1, libatspi2.0-0, libblkid1, libboost-atomic1.67.0, libboost-chrono1.67.0, libboost-date-time1.67.0, libboost-filesystem1.67.0, libboost-log1.67.0, libboost-python1.67.0, libboost-regex1.67.0, libboost-system1.67.0, libboost-thread1.67.0, libbsd0, libc6, libcaca0, libcairo-gobject2, libcairo2, libcap2, libdatrie1, libdbus-1-3, libepoxy0, libexpat1, libffi6, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgcc1, libgcrypt20, libgdk-pixbuf2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgtk-3-0, libharfbuzz0b, libice6, libicu63, libjpeg62-turbo, liblz4-1, liblzma5, libmount1, libncursesw6, libogg0, libopenal1, libopengl0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.7, libsdl1.2debian, libselinux1, libslang2, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libtinfo6, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwrap0, libx11-6, libx11-xcb1, libxau6, libxcb-render0, libxcb-shm0, libxcb1, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxt6, libxtst6, libxxf86vm1, zlib1g
+Provides: vegastrike
 Filename: https://github.com/vegastrike/Vega-Strike-Engine-Source/releases/download/v0.8.0-alpha5/Vega-Strike_v0.8.0-alpha5-py3-GLVND-Debian-buster_x86_64.deb
 Size: 93090002
 SHA256: c98c637397d929844964befa2a188ddcf1ce512805f298de8dff901dd9828055
-Section: games
+Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
 Description: Vega Strike Engine
  Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
  fight, and explore in a vast universe.
 
-Package: vegastrike
-Version: 0.8.0~alpha5-1
+Package: vega-strike
+Version: 0.8.0-alpha3-543b3fb719000c1bafe7ace3abd42247460d7470
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 90908
-Filename: https://github.com/vegastrike/Vega-Strike-Engine-Source/releases/download/v0.8.0-alpha5/Vega-Strike_v0.8.0-alpha5-py3-LEGACY-Debian-buster_x86_64.deb
-Size: 93089810
-SHA256: cffbd2cefee03fa431df045e7ae7d2d68e870c1ab530e57b1667faadd8cc5447
-Section: games
-Priority: optional
-Homepage: https://www.vega-strike.org
-Description: Vega Strike Engine
- Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
- fight, and explore in a vast universe.
-
-Package: vegastrike
-Version: 0.8.0~alpha3-1
-Architecture: amd64
-Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 90908
+Installed-Size: 399249
+Depends: freeglut3, libasound2, libasyncns0, libatk-bridge2.0-0, libatk1.0-0, libatomic1, libatspi2.0-0, libblkid1, libboost-atomic1.67.0, libboost-chrono1.67.0, libboost-date-time1.67.0, libboost-filesystem1.67.0, libboost-log1.67.0, libboost-python1.67.0, libboost-regex1.67.0, libboost-system1.67.0, libboost-thread1.67.0, libbsd0, libc6, libcaca0, libcairo-gobject2, libcairo2, libcap2, libdatrie1, libdbus-1-3, libepoxy0, libexpat1, libffi6, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgcc1, libgcrypt20, libgdk-pixbuf2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgtk-3-0, libharfbuzz0b, libice6, libicu63, libjpeg62-turbo, liblz4-1, liblzma5, libmount1, libncursesw6, libogg0, libopenal1, libopengl0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.7, libsdl1.2debian, libselinux1, libslang2, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libtinfo6, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwrap0, libx11-6, libx11-xcb1, libxau6, libxcb-render0, libxcb-shm0, libxcb1, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxt6, libxtst6, libxxf86vm1, zlib1g
+Provides: vegastrike
 Filename: https://github.com/vegastrike/Vega-Strike-Engine-Source/releases/download/v0.8.0-alpha3/Vega-Strike_0.8.0-alpha3-543b3fb719000c1bafe7ace3abd42247460d7470-py3-GLVND-Debian-buster_x86_64.deb
 Size: 93089926
 SHA256: 21a4f227125d44a7c92a01a7b25ad54ea3485ff67fcc504b5298d70e1f3baee8
-Section: games
+Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
 Description: Vega Strike Engine
  Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
  fight, and explore in a vast universe.
 
-Package: vegastrike
-Version: 0.8.0~alpha3-1
+Package: vega-strike
+Version: v0.8.0-alpha2
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 90908
-Filename: https://github.com/vegastrike/Vega-Strike-Engine-Source/releases/download/v0.8.0-alpha3/Vega-Strike_0.8.0-alpha3-543b3fb719000c1bafe7ace3abd42247460d7470-py3-LEGACY-Debian-buster_x86_64.deb
-Size: 93089862
-SHA256: 75880f7025cf14c3d79a588fffaedabcb75aa3fd35f29fd7c3bfc6f57653e446
-Section: games
-Priority: optional
-Homepage: https://www.vega-strike.org
-Description: Vega Strike Engine
- Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
- fight, and explore in a vast universe.
-
-Package: vegastrike
-Version: 0.8.0~alpha2-1
-Architecture: amd64
-Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 90884
+Installed-Size: 399205
+Depends: freeglut3, libasound2, libasyncns0, libatk-bridge2.0-0, libatk1.0-0, libatomic1, libatspi2.0-0, libblkid1, libboost-atomic1.67.0, libboost-chrono1.67.0, libboost-date-time1.67.0, libboost-filesystem1.67.0, libboost-log1.67.0, libboost-python1.67.0, libboost-regex1.67.0, libboost-system1.67.0, libboost-thread1.67.0, libbsd0, libc6, libcaca0, libcairo-gobject2, libcairo2, libcap2, libdatrie1, libdbus-1-3, libepoxy0, libexpat1, libffi6, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgcc1, libgcrypt20, libgdk-pixbuf2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgtk-3-0, libharfbuzz0b, libice6, libicu63, libjpeg62-turbo, liblz4-1, liblzma5, libmount1, libncursesw6, libogg0, libopenal1, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.7, libsdl1.2debian, libselinux1, libslang2, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libtinfo6, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwrap0, libx11-6, libx11-xcb1, libxau6, libxcb-render0, libxcb-shm0, libxcb1, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxt6, libxtst6, libxxf86vm1, zlib1g
+Provides: vegastrike
 Filename: https://github.com/vegastrike/Vega-Strike-Engine-Source/releases/download/v0.8.0-alpha2/Vega-Strike_v0.8.0-alpha2-py3-LEGACY-Debian-buster_x86_64.deb
 Size: 93065350
 SHA256: 59241893836da0d57b5c1e7a66f9b8b8c4ffa0a42ac3e709eb0325892c45e414
-Section: games
+Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
 Description: Vega Strike Engine
  Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
  fight, and explore in a vast universe.
 
-Package: vegastrike
-Version: 0.7.0~beta14-1
+Package: vega-strike
+Version: 0.7.0
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 90445
+Installed-Size: 397096
+Depends: libpython3.7, libjpeg62-turbo, libpng16-16, freeglut3, libgtk-3-0, libvorbis0a, libopenal1, libsdl-gfx1.2-5, xdg-utils, libgl1, libopengl0, libglu1-mesa, libboost-atomic1.67.0, libboost-chrono1.67.0, libboost-date-time1.67.0, libboost-filesystem1.67.0, libboost-log1.67.0, libboost-python1.67.0, libboost-regex1.67.0, libboost-system1.67.0, libboost-thread1.67.0
+Provides: vegastrike
 Filename: https://github.com/vegastrike/Vega-Strike-Engine-Source/releases/download/v0.7.0-beta14/Vega-Strike_v0.7.0-beta14-py3-Debian-buster_x86_64.deb
 Size: 92616090
 SHA256: 95c4c586fac8d2c24095f679877618a25fdcb71ba2634c1e79e5d70b7f91b30c
-Section: games
+Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
 Description: Vega Strike Engine
  Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
  fight, and explore in a vast universe.
 
-Package: vegastrike
-Version: 0.7.0~beta13-1
+Package: pwcu
+Version: 0.10.0
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 90445
-Filename: https://github.com/vegastrike/Vega-Strike-Engine-Source/releases/download/v0.7.0-beta13/Vega-Strike_v0.7.0-beta13-py3-Debian-buster_x86_64.deb
-Size: 92616094
-SHA256: 66549882531d1a32cbd1c4f6628adf9978b6c260b4509188c9bb4f2c299473dd
-Section: games
+Installed-Size: 576305
+Depends: vega-strike
+Provides: vs-pwcu-privateer
+Filename: https://github.com/pwcu/privateer_wcu/releases/download/v0.10.0-alpha2/pwcu_0.10.0-alpha2.deb
+Size: 362863120
+SHA256: 25dbc71288fa79cce62878de8ccf6b4d8adbba5c74bedd66ebd657b1552af5c2
+Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
-Description: Vega Strike Engine
+Description: Privateer: Wing Commander Universe Assets
  Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
  fight, and explore in a vast universe.
 
-Package: vegastrike
-Version: 0.7.0~beta9-1
+Package: pwcu
+Version: 0.8.1
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 45292
-Filename: https://github.com/vegastrike/Vega-Strike-Engine-Source/releases/download/v0.7.0-beta9/Vega-Strike_v0.7.0-beta9-py3-Debian-buster_x86_64.deb
-Size: 46379018
-SHA256: 18afee2291639b62e800bfe10fa121f4927cad622c7667cf34c02d43238ba727
-Section: games
+Installed-Size: 573857
+Depends: vega-strike
+Provides: vs-pwcu-privateer
+Filename: https://github.com/pwcu/privateer_wcu/releases/download/v0.8.1/pwcu_0.8.1.deb
+Size: 362245138
+SHA256: 92f4e6be4ca57b1d19c2ce0fef84c441214de61434fc2b27462ef9826dea22fc
+Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
-Description: Vega Strike Engine
- Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
- fight, and explore in a vast universe.
-
-Package: vegastrike
-Version: 0.7.0~beta10-1
-Architecture: amd64
-Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 45291
-Filename: https://github.com/vegastrike/Vega-Strike-Engine-Source/releases/download/v0.7.0-beta10/Vega-Strike_v0.7.0-beta10-py3-Debian-buster_x86_64.deb
-Size: 46379006
-SHA256: d7326b4f432b1152592fc1a43beaa3e9a64460df2d472bbb2bdf1aa8ad608d96
-Section: games
-Priority: optional
-Homepage: https://www.vega-strike.org
-Description: Vega Strike Engine
- Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
- fight, and explore in a vast universe.
-
-Package: vegastrike
-Version: 0.7.0~beta7-1
-Architecture: amd64
-Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 45291
-Filename: https://github.com/vegastrike/Vega-Strike-Engine-Source/releases/download/v0.7.0-beta7/Vega-Strike_v0.7.0-beta7-py3-Debian-buster_x86_64.deb
-Size: 46378968
-SHA256: 3b27bdc4476dd83334d52563a20c54a6bdd9cafbf8154fda91257b3bab183e98
-Section: games
-Priority: optional
-Homepage: https://www.vega-strike.org
-Description: Vega Strike Engine
- Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
- fight, and explore in a vast universe.
-
-Package: vegastrike
-Version: 0.7.0~beta6-1
-Architecture: amd64
-Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 45291
-Filename: https://github.com/vegastrike/Vega-Strike-Engine-Source/releases/download/v0.7.0-beta6/Vega-Strike_v0.7.0-beta6-py3-Debian-buster_x86_64.deb
-Size: 46379002
-SHA256: eeb7d9ec96c4edab07bf9f34d602ff950cdb7cc23ea2676b2040e63e2e091a8b
-Section: games
-Priority: optional
-Homepage: https://www.vega-strike.org
-Description: Vega Strike Engine
- Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
- fight, and explore in a vast universe.
-
-Package: vegastrike
-Version: 0.7.0~beta5-1
-Architecture: amd64
-Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 45291
-Filename: https://github.com/vegastrike/Vega-Strike-Engine-Source/releases/download/v0.7.0-beta5/Vega-Strike_v0.7.0-beta5-py3-Debian-buster_x86_64.deb
-Size: 46379006
-SHA256: c18b7e5510f14426b31fcc6f5609cd456954e6a94ba48e75ffc7abd77e5305ff
-Section: games
-Priority: optional
-Homepage: https://www.vega-strike.org
-Description: Vega Strike Engine
- Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
- fight, and explore in a vast universe.
-
-Package: vegastrike
-Version: 0.7.0~beta1-1
-Architecture: amd64
-Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 45291
-Filename: https://github.com/vegastrike/Vega-Strike-Engine-Source/releases/download/v0.7.0-beta1/Vega-Strike_v0.7.0-beta1-py3-Debian-buster_x86_64.deb
-Size: 46379002
-SHA256: 2065cbb53c80854c9fb73384b680fc64c716bcb5c191f1355b27f925a0008f67
-Section: games
-Priority: optional
-Homepage: https://www.vega-strike.org
-Description: Vega Strike Engine
- Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
- fight, and explore in a vast universe.
-
-Package: vegastrike
-Version: 0.7.0~alpha4-1
-Architecture: amd64
-Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 45291
-Filename: https://github.com/vegastrike/Vega-Strike-Engine-Source/releases/download/v0.7.0-alpha4/Vega-Strike_v0.7.0-alpha4-py3-Debian-buster_x86_64.deb
-Size: 46378972
-SHA256: 91114428f5d4794e126e5cdba90268b30b052c615ef459453bbd067898c4d707
-Section: games
-Priority: optional
-Homepage: https://www.vega-strike.org
-Description: Vega Strike Engine
- Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
- fight, and explore in a vast universe.
-
-Package: vegastrike
-Version: 0.7.0~alpha3-1
-Architecture: amd64
-Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 45291
-Filename: https://github.com/vegastrike/Vega-Strike-Engine-Source/releases/download/v0.7.0-alpha3/Vega-Strike_v0.7.0-alpha3-py3-Debian-buster_x86_64.deb
-Size: 46378994
-SHA256: 89f440ad265d7029e2f0a551d283be9f95d0b473904dc9e9e4ef6c019376688c
-Section: games
-Priority: optional
-Homepage: https://www.vega-strike.org
-Description: Vega Strike Engine
+Description: Privateer: Wing Commander Universe Assets
  Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
  fight, and explore in a vast universe.

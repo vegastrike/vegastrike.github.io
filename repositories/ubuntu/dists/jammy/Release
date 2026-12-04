@@ -3,24 +3,16 @@ Label: Vega Strike Ubuntu Repository
 Suite: jammy
 Codename: jammy
 Components: main testing
-Architectures: all amd64
+Architectures: amd64
 Description: Vega Strike Official Packages for Ubuntu (jammy)
-Date: Tue, 01 Dec 2026 15:06:11 UTC
+Date: Fri, 04 Dec 2026 20:43:53 UTC
 MD5Sum:
- d972a289d07920be74d61897dcb22b3d 1187 main/binary-amd64/Packages
- 3f14dfca9b64c8f54a39044cf96ac233 505 main/binary-amd64/Packages.gz
- 7d9d28fc0ff62b146271e01f29ad5597 3689 main/binary-all/Packages
- 830e70c2c4c5ccf0aad0d5194047c18f 791 main/binary-all/Packages.gz
- 30bb8a8c939eaf441a56c634877e65f9 13537 testing/binary-amd64/Packages
- e4ed9df855f2f553d8e03bf6f3dc44dd 1690 testing/binary-amd64/Packages.gz
- d1e8675e9d7bc79a8170d392c6779f34 23157 testing/binary-all/Packages
- b2ea501dda6395bf43cec936deb834e6 2894 testing/binary-all/Packages.gz
+ 234e69993b53fb03b1f668915d7c38d2 8107 main/binary-amd64/Packages
+ fd9de49cd85781cbd208d2b015215f4d 1622 main/binary-amd64/Packages.gz
+ a767dd36bd3d764e298f784a5235439e 54472 testing/binary-amd64/Packages
+ b4b0a29d94abc60e5eeb69a5901e2845 3927 testing/binary-amd64/Packages.gz
 SHA256:
- e910be72c13431c78b7967a51f1ebc91afc276d591ba8ffe8c5b601fd58da9e2 1187 main/binary-amd64/Packages
- 5892d7dfeed657ba734b2a6ed700d3426f28dfe8cbfaf21c9ed5a4c8f2b51057 505 main/binary-amd64/Packages.gz
- da87989e21f5c1ecc93889ca3d4985bf9f982ca5348ea90bb320fe9078ea68c7 3689 main/binary-all/Packages
- 51482d39a1e3b64d4c8533c03e29f0e853399ce5988e9e7d9a3a328a09a8d395 791 main/binary-all/Packages.gz
- 4a7410a229e1e1e72eb82de6012ea5c4bf7f58881d9a0df0cf1ec0264d73fe45 13537 testing/binary-amd64/Packages
- fde03ca3b71f36b0add3824b74ce1961596109f617bd3605733a67a589c5dbca 1690 testing/binary-amd64/Packages.gz
- 3c89945099c74ab6261ae4608c353f70fe8d583798d68f1988f9ed2fd9fa8433 23157 testing/binary-all/Packages
- 9e77dafb02a6d981d8a1fd93e7186356f6aed893f2d3000a86c2341ff4bf1c72 2894 testing/binary-all/Packages.gz
+ adc5d7460aa30363907c4e98864916adb600155cb4c887e871e39934f11c1ab9 8107 main/binary-amd64/Packages
+ d3e63ec883237e407416fd4e59887cad502dc4fff6f4ca632f16a4bc2d4ed0e6 1622 main/binary-amd64/Packages.gz
+ 328cb2dc3786e59bed3450ad24e8f6fd899cf23a06c8fcd9854c98c8fa6bbc39 54472 testing/binary-amd64/Packages
+ e79cdfcf893edd3270f32c7be9cf7c093baef720c82dde6b318338bcbe4e9dd4 3927 testing/binary-amd64/Packages.gz
