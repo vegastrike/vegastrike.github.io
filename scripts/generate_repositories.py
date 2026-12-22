@@ -1557,6 +1557,11 @@ def main():
     parser = argparse.ArgumentParser(description="Vega Strike Linux Repositories Generator")
     parser.add_argument("--fetch", action="store_true", help="Fetch fresh release metadata from GitHub")
     parser.add_argument("--build", action="store_true", help="Generate repository files under repositories/")
+    parser.add_argument(
+        "--allow-shrink",
+        action="store_true",
+        help="Allow _data/repositories.json to shrink by more than 100 entries (manual override)",
+    )
     args = parser.parse_args()
 
     if not args.fetch and not args.build:
@@ -1567,8 +1572,29 @@ def main():
     if args.fetch:
         packages = collect_release_data()
         if not packages:
-            print("Error: No package references fetched; refusing to overwrite repositories.json.", file=sys.stderr)
+            print(
+                "Error: No package references fetched; refusing to overwrite repositories.json; "
+                "if this is accurate then please have a human submit a PR",
+                file=sys.stderr,
+            )
             sys.exit(1)
+        if os.path.exists(DATA_FILE) and not args.allow_shrink:
+            try:
+                with open(DATA_FILE, "r", encoding="utf-8") as f:
+                    previous_packages = json.load(f)
+                prev_count = len(previous_packages) if isinstance(previous_packages, list) else 0
+            except Exception as e:
+                print(f"Warning: Could not read existing {DATA_FILE} for shrink check: {e}", file=sys.stderr)
+                prev_count = 0
+            dropped = prev_count - len(packages)
+            if dropped > 100:
+                print(
+                    f"Error: Fetched repository data shrank by {dropped} entries "
+                    f"(previous: {prev_count}, new: {len(packages)}); refusing to overwrite repositories.json; "
+                    "if this is accurate then please have a human submit a PR",
+                    file=sys.stderr,
+                )
+                sys.exit(1)
         os.makedirs(DATA_DIR, exist_ok=True)
         with open(DATA_FILE, "w", encoding="utf-8") as f:
             json.dump(packages, f, indent=2)
