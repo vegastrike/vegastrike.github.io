@@ -17,6 +17,7 @@ permissions:
 
 jobs:
   update-repositories:
+    if: github.repository == 'vegastrike/vegastrike.github.io' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     steps:
       - name: Check out website source
