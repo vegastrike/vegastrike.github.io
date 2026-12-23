@@ -123,9 +123,8 @@ sudo apt install vegastrike vegastrike-upon-the-coldest-sea
 
 For interactive instructions, direct repository files, and complete channel configuration details, visit our new [Linux Package Repositories](/repositories/) portal.
 
-If you encounter any issues with the repositories or packaging, please let us know on [Gitter.im][gitter] or the [Vega Strike Forums][forums]!
+If you encounter any issues with the repositories or packaging, please let us know on [Gitter.im][gitter] or open an issue on [GitHub][gh]!
 
 [gh]: https://github.com/vegastrike
 [roadmap]: https://www.vega-strike.org/roadmap/
 [gitter]: https://gitter.im/vegastrike/community
-[forums]: https://forums.vega-strike.org/
