@@ -12,6 +12,8 @@ The Vega Strike Forums and Wiki are currently offline after being taken down as 
 
 ## What Happened
 
+First, our sincere apologies for the delay in posting an official update here on the website.
+
 On October 21, 2026, our systems administrator (`www2000`) proactively pulled both the Vega Strike Forums and Wiki offline to protect the infrastructure from PHP security issues:
 
 > Due to security issues with PHP, the forum and wiki have been taken down. There is currently no data loss.
