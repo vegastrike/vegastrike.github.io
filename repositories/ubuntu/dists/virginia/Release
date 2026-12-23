@@ -5,14 +5,14 @@ Codename: virginia
 Components: main testing
 Architectures: amd64
 Description: Vega Strike Official Packages for Ubuntu (virginia)
-Date: Fri, 04 Dec 2026 20:43:53 UTC
+Date: Wed, 23 Dec 2026 21:07:15 UTC
 MD5Sum:
- 3d0056c07e4f01b8a931dc5e36085ae5 8119 main/binary-amd64/Packages
- ab6cfbcd6415aaefe822f997045d33bc 1623 main/binary-amd64/Packages.gz
- afe69cf09f2274191c1996d446ef7af9 33625 testing/binary-amd64/Packages
- 5b8f0ed53418684b6cb6e433c950a8f2 3118 testing/binary-amd64/Packages.gz
+ a5d5b3a93b6e435eabbb005503c7fffd 9083 main/binary-amd64/Packages
+ 6b07ed53f1ea15fd50a8bc08a19323cf 1624 main/binary-amd64/Packages.gz
+ 8a482097b1b4f8881807c2398ffe829f 36808 testing/binary-amd64/Packages
+ 4ad0a38343d525ba9d29ba81d46595d9 2957 testing/binary-amd64/Packages.gz
 SHA256:
- efe9754c47b397d8edccd348776c28fd4903f28c43e52d68420bb72ae52de587 8119 main/binary-amd64/Packages
- 2496fe6bcd515387f2959e7502d04258aae21a97db9aca9d4fbcef8174be96c8 1623 main/binary-amd64/Packages.gz
- fb26bd8982b3aafb985262c6acb0dd477ba31b6593efecf4cc3064bede40bf56 33625 testing/binary-amd64/Packages
- 0a8118a19b7a476063d3dbb8ad8b99c4343c3ad5533117890b4045b7bf3051a7 3118 testing/binary-amd64/Packages.gz
+ 6b3a0afc81626707747e866cb3c020326f567211d23e52e3cefb12df7c006beb 9083 main/binary-amd64/Packages
+ 6ec2ab5913e409ba4ae011cf3b056f29cb758d24271cfcb1f20873c76f6a1d27 1624 main/binary-amd64/Packages.gz
+ 7af0340801c9ce8d4d961e4a2bdd26ca64c4feaef7b87497668ecf329d57dc90 36808 testing/binary-amd64/Packages
+ 14d413bffbd9c1175cc1add7a65af0302e3c5faecefb1971c7b5b626edff638e 2957 testing/binary-amd64/Packages.gz

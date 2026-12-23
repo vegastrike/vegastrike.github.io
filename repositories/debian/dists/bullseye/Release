@@ -5,14 +5,14 @@ Codename: bullseye
 Components: main testing
 Architectures: amd64
 Description: Vega Strike Official Packages for Debian (bullseye)
-Date: Fri, 04 Dec 2026 20:43:53 UTC
+Date: Wed, 23 Dec 2026 21:07:15 UTC
 MD5Sum:
- dc8e8113c85d7b532158ef6b852b4e1f 6025 main/binary-amd64/Packages
- 5a8d6f2632daf43130cf2a1d8361e2f6 1564 main/binary-amd64/Packages.gz
- e0444bb811c25b845dcf9470970e8fc9 40567 testing/binary-amd64/Packages
- 01773718a30a55ee8a1942e96b31f584 3449 testing/binary-amd64/Packages.gz
+ 3e4c68dc9c61dbaab8ecfe89678d0872 6873 main/binary-amd64/Packages
+ 1b79242d6783700ca004fc17d07ff60f 1578 main/binary-amd64/Packages.gz
+ 5ff9cca210b22e252954d0c99d38e402 44085 testing/binary-amd64/Packages
+ b0b6e9ce3bd75dfa166802622b003e28 3283 testing/binary-amd64/Packages.gz
 SHA256:
- 306f826980378a3139fecfc8494f722bdacf7e9ac547a68871743f283ca4b0a7 6025 main/binary-amd64/Packages
- 9ae12d6eb1f5d78562fc90d7bf7d2aecf0ae7519f2598121dc3744d448ff6cbf 1564 main/binary-amd64/Packages.gz
- 3e2c04fd254c1e8746ba9b7e0be571cc18f25c569e659f80a8027391024ae03c 40567 testing/binary-amd64/Packages
- 086ff8a5de36289e9499253842961d04e89677ecdecaf53f884a58370010e111 3449 testing/binary-amd64/Packages.gz
+ fa8a1034afbbfd870f14811671cfc98c50caf58d7a322ba986fb62da6be5856a 6873 main/binary-amd64/Packages
+ d799e8ea4363fd5c97e6825b265deb231a064b98aee31f62fb2274bb0ebd1aa9 1578 main/binary-amd64/Packages.gz
+ 276d89b580676de2a1c043ea9f141b235fb4562f4cf3a578d6bfd2e31a4a954f 44085 testing/binary-amd64/Packages
+ 0d32f9d88f293f1eab8ed434f5fd04dd12663bd277d465d9953e41bfbbb5de68 3283 testing/binary-amd64/Packages.gz

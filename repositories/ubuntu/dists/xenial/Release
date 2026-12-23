@@ -5,14 +5,14 @@ Codename: xenial
 Components: main testing
 Architectures: amd64
 Description: Vega Strike Official Packages for Ubuntu (xenial)
-Date: Fri, 04 Dec 2026 20:43:53 UTC
+Date: Wed, 23 Dec 2026 21:07:15 UTC
 MD5Sum:
- 90119e5158533091e5fd6e9fc7584dca 5571 main/binary-amd64/Packages
- 2896bc29c0c1e2c64e38a7aa3b8c8c91 1139 main/binary-amd64/Packages.gz
- f380dd79ee685036ecb7843e5e1fca50 12023 testing/binary-amd64/Packages
- a8423ee387837b3d0e2f9612d3a849f9 1925 testing/binary-amd64/Packages.gz
+ da23f31e429428e97870d26b647322a2 6537 main/binary-amd64/Packages
+ e595a71d757ff3a29afc3a174fba911e 1144 main/binary-amd64/Packages.gz
+ 60db03e823f63c2a08bfcc726612bbc0 14200 testing/binary-amd64/Packages
+ 21de430bee1ef9eae52129466b077078 1825 testing/binary-amd64/Packages.gz
 SHA256:
- 3e1c3dfbbdd24ff679f211534e0941899b551a43c2f98d721951b424354725d9 5571 main/binary-amd64/Packages
- a937ca421f34ef99aa32ef296d2dfceacf8a1aefb6ae6d41abff3b09c600ff2a 1139 main/binary-amd64/Packages.gz
- c7927d2966145010ef6f8c560f45271c1a3db6f4296e9e2ff186a6bd77074c03 12023 testing/binary-amd64/Packages
- 29b24ab57b71f7724b723c51e223858b01ffffcfaf239ae2542e4c8d3d87f224 1925 testing/binary-amd64/Packages.gz
+ 082867abbd981084341e90ebe429cc027bacf4aa2bd97b036564716684d96fda 6537 main/binary-amd64/Packages
+ 1a566315aa879c6ba32df949f03b02352544d23bd290223fa1e420ad2694201a 1144 main/binary-amd64/Packages.gz
+ 25025619aa0e30fafb7fe78d9cb71c0c666c37547eb3520c51404c37453a6b1a 14200 testing/binary-amd64/Packages
+ fcdfac6928f1fcd1cad0ce84d9ba1e759671940e104e65802947d9c4ba5391b3 1825 testing/binary-amd64/Packages.gz

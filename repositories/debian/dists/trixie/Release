@@ -5,14 +5,14 @@ Codename: trixie
 Components: main testing
 Architectures: amd64
 Description: Vega Strike Official Packages for Debian (trixie)
-Date: Fri, 04 Dec 2026 20:43:53 UTC
+Date: Wed, 23 Dec 2026 21:07:15 UTC
 MD5Sum:
- cc27915a3d8c33a51a6edfc0a053b83c 3887 main/binary-amd64/Packages
- c83aa41628e687da95312a85e93b8ea5 805 main/binary-amd64/Packages.gz
- edb2368cf52f12e2303069cf92f6b99f 14544 testing/binary-amd64/Packages
- 6d60850bf7a5510f4a87355b903b6dfc 2115 testing/binary-amd64/Packages.gz
+ 5fb88ec9d696f7865395e5d6eb2c4a5b 4619 main/binary-amd64/Packages
+ 975418fdc9ce982d3565cd60255ed2d5 839 main/binary-amd64/Packages.gz
+ 0a9f6e8aef7cc049c30794a30156631b 16934 testing/binary-amd64/Packages
+ 01f6b89a4bce8c8a3131b5faf08e658a 1991 testing/binary-amd64/Packages.gz
 SHA256:
- 1d03516f94f1db9d32049ed47a6ca7a3e1c182112273c6ee73de70ec2ec205e7 3887 main/binary-amd64/Packages
- 4531552128514b1824cd9a22272ef8f4acc110ac7be57f549ae9685359f19b94 805 main/binary-amd64/Packages.gz
- 0c3948e2707fc83c9dbb316b30b3f881b00e76e769509d7c1503ef2b3ec59fb7 14544 testing/binary-amd64/Packages
- b17d2167e865dec03fd1e342aa1a003fa1db314acd599a5a5278c0a9d1040619 2115 testing/binary-amd64/Packages.gz
+ 504bad893f896751ab63145266f03ea145b022d29c3e07a5388ac465ea506a36 4619 main/binary-amd64/Packages
+ 6f590322cfa816daed765829bda6889999ffdc711e2c9a36c5421fa4b3eb1256 839 main/binary-amd64/Packages.gz
+ a6d6ccdeb24fbd61ed92eecf532ebd58b65f419af839a17fcb15bc96d3c0dad6 16934 testing/binary-amd64/Packages
+ a00d64d9ef159a8458e81f849265682ee05f18b89abedd037558fd5a9dd4d151 1991 testing/binary-amd64/Packages.gz

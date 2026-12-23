@@ -5,14 +5,14 @@ Codename: mantic
 Components: main testing
 Architectures: amd64
 Description: Vega Strike Official Packages for Ubuntu (mantic)
-Date: Fri, 04 Dec 2026 20:43:53 UTC
+Date: Wed, 23 Dec 2026 21:07:15 UTC
 MD5Sum:
- cc27915a3d8c33a51a6edfc0a053b83c 3887 main/binary-amd64/Packages
- c83aa41628e687da95312a85e93b8ea5 805 main/binary-amd64/Packages.gz
- 387a6d64a98d155b3d0db4e2edad8f74 27495 testing/binary-amd64/Packages
- 3e6a3c975877d68472df34f15e272f85 2891 testing/binary-amd64/Packages.gz
+ 5fb88ec9d696f7865395e5d6eb2c4a5b 4619 main/binary-amd64/Packages
+ 975418fdc9ce982d3565cd60255ed2d5 839 main/binary-amd64/Packages.gz
+ 60038c9c2a12ffb3d1404487bfe902f2 30339 testing/binary-amd64/Packages
+ acb0a4f1aaae97e8602568ff158c8e55 2753 testing/binary-amd64/Packages.gz
 SHA256:
- 1d03516f94f1db9d32049ed47a6ca7a3e1c182112273c6ee73de70ec2ec205e7 3887 main/binary-amd64/Packages
- 4531552128514b1824cd9a22272ef8f4acc110ac7be57f549ae9685359f19b94 805 main/binary-amd64/Packages.gz
- 3a598b4df73a484219d7d33fe9639722bb0165517b7919f149065b577ea660ce 27495 testing/binary-amd64/Packages
- ba62cd72e2522cb7f0628a7e0686bf989c5966b6b0d256801a20732b45646d5d 2891 testing/binary-amd64/Packages.gz
+ 504bad893f896751ab63145266f03ea145b022d29c3e07a5388ac465ea506a36 4619 main/binary-amd64/Packages
+ 6f590322cfa816daed765829bda6889999ffdc711e2c9a36c5421fa4b3eb1256 839 main/binary-amd64/Packages.gz
+ ec33f4be9b2c3118b925d04f5fda9483bb3dfd1bd236dbf72b3569f322a494f5 30339 testing/binary-amd64/Packages
+ cec2147fcb0c48d6791be78e6f6350813340f8492f09e1f1e0efcaaebfc2142d 2753 testing/binary-amd64/Packages.gz

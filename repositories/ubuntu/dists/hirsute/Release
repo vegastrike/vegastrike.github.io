@@ -5,14 +5,14 @@ Codename: hirsute
 Components: main testing
 Architectures: amd64
 Description: Vega Strike Official Packages for Ubuntu (hirsute)
-Date: Fri, 04 Dec 2026 20:43:53 UTC
+Date: Wed, 23 Dec 2026 21:07:15 UTC
 MD5Sum:
- bb600665e85dc726b6d707d8c12554e7 6048 main/binary-amd64/Packages
- 16e71152e30c99a76e5c94ae67f61ab5 1573 main/binary-amd64/Packages.gz
- 9857581c1a248b2a56ebb0f07ccca302 23478 testing/binary-amd64/Packages
- 33294b2736d602e7624b23ea10ca0fee 2802 testing/binary-amd64/Packages.gz
+ 2d529ef19554c95faf499ba56f2f3d3e 6896 main/binary-amd64/Packages
+ f05ca3cda400dfcab38ec48854101203 1585 main/binary-amd64/Packages.gz
+ 17aa647acc2671c4da65e6fe814c1a46 26102 testing/binary-amd64/Packages
+ d7fe8f584f32cbbe15a41135dcd205e4 2689 testing/binary-amd64/Packages.gz
 SHA256:
- 5e2e6394daeffa4455df837172a0c3c2ffdbe47baac72642209c561bb9f3b05e 6048 main/binary-amd64/Packages
- c17ae94747d491511a2b30d809fd2523fcdbd310b3311459e1a3fa7fb6fcbbd2 1573 main/binary-amd64/Packages.gz
- 6ba42b9d41c9a2a5b2d7812c02eddaaf0d745814fb1f51a7048b56310ab19c65 23478 testing/binary-amd64/Packages
- 954f2fe0bfa997d2f375ed58214fe7ccec925162353683ff2fcb50522d907b2a 2802 testing/binary-amd64/Packages.gz
+ f9e9622b831f5da3b584c6a2c7db8f72413485c801992da8bd5e3feb0a37e59a 6896 main/binary-amd64/Packages
+ 80594633c631edcf0651b3215333756d096f15c1dc271465a9d0658bc96f55d6 1585 main/binary-amd64/Packages.gz
+ b37954b7be9306d2513d9d8990dc8c30f0ee778951ce274f2728f983b9831c88 26102 testing/binary-amd64/Packages
+ 1cb63a4ec63b631606af63306f3874e090ad4c17903be71f35c7d3651fb0df8b 2689 testing/binary-amd64/Packages.gz

@@ -5,14 +5,14 @@ Codename: impish
 Components: main testing
 Architectures: amd64
 Description: Vega Strike Official Packages for Ubuntu (impish)
-Date: Fri, 04 Dec 2026 20:43:53 UTC
+Date: Wed, 23 Dec 2026 21:07:15 UTC
 MD5Sum:
- ba67b2d26c3a5542bd0c67da29b04195 6058 main/binary-amd64/Packages
- 72621bc6e7085584645fc28c3d4f6ba1 1576 main/binary-amd64/Packages.gz
- ad3e29a76a5f5bbcf203b191c504f435 23538 testing/binary-amd64/Packages
- 00c55bd7436695e8ad024da2a5ef3afe 2803 testing/binary-amd64/Packages.gz
+ 44128bb6169e9f517d9ba24bddbc8aae 6906 main/binary-amd64/Packages
+ 02c8d72fafb8708a7ad7268c437b96d7 1588 main/binary-amd64/Packages.gz
+ 779e37098a504e00f7aa686c9b2a2608 26162 testing/binary-amd64/Packages
+ b8a78f9337f2e64ad56b33fb20e4128c 2683 testing/binary-amd64/Packages.gz
 SHA256:
- 622b85291fff9d731a7f49852db936570b0474cc52bc36ae815dc9f855b92a24 6058 main/binary-amd64/Packages
- a9fc0406125f11342bce7c7421a4614b0575f3e0283ff70be6b8cbb9a35fb790 1576 main/binary-amd64/Packages.gz
- f8cfdbbd13e48f382cb3ac0a1274b62264c32abc82401a98d18c82216bd38a3f 23538 testing/binary-amd64/Packages
- 4cfe8996be5e7797f098230c000504b583f24947b6aed97654fb47b1d5c9cba9 2803 testing/binary-amd64/Packages.gz
+ c4966d9c4fb338bf5524dd2904348b3bcf0dce0c4a79d1755ccac8b483fe02f3 6906 main/binary-amd64/Packages
+ 7dfdb276218d60fb44d90aaa27e31acbb0cc68c99d4fdaa7bc08af0f934236b4 1588 main/binary-amd64/Packages.gz
+ 0991dd362eaf77741d5abfc236b4a65a7a8e637301d4402029624580bcd7c265 26162 testing/binary-amd64/Packages
+ 204650a9aaa1a54280e34bb98f1f77720e53f756f4dc72fceed647d7fd03964c 2683 testing/binary-amd64/Packages.gz

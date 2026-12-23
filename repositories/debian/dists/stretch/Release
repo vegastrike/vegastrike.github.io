@@ -5,14 +5,14 @@ Codename: stretch
 Components: main testing
 Architectures: amd64
 Description: Vega Strike Official Packages for Debian (stretch)
-Date: Fri, 04 Dec 2026 20:43:53 UTC
+Date: Wed, 23 Dec 2026 21:07:15 UTC
 MD5Sum:
- 20cdd72c21f3227df6a1d7040f62e00f 4872 main/binary-amd64/Packages
- c1569aab49188796a18dcb9a6b058042 1070 main/binary-amd64/Packages.gz
- 82cc3cf6aa8412ac915333e2d83eb0e0 11312 testing/binary-amd64/Packages
- 6fbc288e938685e7d881cd285a1fba34 1859 testing/binary-amd64/Packages.gz
+ 2fe6c0b6dd3ec9a5ce412de8eb493450 5719 main/binary-amd64/Packages
+ 5159b3b246e2e5f701113add024a8878 1089 main/binary-amd64/Packages.gz
+ 45b07b15a3a66c7eb588eefae341cf9c 13373 testing/binary-amd64/Packages
+ 4209db39768ce68363ae33720070eff5 1767 testing/binary-amd64/Packages.gz
 SHA256:
- b326d53f311c9c8d5f4d0620335493ad45845b2f089bcafa7019068ba54e4947 4872 main/binary-amd64/Packages
- a814dc15e165dbc8487e648feaf72b0fa925c235be96d3a2c542559b4234573b 1070 main/binary-amd64/Packages.gz
- 27c7f1b20b494d2e30378eb89c4f8f40cc6dc062ab2ec05cb567c357dbe2d131 11312 testing/binary-amd64/Packages
- b2ec13c3d14cbf57a01080bcdaeff5e1e710444d5212fe265b872cb1405bf980 1859 testing/binary-amd64/Packages.gz
+ 2cf5006a999cfe5311b11d6f48a035b2d8c1f1b2ebe63e7b9976d34d04565802 5719 main/binary-amd64/Packages
+ 617ff4c36a43f2f226cbbb82cf498f7f6385de8503e869e8c9c79194e583611f 1089 main/binary-amd64/Packages.gz
+ 4c40b5e4f1c7999bbce0fdd4d3e019f08c8265e260e930fa3316b05668b388e8 13373 testing/binary-amd64/Packages
+ c747a1fc8bd02cfbc37a74d7001e0a0fb45c7f8bfdec79c2c187f41324b7bcca 1767 testing/binary-amd64/Packages.gz
