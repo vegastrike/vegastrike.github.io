@@ -17,6 +17,7 @@ permissions:
 
 jobs:
   update-repositories:
+    if: github.repository == 'vegastrike/vegastrike.github.io' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     steps:
       - name: Check out website source
@@ -29,6 +30,8 @@ jobs:
 
       - name: Fetch release metadata and check for changes
         id: fetch
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           python3 scripts/generate_repositories.py --fetch
           if git diff --quiet -- _data/repositories.json _data/checksums_cache.json _data/package_metadata_cache.json; then

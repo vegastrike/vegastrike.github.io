@@ -29,6 +29,7 @@ import tarfile
 import argparse
 from datetime import datetime, timezone
 from xml.sax.saxutils import escape as xml_escape, quoteattr as xml_quoteattr
+import urllib.error
 import urllib.request
 
 WORKSPACE_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
@@ -259,6 +260,12 @@ def get_package_metadata(pkg_type, url, meta_cache):
             meta_cache[url] = meta
             save_metadata_cache(meta_cache)
         return meta
+    except urllib.error.HTTPError as e:
+        if e.code == 403:
+            print(f"Error: HTTP 403 extracting metadata for {url}: {e}", file=sys.stderr)
+            raise
+        print(f"Warning: Failed to extract metadata for {url}: {e}", file=sys.stderr)
+        return None
     except Exception as e:
         print(f"Warning: Failed to extract metadata for {url}: {e}", file=sys.stderr)
         return None
@@ -292,6 +299,11 @@ def get_asset_sha256(asset, cache, download_if_missing=True):
                 cache[url] = sha
                 save_checksums_cache(cache)
             return sha
+        except urllib.error.HTTPError as e:
+            if e.code == 403:
+                print(f"Error: HTTP 403 computing SHA256 for {url}: {e}", file=sys.stderr)
+                raise
+            print(f"Warning: Failed to compute SHA256 for {url}: {e}", file=sys.stderr)
         except Exception as e:
             print(f"Warning: Failed to compute SHA256 for {url}: {e}", file=sys.stderr)
 
@@ -299,13 +311,35 @@ def get_asset_sha256(asset, cache, download_if_missing=True):
 
 def fetch_github_releases(url):
     print(f"Fetching releases from {url}...")
-    req = urllib.request.Request(url, headers={"User-Agent": "VegaStrike-Repo-Generator"})
+    headers = {
+        "User-Agent": "VegaStrike-Repo-Generator",
+        "Accept": "application/vnd.github+json",
+    }
+    token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    req = urllib.request.Request(url, headers=headers)
     try:
-        with urllib.request.urlopen(req) as resp:
-            return json.loads(resp.read().decode("utf-8"))
+        with urllib.request.urlopen(req, timeout=45) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+            if not isinstance(data, list):
+                raise RuntimeError(f"Unexpected GitHub API payload from {url}: expected list, got {type(data).__name__}")
+            return data
+    except urllib.error.HTTPError as e:
+        if e.code == 403:
+            remaining = e.headers.get("X-RateLimit-Remaining", "unknown") if e.headers else "unknown"
+            reset = e.headers.get("X-RateLimit-Reset", "unknown") if e.headers else "unknown"
+            print(
+                f"Error: HTTP 403 fetching {url}: {e} "
+                f"(X-RateLimit-Remaining={remaining}, X-RateLimit-Reset={reset})",
+                file=sys.stderr,
+            )
+            raise RuntimeError(f"HTTP 403 fetching {url}: {e}") from e
+        print(f"Error: HTTP {e.code} fetching {url}: {e}", file=sys.stderr)
+        raise RuntimeError(f"HTTP {e.code} fetching {url}: {e}") from e
     except Exception as e:
         print(f"Error fetching from {url}: {e}", file=sys.stderr)
-        return []
+        raise RuntimeError(f"Failed fetching {url}: {e}") from e
 
 def parse_package_asset(asset, release_tag, repo_source, is_prerelease=False, cache=None):
     filename = asset.get("name", "")
@@ -1523,6 +1557,11 @@ def main():
     parser = argparse.ArgumentParser(description="Vega Strike Linux Repositories Generator")
     parser.add_argument("--fetch", action="store_true", help="Fetch fresh release metadata from GitHub")
     parser.add_argument("--build", action="store_true", help="Generate repository files under repositories/")
+    parser.add_argument(
+        "--allow-shrink",
+        action="store_true",
+        help="Allow _data/repositories.json to shrink by more than 100 entries (manual override)",
+    )
     args = parser.parse_args()
 
     if not args.fetch and not args.build:
@@ -1532,6 +1571,30 @@ def main():
     packages = []
     if args.fetch:
         packages = collect_release_data()
+        if not packages:
+            print(
+                "Error: No package references fetched; refusing to overwrite repositories.json; "
+                "if this is accurate then please have a human submit a PR",
+                file=sys.stderr,
+            )
+            sys.exit(1)
+        if os.path.exists(DATA_FILE) and not args.allow_shrink:
+            try:
+                with open(DATA_FILE, "r", encoding="utf-8") as f:
+                    previous_packages = json.load(f)
+                prev_count = len(previous_packages) if isinstance(previous_packages, list) else 0
+            except Exception as e:
+                print(f"Warning: Could not read existing {DATA_FILE} for shrink check: {e}", file=sys.stderr)
+                prev_count = 0
+            dropped = prev_count - len(packages)
+            if dropped > 100:
+                print(
+                    f"Error: Fetched repository data shrank by {dropped} entries "
+                    f"(previous: {prev_count}, new: {len(packages)}); refusing to overwrite repositories.json; "
+                    "if this is accurate then please have a human submit a PR",
+                    file=sys.stderr,
+                )
+                sys.exit(1)
         os.makedirs(DATA_DIR, exist_ok=True)
         with open(DATA_FILE, "w", encoding="utf-8") as f:
             json.dump(packages, f, indent=2)
