@@ -2,593 +2,698 @@ Package: vsutcs
 Version: 0.10.0
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1456819
-Depends: vega-strike
+Installed-Size: 1456820
+Depends: vega-strike, curl | wget, ca-certificates
 Provides: vegastrike-upon-the-coldest-sea
-Filename: https://github.com/vegastrike/Assets-Production/releases/download/v0.10.0-alpha3/vsUTCS_0.10.0-alpha3.deb
-Size: 716647612
-SHA256: 6754db1334965cc30eed82c5c872a35b5e6768aca490d92738480cd08517b325
+Filename: pool/testing/vsUTCS_0.10.0-alpha3.deb
+Size: 2534
+SHA256: 1061485bbbece7b3c120415312fd24b85dd29b83108ce239671823035b22bc29
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
-Description: Vega Strike: Upon The Coldest Sea Assets
+Description: Vega Strike: Upon The Coldest Sea Assets (downloader installer)
  Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
  fight, and explore in a vast universe.
+ .
+ This lightweight installer package downloads the official verified
+ binary archive directly from Vega Strike GitHub Releases during setup.
 
 Package: vsutcs
 Version: 0.9.1
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1381205
-Depends: vega-strike
+Installed-Size: 1381206
+Depends: vega-strike, curl | wget, ca-certificates
 Provides: vegastrike-upon-the-coldest-sea
-Filename: https://github.com/vegastrike/Assets-Production/releases/download/v0.9.1-beta3/vsUTCS_v0.9.1-beta3.deb
-Size: 694882558
-SHA256: 274f7f88e022a10d3873449daed33ad603f246da20354e5f9672e96c83d362e2
+Filename: pool/testing/vsUTCS_v0.9.1-beta3.deb
+Size: 2532
+SHA256: ac61aff186b79dbe8912e968a7f28a9130bc2d849eb4a425068f3994231a76f5
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
-Description: Vega Strike: Upon The Coldest Sea Assets
+Description: Vega Strike: Upon The Coldest Sea Assets (downloader installer)
  Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
  fight, and explore in a vast universe.
+ .
+ This lightweight installer package downloads the official verified
+ binary archive directly from Vega Strike GitHub Releases during setup.
 
 Package: vsutcs
 Version: 0.9.0
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1381079
-Depends: vega-strike
+Installed-Size: 1381080
+Depends: vega-strike, curl | wget, ca-certificates
 Provides: vegastrike-upon-the-coldest-sea
-Filename: https://github.com/vegastrike/Assets-Production/releases/download/v0.9.0-beta2/vsUTCS_v0.9.0-beta2.deb
-Size: 694359692
-SHA256: fa10bb554d1d5549370ef75df08fd4fc6a306c7b25e272a2451be58bd8650394
+Filename: pool/testing/vsUTCS_v0.9.0-beta2.deb
+Size: 2534
+SHA256: beb1903bb0bed9ae306fdf73382106a163f9253418dc204ecef7f6ac78e40fdc
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
-Description: Vega Strike: Upon The Coldest Sea Assets
+Description: Vega Strike: Upon The Coldest Sea Assets (downloader installer)
  Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
  fight, and explore in a vast universe.
+ .
+ This lightweight installer package downloads the official verified
+ binary archive directly from Vega Strike GitHub Releases during setup.
 
 Package: vsutcs
-Version: 0.8.1-beta1
+Version: 0.8.1~beta1
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1378975
-Depends: vega-strike
+Installed-Size: 1378976
+Depends: vega-strike, curl | wget, ca-certificates
 Provides: vegastrike-upon-the-coldest-sea
-Filename: https://github.com/vegastrike/Assets-Production/releases/download/v0.8.1-beta1/vsUTCS_v0.8.1-beta1.deb
-Size: 694612506
-SHA256: 2924f475ff9c6a1dfb54ae59ad473c8b3a5516f685fc89cecda31d4089a06d00
+Filename: pool/testing/vsUTCS_v0.8.1-beta1.deb
+Size: 2540
+SHA256: b43ce723f85db1003e2ec99ccba900cf6e282dd3577ce645df50b340f61a9ac5
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
-Description: Vega Strike: Upon The Coldest Sea Assets
+Description: Vega Strike: Upon The Coldest Sea Assets (downloader installer)
  Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
  fight, and explore in a vast universe.
+ .
+ This lightweight installer package downloads the official verified
+ binary archive directly from Vega Strike GitHub Releases during setup.
 
 Package: vsutcs
-Version: 0.8.0-beta1
+Version: 0.8.0~beta1
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1378975
-Depends: vega-strike
+Installed-Size: 1378976
+Depends: vega-strike, curl | wget, ca-certificates
 Provides: vegastrike-upon-the-coldest-sea
-Filename: https://github.com/vegastrike/Assets-Production/releases/download/v0.8.0-beta1/vsUTCS_v0.8.0-beta1.deb
-Size: 694617094
-SHA256: 5c4e46ce02d563494c9625d9f00981cccf49e29dce472543931e1f2164ded5f6
+Filename: pool/testing/vsUTCS_v0.8.0-beta1.deb
+Size: 2542
+SHA256: 83d8457a23df1427fbb24befc0c5a27ea0a12ea80f041dd7271aa12533ba0cc5
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
-Description: Vega Strike: Upon The Coldest Sea Assets
+Description: Vega Strike: Upon The Coldest Sea Assets (downloader installer)
  Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
  fight, and explore in a vast universe.
+ .
+ This lightweight installer package downloads the official verified
+ binary archive directly from Vega Strike GitHub Releases during setup.
 
 Package: vsutcs
-Version: 0.8.0-alpha2
+Version: 0.8.0~alpha2
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1378975
-Depends: vega-strike
+Installed-Size: 1378976
+Depends: vega-strike, curl | wget, ca-certificates
 Provides: vegastrike-upon-the-coldest-sea
-Filename: https://github.com/vegastrike/Assets-Production/releases/download/v0.8.0-alpha2/vsUTCS_v0.8.0-alpha2.deb
-Size: 694611232
-SHA256: 1a6cfe37848fb419b9a2f78ef56d5d5c651afbea88f539d0bd5110fe2f273377
+Filename: pool/testing/vsUTCS_v0.8.0-alpha2.deb
+Size: 2544
+SHA256: 855f332287cd654c4ab9cf1d96fcb4497bee9f9ca0da335209de89bb2ba310cf
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
-Description: Vega Strike: Upon The Coldest Sea Assets
+Description: Vega Strike: Upon The Coldest Sea Assets (downloader installer)
  Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
  fight, and explore in a vast universe.
+ .
+ This lightweight installer package downloads the official verified
+ binary archive directly from Vega Strike GitHub Releases during setup.
 
 Package: vsutcs
 Version: 0.8.0
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1378975
-Depends: vega-strike
+Installed-Size: 1378976
+Depends: vega-strike, curl | wget, ca-certificates
 Provides: vegastrike-upon-the-coldest-sea
-Filename: https://github.com/vegastrike/Assets-Production/releases/download/v0.8.0-alpha1/vsUTCS_v0.8.0-alpha1.deb
-Size: 694618000
-SHA256: b6fd05e628c03ca27cb03677543e9726cb3cab64adc8dc4e7a3f29c7ec97cd02
+Filename: pool/testing/vsUTCS_v0.8.0-alpha1.deb
+Size: 2534
+SHA256: b41af74ce77161755554d3bad0342dd4d5b409a12ccac1674cd373152f341555
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
-Description: Vega Strike: Upon The Coldest Sea Assets
+Description: Vega Strike: Upon The Coldest Sea Assets (downloader installer)
  Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
  fight, and explore in a vast universe.
+ .
+ This lightweight installer package downloads the official verified
+ binary archive directly from Vega Strike GitHub Releases during setup.
 
 Package: vsutcs
 Version: 0.7.1
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1378645
-Depends: vega-strike
+Installed-Size: 1378646
+Depends: vega-strike, curl | wget, ca-certificates
 Provides: vegastrike-upon-the-coldest-sea
-Filename: https://github.com/vegastrike/Assets-Production/releases/download/v0.7.1-beta1/vsUTCS_v0.7.1-beta1.deb
-Size: 694593542
-SHA256: f63aa6f7d3802c2ede3b9e9127887bcd6b4ddc8a07d4a2e4fd114284930e1b7d
+Filename: pool/testing/vsUTCS_v0.7.1-beta1.deb
+Size: 2536
+SHA256: 442806e7db8003e062f24975be14dda063d07edef62b39e2247a49beae5dae9f
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
-Description: Vega Strike: Upon The Coldest Sea Assets
+Description: Vega Strike: Upon The Coldest Sea Assets (downloader installer)
  Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
  fight, and explore in a vast universe.
+ .
+ This lightweight installer package downloads the official verified
+ binary archive directly from Vega Strike GitHub Releases during setup.
 
 Package: vsutcs
 Version: 0.7.0
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1378645
-Depends: vega-strike
+Installed-Size: 1378646
+Depends: vega-strike, curl | wget, ca-certificates
 Provides: vegastrike-upon-the-coldest-sea
-Filename: https://github.com/vegastrike/Assets-Production/releases/download/v0.7.0-beta4/vsUTCS_v0.7.0-beta4.deb
-Size: 694594228
-SHA256: 45176024b0a242d9731991dfba8f9c67bfb8fa60cdf59b9b1a5cc53782de7949
+Filename: pool/testing/vsUTCS_v0.7.0-beta4.deb
+Size: 2536
+SHA256: 95e9b8e90e87e7c10ee6b49d4921a6022f2385f8700505988a349bd8a3279e16
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
-Description: Vega Strike: Upon The Coldest Sea Assets
+Description: Vega Strike: Upon The Coldest Sea Assets (downloader installer)
  Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
  fight, and explore in a vast universe.
+ .
+ This lightweight installer package downloads the official verified
+ binary archive directly from Vega Strike GitHub Releases during setup.
 
 Package: vsutcs
 Version: 0.6.0
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1378606
-Depends: vega-strike
+Installed-Size: 1378607
+Depends: vega-strike, curl | wget, ca-certificates
 Provides: vegastrike-upon-the-coldest-sea
-Filename: https://github.com/vegastrike/Assets-Production/releases/download/v0.6.1/vsUTCS_v0.6.1.deb
-Size: 694627678
-SHA256: 54de2a2bfb982a4828cc26876cca55265653c761e4a75363056d247a3c8646c7
+Filename: pool/testing/vsUTCS_v0.6.1.deb
+Size: 2528
+SHA256: b72279ea2b8856a7217028dbc73b2605a305739b8907c55944439987090485d9
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
-Description: Vega Strike: Upon The Coldest Sea Assets
+Description: Vega Strike: Upon The Coldest Sea Assets (downloader installer)
  Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
  fight, and explore in a vast universe.
+ .
+ This lightweight installer package downloads the official verified
+ binary archive directly from Vega Strike GitHub Releases during setup.
 
 Package: vsubp
 Version: 0.1.3
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 136886
-Depends: vega-strike
+Installed-Size: 136887
+Depends: vega-strike, curl | wget, ca-certificates
 Provides: vsu-black-paralysis
-Filename: https://github.com/vegastrike/vsu-black-paralysis/releases/download/v0.1.3/vsubp_0.1.3.deb
-Size: 123774356
-SHA256: b066d667800d522daa62b2f01252a0173f23c511a1dea1ca63c81a7bd708020d
+Filename: pool/testing/vsubp_0.1.3.deb
+Size: 2488
+SHA256: a8d70fc57213c81d08ca9f95e85a8b0520a251679da08d19af961d138951de66
 Section: games
 Priority: optional
 Homepage: https://www.vega-strike.org
-Description: VSU: Black Paralysis Assets
+Description: VSU: Black Paralysis Assets (downloader installer)
  Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
  fight, and explore in a vast universe.
+ .
+ This lightweight installer package downloads the official verified
+ binary archive directly from Vega Strike GitHub Releases during setup.
 
 Package: vsubp
 Version: 0.1.2
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 136922
-Depends: vega-strike
+Installed-Size: 136923
+Depends: vega-strike, curl | wget, ca-certificates
 Provides: vsu-black-paralysis
-Filename: https://github.com/vegastrike/vsu-black-paralysis/releases/download/v0.1.2/vsubp_0.1.2.deb
-Size: 123789612
-SHA256: c3a974f9252564bf0685e4bd6730dfa117e55159b10184fb88f4601455aa32a6
+Filename: pool/testing/vsubp_0.1.2.deb
+Size: 2490
+SHA256: 2c3757c74edf2bec91e5a105329ffc48b652ee6159ae03934d4a7001ceeec419
 Section: games
 Priority: optional
 Homepage: https://www.vega-strike.org
-Description: VSU: Black Paralysis Assets
+Description: VSU: Black Paralysis Assets (downloader installer)
  Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
  fight, and explore in a vast universe.
+ .
+ This lightweight installer package downloads the official verified
+ binary archive directly from Vega Strike GitHub Releases during setup.
 
 Package: vsubp
-Version: v0.1.1
+Version: 0.1.1
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 136922
-Depends: vega-strike
+Installed-Size: 136923
+Depends: vega-strike, curl | wget, ca-certificates
 Provides: vsu-black-paralysis
-Filename: https://github.com/vegastrike/vsu-black-paralysis/releases/download/v0.1.1/vsubp_v0.1.1.deb
-Size: 123780282
-SHA256: 8dc26869702fdd345a3a7103207e515a03d0d377f24991a559f906781784eb6c
+Filename: pool/testing/vsubp_v0.1.1.deb
+Size: 2490
+SHA256: c5b423ba0855b022bb8c576aeac264af3721b851621af5a22af360ea3fc6b34f
 Section: games
 Priority: optional
 Homepage: https://www.vega-strike.org
-Description: VSU: Black Paralysis Assets
+Description: VSU: Black Paralysis Assets (downloader installer)
  Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
  fight, and explore in a vast universe.
+ .
+ This lightweight installer package downloads the official verified
+ binary archive directly from Vega Strike GitHub Releases during setup.
 
 Package: vsubp
-Version: v0.1.0
+Version: 0.1.0
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 136922
-Depends: vega-strike
+Installed-Size: 136923
+Depends: vega-strike, curl | wget, ca-certificates
 Provides: vsu-black-paralysis
-Filename: https://github.com/vegastrike/vsu-black-paralysis/releases/download/v0.1.0/vsubp_v0.1.0.deb
-Size: 123776864
-SHA256: 6bde122f8fa84d0b22630aeda076fded77b457e3aa9b669aeb0aa190f9be1799
+Filename: pool/testing/vsubp_v0.1.0.deb
+Size: 2488
+SHA256: 945c684596eec9adb31711a4ce04068661584e671f1f7ba76e72ff5b44961ea8
 Section: games
 Priority: optional
 Homepage: https://www.vega-strike.org
-Description: VSU: Black Paralysis Assets
+Description: VSU: Black Paralysis Assets (downloader installer)
  Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
  fight, and explore in a vast universe.
+ .
+ This lightweight installer package downloads the official verified
+ binary archive directly from Vega Strike GitHub Releases during setup.
 
 Package: vega-strike
-Version: 0.9.1-beta4
+Version: 0.9.1~beta4
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 244981
-Depends: freeglut3, libapparmor1, libasound2, libasyncns0, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-program-options1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcairo2, libcairo-gobject2, libcap2, libdatrie1, libdbus-1-3, libdecor-0-0, libdrm2, libepoxy0, libexpat1, libffi8, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgbm1, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgtk-3-0, libharfbuzz0b, libice6, libicu70, libjpeg-turbo8, liblz4-1, liblzma5, libmd0, libmount1, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.10, libsdl2-2.0-0, libselinux1, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwayland-server0, libx11-6, libx11-xcb1, libxau6, libxcb1, libxcb-randr0, libxcb-render0, libxcb-shm0, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxss1, libxt6, libxxf86vm1, libzstd1, zlib1g
+Installed-Size: 244982
+Depends: freeglut3, libapparmor1, libasound2, libasyncns0, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-program-options1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcairo2, libcairo-gobject2, libcap2, libdatrie1, libdbus-1-3, libdecor-0-0, libdrm2, libepoxy0, libexpat1, libffi8, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgbm1, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgtk-3-0, libharfbuzz0b, libice6, libicu70, libjpeg-turbo8, liblz4-1, liblzma5, libmd0, libmount1, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.10, libsdl2-2.0-0, libselinux1, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwayland-server0, libx11-6, libx11-xcb1, libxau6, libxcb1, libxcb-randr0, libxcb-render0, libxcb-shm0, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxss1, libxt6, libxxf86vm1, libzstd1, zlib1g, curl | wget, ca-certificates
 Provides: vegastrike
-Filename: https://github.com/vegastrike/Vega-Strike-Engine-Source/releases/download/v0.9.1-beta4/Vega-Strike_v0.9.1-beta4-GLVND-Linuxmint-vanessa_x86_64.deb
-Size: 78435916
-SHA256: fd5c7dff8d1a8a73b85f81d808898e97d7b777585269ebe680716e9638a8bea7
+Filename: pool/testing/Vega-Strike_v0.9.1-beta4-GLVND-Linuxmint-vanessa_x86_64.deb
+Size: 3200
+SHA256: 766dee9b4f0ee4402d4242451613dbfad4ff65f92dac9fcd583b9dfed207b1e8
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
-Description: Vega Strike Engine
+Description: Vega Strike Engine (downloader installer)
  Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
  fight, and explore in a vast universe.
+ .
+ This lightweight installer package downloads the official verified
+ binary archive directly from Vega Strike GitHub Releases during setup.
 
 Package: vega-strike
-Version: 0.9.1-beta3
+Version: 0.9.1~beta3
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 244981
-Depends: freeglut3, libapparmor1, libasound2, libasyncns0, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-program-options1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcairo2, libcairo-gobject2, libcap2, libdatrie1, libdbus-1-3, libdecor-0-0, libdrm2, libepoxy0, libexpat1, libffi8, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgbm1, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgtk-3-0, libharfbuzz0b, libice6, libicu70, libjpeg-turbo8, liblz4-1, liblzma5, libmd0, libmount1, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.10, libsdl2-2.0-0, libselinux1, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwayland-server0, libx11-6, libx11-xcb1, libxau6, libxcb1, libxcb-randr0, libxcb-render0, libxcb-shm0, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxss1, libxt6, libxxf86vm1, libzstd1, zlib1g
+Installed-Size: 244982
+Depends: freeglut3, libapparmor1, libasound2, libasyncns0, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-program-options1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcairo2, libcairo-gobject2, libcap2, libdatrie1, libdbus-1-3, libdecor-0-0, libdrm2, libepoxy0, libexpat1, libffi8, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgbm1, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgtk-3-0, libharfbuzz0b, libice6, libicu70, libjpeg-turbo8, liblz4-1, liblzma5, libmd0, libmount1, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.10, libsdl2-2.0-0, libselinux1, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwayland-server0, libx11-6, libx11-xcb1, libxau6, libxcb1, libxcb-randr0, libxcb-render0, libxcb-shm0, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxss1, libxt6, libxxf86vm1, libzstd1, zlib1g, curl | wget, ca-certificates
 Provides: vegastrike
-Filename: https://github.com/vegastrike/Vega-Strike-Engine-Source/releases/download/v0.9.1-beta3/Vega-Strike_v0.9.1-beta3-GLVND-Linuxmint-vanessa_x86_64.deb
-Size: 78435914
-SHA256: 6b219a1cbda77459dd74f0b8077625ea2e3bb16cfe487647f742038e87b90bab
+Filename: pool/testing/Vega-Strike_v0.9.1-beta3-GLVND-Linuxmint-vanessa_x86_64.deb
+Size: 3198
+SHA256: 8dc2292e0ae7a0f6f231d951b990f1c6319a1703064093af8a188d685fab9cb1
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
-Description: Vega Strike Engine
+Description: Vega Strike Engine (downloader installer)
  Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
  fight, and explore in a vast universe.
+ .
+ This lightweight installer package downloads the official verified
+ binary archive directly from Vega Strike GitHub Releases during setup.
 
 Package: vega-strike
-Version: 0.9.1-beta2
+Version: 0.9.1~beta2
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 244981
-Depends: freeglut3, libapparmor1, libasound2, libasyncns0, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-program-options1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcairo2, libcairo-gobject2, libcap2, libdatrie1, libdbus-1-3, libdecor-0-0, libdrm2, libepoxy0, libexpat1, libffi8, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgbm1, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgtk-3-0, libharfbuzz0b, libice6, libicu70, libjpeg-turbo8, liblz4-1, liblzma5, libmd0, libmount1, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.10, libsdl2-2.0-0, libselinux1, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwayland-server0, libx11-6, libx11-xcb1, libxau6, libxcb1, libxcb-randr0, libxcb-render0, libxcb-shm0, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxss1, libxt6, libxxf86vm1, libzstd1, zlib1g
+Installed-Size: 244982
+Depends: freeglut3, libapparmor1, libasound2, libasyncns0, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-program-options1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcairo2, libcairo-gobject2, libcap2, libdatrie1, libdbus-1-3, libdecor-0-0, libdrm2, libepoxy0, libexpat1, libffi8, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgbm1, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgtk-3-0, libharfbuzz0b, libice6, libicu70, libjpeg-turbo8, liblz4-1, liblzma5, libmd0, libmount1, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.10, libsdl2-2.0-0, libselinux1, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwayland-server0, libx11-6, libx11-xcb1, libxau6, libxcb1, libxcb-randr0, libxcb-render0, libxcb-shm0, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxss1, libxt6, libxxf86vm1, libzstd1, zlib1g, curl | wget, ca-certificates
 Provides: vegastrike
-Filename: https://github.com/vegastrike/Vega-Strike-Engine-Source/releases/download/v0.9.1-beta2/Vega-Strike_v0.9.1-beta2-GLVND-Linuxmint-vanessa_x86_64.deb
-Size: 78436040
-SHA256: 041b92288384510f48bf13ce7155d041fa76991ddedb17d5a276c8eb6da5db71
+Filename: pool/testing/Vega-Strike_v0.9.1-beta2-GLVND-Linuxmint-vanessa_x86_64.deb
+Size: 3200
+SHA256: 5318136cc53e86b71c6d8a06f6a234c1610b3fe73d09cab7997282af733eac24
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
-Description: Vega Strike Engine
+Description: Vega Strike Engine (downloader installer)
  Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
  fight, and explore in a vast universe.
+ .
+ This lightweight installer package downloads the official verified
+ binary archive directly from Vega Strike GitHub Releases during setup.
 
 Package: vega-strike
-Version: 0.9.0-beta3
+Version: 0.9.0~beta3
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 250685
-Depends: freeglut3, libapparmor1, libasound2, libasyncns0, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-program-options1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcairo2, libcairo-gobject2, libcap2, libdatrie1, libdbus-1-3, libdecor-0-0, libdrm2, libepoxy0, libexpat1, libffi8, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgbm1, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgtk-3-0, libharfbuzz0b, libice6, libicu70, libjpeg-turbo8, liblz4-1, liblzma5, libmd0, libmount1, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.10, libsdl2-2.0-0, libselinux1, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwayland-server0, libx11-6, libx11-xcb1, libxau6, libxcb1, libxcb-randr0, libxcb-render0, libxcb-shm0, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxss1, libxt6, libxxf86vm1, libzstd1, zlib1g
+Installed-Size: 250686
+Depends: freeglut3, libapparmor1, libasound2, libasyncns0, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-program-options1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcairo2, libcairo-gobject2, libcap2, libdatrie1, libdbus-1-3, libdecor-0-0, libdrm2, libepoxy0, libexpat1, libffi8, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgbm1, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgtk-3-0, libharfbuzz0b, libice6, libicu70, libjpeg-turbo8, liblz4-1, liblzma5, libmd0, libmount1, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.10, libsdl2-2.0-0, libselinux1, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwayland-server0, libx11-6, libx11-xcb1, libxau6, libxcb1, libxcb-randr0, libxcb-render0, libxcb-shm0, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxss1, libxt6, libxxf86vm1, libzstd1, zlib1g, curl | wget, ca-certificates
 Provides: vegastrike
-Filename: https://github.com/vegastrike/Vega-Strike-Engine-Source/releases/download/v0.9.0-beta3/Vega-Strike_v0.9.0-beta3-GLVND-Linuxmint-vanessa_x86_64.deb
-Size: 79734788
-SHA256: bd2449f502c860e376ee3c7fb666dbfcddd573b8cd013c864530cfc08a0de38f
+Filename: pool/testing/Vega-Strike_v0.9.0-beta3-GLVND-Linuxmint-vanessa_x86_64.deb
+Size: 3198
+SHA256: cb1218818cdb92c473bfa1669df14fc4a39ee7eb3a2c1bf41a7084fabf002b7f
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
-Description: Vega Strike Engine
+Description: Vega Strike Engine (downloader installer)
  Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
  fight, and explore in a vast universe.
+ .
+ This lightweight installer package downloads the official verified
+ binary archive directly from Vega Strike GitHub Releases during setup.
 
 Package: vega-strike
-Version: 0.9.0-beta2
+Version: 0.9.0~beta2
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 250470
-Depends: freeglut3, libapparmor1, libasound2, libasyncns0, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-program-options1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcairo2, libcairo-gobject2, libcap2, libdatrie1, libdbus-1-3, libdecor-0-0, libdrm2, libepoxy0, libexpat1, libffi8, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgbm1, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgtk-3-0, libharfbuzz0b, libice6, libicu70, libjpeg-turbo8, liblz4-1, liblzma5, libmd0, libmount1, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.10, libsdl2-2.0-0, libselinux1, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwayland-server0, libx11-6, libx11-xcb1, libxau6, libxcb1, libxcb-randr0, libxcb-render0, libxcb-shm0, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxss1, libxt6, libxxf86vm1, libzstd1, zlib1g
+Installed-Size: 250471
+Depends: freeglut3, libapparmor1, libasound2, libasyncns0, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-program-options1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcairo2, libcairo-gobject2, libcap2, libdatrie1, libdbus-1-3, libdecor-0-0, libdrm2, libepoxy0, libexpat1, libffi8, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgbm1, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgtk-3-0, libharfbuzz0b, libice6, libicu70, libjpeg-turbo8, liblz4-1, liblzma5, libmd0, libmount1, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.10, libsdl2-2.0-0, libselinux1, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwayland-server0, libx11-6, libx11-xcb1, libxau6, libxcb1, libxcb-randr0, libxcb-render0, libxcb-shm0, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxss1, libxt6, libxxf86vm1, libzstd1, zlib1g, curl | wget, ca-certificates
 Provides: vegastrike
-Filename: https://github.com/vegastrike/Vega-Strike-Engine-Source/releases/download/v0.9.0-beta2/Vega-Strike_v0.9.0-beta2-GLVND-Linuxmint-vanessa_x86_64.deb
-Size: 79648598
-SHA256: b3df4c7b5bc0fb04df8b04416a6fee4384416b1715b4dfc33483bec56f382d4c
+Filename: pool/testing/Vega-Strike_v0.9.0-beta2-GLVND-Linuxmint-vanessa_x86_64.deb
+Size: 3196
+SHA256: 5455774e2f578bf69b1c3f0cd7eaa1d651a1612cda5670d99e55a6fbfcdea77e
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
-Description: Vega Strike Engine
+Description: Vega Strike Engine (downloader installer)
  Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
  fight, and explore in a vast universe.
+ .
+ This lightweight installer package downloads the official verified
+ binary archive directly from Vega Strike GitHub Releases during setup.
 
 Package: vega-strike
-Version: 0.9.0-beta1
+Version: 0.9.0~beta1
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 249345
-Depends: freeglut3, libapparmor1, libasound2, libasyncns0, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcairo2, libcairo-gobject2, libcap2, libdatrie1, libdbus-1-3, libdecor-0-0, libdrm2, libepoxy0, libexpat1, libffi8, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgbm1, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgtk-3-0, libharfbuzz0b, libice6, libicu70, libjpeg-turbo8, liblz4-1, liblzma5, libmd0, libmount1, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.10, libsdl2-2.0-0, libselinux1, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwayland-server0, libx11-6, libx11-xcb1, libxau6, libxcb1, libxcb-randr0, libxcb-render0, libxcb-shm0, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxss1, libxt6, libxxf86vm1, libzstd1, zlib1g
+Installed-Size: 249346
+Depends: freeglut3, libapparmor1, libasound2, libasyncns0, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcairo2, libcairo-gobject2, libcap2, libdatrie1, libdbus-1-3, libdecor-0-0, libdrm2, libepoxy0, libexpat1, libffi8, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgbm1, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgtk-3-0, libharfbuzz0b, libice6, libicu70, libjpeg-turbo8, liblz4-1, liblzma5, libmd0, libmount1, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.10, libsdl2-2.0-0, libselinux1, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwayland-server0, libx11-6, libx11-xcb1, libxau6, libxcb1, libxcb-randr0, libxcb-render0, libxcb-shm0, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxss1, libxt6, libxxf86vm1, libzstd1, zlib1g, curl | wget, ca-certificates
 Provides: vegastrike
-Filename: https://github.com/vegastrike/Vega-Strike-Engine-Source/releases/download/v0.9.0-beta1/Vega-Strike_v0.9.0-beta1-GLVND-Linuxmint-vanessa_x86_64.deb
-Size: 79313814
-SHA256: ce1591a129b4c6990f6e02abf924511f055963e3ea23d20e1114f4ad3ea45803
+Filename: pool/testing/Vega-Strike_v0.9.0-beta1-GLVND-Linuxmint-vanessa_x86_64.deb
+Size: 3182
+SHA256: 8272ad1eb55bff111ecf1ac13bd080e457538b53589f6b3288d3e2e28e297f68
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
-Description: Vega Strike Engine
+Description: Vega Strike Engine (downloader installer)
  Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
  fight, and explore in a vast universe.
+ .
+ This lightweight installer package downloads the official verified
+ binary archive directly from Vega Strike GitHub Releases during setup.
 
 Package: vega-strike
-Version: 0.9.0-alpha16
+Version: 0.9.0~alpha16
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 249345
-Depends: freeglut3, libapparmor1, libasound2, libasyncns0, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcairo2, libcairo-gobject2, libcap2, libdatrie1, libdbus-1-3, libdecor-0-0, libdrm2, libepoxy0, libexpat1, libffi8, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgbm1, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgtk-3-0, libharfbuzz0b, libice6, libicu70, libjpeg-turbo8, liblz4-1, liblzma5, libmd0, libmount1, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.10, libsdl2-2.0-0, libselinux1, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwayland-server0, libx11-6, libx11-xcb1, libxau6, libxcb1, libxcb-randr0, libxcb-render0, libxcb-shm0, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxss1, libxt6, libxxf86vm1, libzstd1, zlib1g
+Installed-Size: 249346
+Depends: freeglut3, libapparmor1, libasound2, libasyncns0, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcairo2, libcairo-gobject2, libcap2, libdatrie1, libdbus-1-3, libdecor-0-0, libdrm2, libepoxy0, libexpat1, libffi8, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgbm1, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgtk-3-0, libharfbuzz0b, libice6, libicu70, libjpeg-turbo8, liblz4-1, liblzma5, libmd0, libmount1, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.10, libsdl2-2.0-0, libselinux1, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwayland-server0, libx11-6, libx11-xcb1, libxau6, libxcb1, libxcb-randr0, libxcb-render0, libxcb-shm0, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxss1, libxt6, libxxf86vm1, libzstd1, zlib1g, curl | wget, ca-certificates
 Provides: vegastrike
-Filename: https://github.com/vegastrike/Vega-Strike-Engine-Source/releases/download/v0.9.0-alpha16/Vega-Strike_v0.9.0-alpha16-GLVND-Linuxmint-vanessa_x86_64.deb
-Size: 79313786
-SHA256: 1b5765d2659273517aff637e864bef444ab1fd1ea503dc052d218d78c2786b9f
+Filename: pool/testing/Vega-Strike_v0.9.0-alpha16-GLVND-Linuxmint-vanessa_x86_64.deb
+Size: 3196
+SHA256: e3f83dc3b6300a13432eb7b28de20ae64730222861b9864bd8b4c9a4195c72de
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
-Description: Vega Strike Engine
+Description: Vega Strike Engine (downloader installer)
  Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
  fight, and explore in a vast universe.
+ .
+ This lightweight installer package downloads the official verified
+ binary archive directly from Vega Strike GitHub Releases during setup.
 
 Package: vega-strike
-Version: 0.9.0-alpha15
+Version: 0.9.0~alpha15
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 249345
-Depends: freeglut3, libapparmor1, libasound2, libasyncns0, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcairo2, libcairo-gobject2, libcap2, libdatrie1, libdbus-1-3, libdecor-0-0, libdrm2, libepoxy0, libexpat1, libffi8, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgbm1, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgtk-3-0, libharfbuzz0b, libice6, libicu70, libjpeg-turbo8, liblz4-1, liblzma5, libmd0, libmount1, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.10, libsdl2-2.0-0, libselinux1, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwayland-server0, libx11-6, libx11-xcb1, libxau6, libxcb1, libxcb-randr0, libxcb-render0, libxcb-shm0, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxss1, libxt6, libxxf86vm1, libzstd1, zlib1g
+Installed-Size: 249346
+Depends: freeglut3, libapparmor1, libasound2, libasyncns0, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcairo2, libcairo-gobject2, libcap2, libdatrie1, libdbus-1-3, libdecor-0-0, libdrm2, libepoxy0, libexpat1, libffi8, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgbm1, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgtk-3-0, libharfbuzz0b, libice6, libicu70, libjpeg-turbo8, liblz4-1, liblzma5, libmd0, libmount1, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.10, libsdl2-2.0-0, libselinux1, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwayland-server0, libx11-6, libx11-xcb1, libxau6, libxcb1, libxcb-randr0, libxcb-render0, libxcb-shm0, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxss1, libxt6, libxxf86vm1, libzstd1, zlib1g, curl | wget, ca-certificates
 Provides: vegastrike
-Filename: https://github.com/vegastrike/Vega-Strike-Engine-Source/releases/download/v0.9.0-alpha15/Vega-Strike_v0.9.0-alpha15-GLVND-Linuxmint-vanessa_x86_64.deb
-Size: 79313814
-SHA256: da37edd0e8516f99f880f225a616529b571e37e912930a732d8f5d7eda9c4147
+Filename: pool/testing/Vega-Strike_v0.9.0-alpha15-GLVND-Linuxmint-vanessa_x86_64.deb
+Size: 3192
+SHA256: 6891affa1da62aa256f382ab17819dde447d86327cfcc35ce2cf4fe384440e36
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
-Description: Vega Strike Engine
+Description: Vega Strike Engine (downloader installer)
  Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
  fight, and explore in a vast universe.
+ .
+ This lightweight installer package downloads the official verified
+ binary archive directly from Vega Strike GitHub Releases during setup.
 
 Package: vega-strike
-Version: 0.9.0-alpha14
+Version: 0.9.0~alpha14
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 249345
-Depends: freeglut3, libapparmor1, libasound2, libasyncns0, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcairo2, libcairo-gobject2, libcap2, libdatrie1, libdbus-1-3, libdecor-0-0, libdrm2, libepoxy0, libexpat1, libffi8, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgbm1, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgtk-3-0, libharfbuzz0b, libice6, libicu70, libjpeg-turbo8, liblz4-1, liblzma5, libmd0, libmount1, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.10, libsdl2-2.0-0, libselinux1, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwayland-server0, libx11-6, libx11-xcb1, libxau6, libxcb1, libxcb-randr0, libxcb-render0, libxcb-shm0, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxss1, libxt6, libxxf86vm1, libzstd1, zlib1g
+Installed-Size: 249346
+Depends: freeglut3, libapparmor1, libasound2, libasyncns0, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcairo2, libcairo-gobject2, libcap2, libdatrie1, libdbus-1-3, libdecor-0-0, libdrm2, libepoxy0, libexpat1, libffi8, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgbm1, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgtk-3-0, libharfbuzz0b, libice6, libicu70, libjpeg-turbo8, liblz4-1, liblzma5, libmd0, libmount1, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.10, libsdl2-2.0-0, libselinux1, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwayland-server0, libx11-6, libx11-xcb1, libxau6, libxcb1, libxcb-randr0, libxcb-render0, libxcb-shm0, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxss1, libxt6, libxxf86vm1, libzstd1, zlib1g, curl | wget, ca-certificates
 Provides: vegastrike
-Filename: https://github.com/vegastrike/Vega-Strike-Engine-Source/releases/download/v0.9.0-alpha14/Vega-Strike_v0.9.0-alpha14-GLVND-Linuxmint-vanessa_x86_64.deb
-Size: 79313824
-SHA256: 981e212aff8e73f14249f25658e8190ada1a655d2f54e5c48ec770005f3533cc
+Filename: pool/testing/Vega-Strike_v0.9.0-alpha14-GLVND-Linuxmint-vanessa_x86_64.deb
+Size: 3192
+SHA256: e4ba80c3a3c3ca9df4469e091e054e6591046fe2a6dad849a9aa45278a85b9de
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
-Description: Vega Strike Engine
+Description: Vega Strike Engine (downloader installer)
  Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
  fight, and explore in a vast universe.
+ .
+ This lightweight installer package downloads the official verified
+ binary archive directly from Vega Strike GitHub Releases during setup.
 
 Package: vega-strike
-Version: 0.9.0-alpha13
+Version: 0.9.0~alpha13
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 249345
-Depends: freeglut3, libapparmor1, libasound2, libasyncns0, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcairo2, libcairo-gobject2, libcap2, libdatrie1, libdbus-1-3, libdecor-0-0, libdrm2, libepoxy0, libexpat1, libffi8, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgbm1, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgtk-3-0, libharfbuzz0b, libice6, libicu70, libjpeg-turbo8, liblz4-1, liblzma5, libmd0, libmount1, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.10, libsdl2-2.0-0, libselinux1, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwayland-server0, libx11-6, libx11-xcb1, libxau6, libxcb1, libxcb-randr0, libxcb-render0, libxcb-shm0, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxss1, libxt6, libxxf86vm1, libzstd1, zlib1g
+Installed-Size: 249346
+Depends: freeglut3, libapparmor1, libasound2, libasyncns0, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcairo2, libcairo-gobject2, libcap2, libdatrie1, libdbus-1-3, libdecor-0-0, libdrm2, libepoxy0, libexpat1, libffi8, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgbm1, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgtk-3-0, libharfbuzz0b, libice6, libicu70, libjpeg-turbo8, liblz4-1, liblzma5, libmd0, libmount1, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.10, libsdl2-2.0-0, libselinux1, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwayland-server0, libx11-6, libx11-xcb1, libxau6, libxcb1, libxcb-randr0, libxcb-render0, libxcb-shm0, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxss1, libxt6, libxxf86vm1, libzstd1, zlib1g, curl | wget, ca-certificates
 Provides: vegastrike
-Filename: https://github.com/vegastrike/Vega-Strike-Engine-Source/releases/download/v0.9.0-alpha13/Vega-Strike_v0.9.0-alpha13-GLVND-Linuxmint-vanessa_x86_64.deb
-Size: 79313876
-SHA256: 3cdb2a68ebbd01c639ea242e45f88293694040ac0561a63b2297690a04a5b57f
+Filename: pool/testing/Vega-Strike_v0.9.0-alpha13-GLVND-Linuxmint-vanessa_x86_64.deb
+Size: 3194
+SHA256: e1d04c4e8e2a3789153a2ec2d61fc78bed9a64aae8379e4042aacf5fc18e83ed
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
-Description: Vega Strike Engine
+Description: Vega Strike Engine (downloader installer)
  Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
  fight, and explore in a vast universe.
+ .
+ This lightweight installer package downloads the official verified
+ binary archive directly from Vega Strike GitHub Releases during setup.
 
 Package: vega-strike
-Version: 0.9.0-alpha12
+Version: 0.9.0~alpha12
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 249345
-Depends: freeglut3, libapparmor1, libasound2, libasyncns0, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcairo2, libcairo-gobject2, libcap2, libdatrie1, libdbus-1-3, libdecor-0-0, libdrm2, libepoxy0, libexpat1, libffi8, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgbm1, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgtk-3-0, libharfbuzz0b, libice6, libicu70, libjpeg-turbo8, liblz4-1, liblzma5, libmd0, libmount1, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.10, libsdl2-2.0-0, libselinux1, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwayland-server0, libx11-6, libx11-xcb1, libxau6, libxcb1, libxcb-randr0, libxcb-render0, libxcb-shm0, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxss1, libxt6, libxxf86vm1, libzstd1, zlib1g
+Installed-Size: 249346
+Depends: freeglut3, libapparmor1, libasound2, libasyncns0, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcairo2, libcairo-gobject2, libcap2, libdatrie1, libdbus-1-3, libdecor-0-0, libdrm2, libepoxy0, libexpat1, libffi8, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgbm1, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgtk-3-0, libharfbuzz0b, libice6, libicu70, libjpeg-turbo8, liblz4-1, liblzma5, libmd0, libmount1, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.10, libsdl2-2.0-0, libselinux1, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwayland-server0, libx11-6, libx11-xcb1, libxau6, libxcb1, libxcb-randr0, libxcb-render0, libxcb-shm0, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxss1, libxt6, libxxf86vm1, libzstd1, zlib1g, curl | wget, ca-certificates
 Provides: vegastrike
-Filename: https://github.com/vegastrike/Vega-Strike-Engine-Source/releases/download/v0.9.0-alpha12/Vega-Strike_v0.9.0-alpha12-GLVND-Linuxmint-vanessa_x86_64.deb
-Size: 79313784
-SHA256: cb7f592f3fc7a579e93931044ce67138020c11ce34a4d2ee9ec09ab70763097e
+Filename: pool/testing/Vega-Strike_v0.9.0-alpha12-GLVND-Linuxmint-vanessa_x86_64.deb
+Size: 3196
+SHA256: 2c8ff25861ad3dca51b221fe3073e5af7e21ab65a5f55417882e3c37ad435afc
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
-Description: Vega Strike Engine
+Description: Vega Strike Engine (downloader installer)
  Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
  fight, and explore in a vast universe.
+ .
+ This lightweight installer package downloads the official verified
+ binary archive directly from Vega Strike GitHub Releases during setup.
 
 Package: vega-strike
-Version: 0.9.0-alpha11
+Version: 0.9.0~alpha11
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 248985
-Depends: freeglut3, libapparmor1, libasound2, libasyncns0, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcairo2, libcairo-gobject2, libcap2, libdatrie1, libdbus-1-3, libdecor-0-0, libdrm2, libepoxy0, libexpat1, libffi8, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgbm1, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgtk-3-0, libharfbuzz0b, libice6, libicu70, libjpeg-turbo8, liblz4-1, liblzma5, libmd0, libmount1, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.10, libsdl2-2.0-0, libselinux1, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwayland-server0, libx11-6, libx11-xcb1, libxau6, libxcb1, libxcb-randr0, libxcb-render0, libxcb-shm0, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxss1, libxt6, libxxf86vm1, libzstd1, zlib1g
+Installed-Size: 248986
+Depends: freeglut3, libapparmor1, libasound2, libasyncns0, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcairo2, libcairo-gobject2, libcap2, libdatrie1, libdbus-1-3, libdecor-0-0, libdrm2, libepoxy0, libexpat1, libffi8, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgbm1, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgtk-3-0, libharfbuzz0b, libice6, libicu70, libjpeg-turbo8, liblz4-1, liblzma5, libmd0, libmount1, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.10, libsdl2-2.0-0, libselinux1, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwayland-server0, libx11-6, libx11-xcb1, libxau6, libxcb1, libxcb-randr0, libxcb-render0, libxcb-shm0, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxss1, libxt6, libxxf86vm1, libzstd1, zlib1g, curl | wget, ca-certificates
 Provides: vegastrike
-Filename: https://github.com/vegastrike/Vega-Strike-Engine-Source/releases/download/v0.9.0-alpha11/Vega-Strike_v0.9.0-alpha11-GLVND-Linuxmint-vanessa_x86_64.deb
-Size: 79185778
-SHA256: 5204684244555060b43302f5db1b44602079ed0a69e6d5dea0a6953120e6d699
+Filename: pool/testing/Vega-Strike_v0.9.0-alpha11-GLVND-Linuxmint-vanessa_x86_64.deb
+Size: 3190
+SHA256: dccbfae7f8cd9cf8dd00007833bcb9b8fb82cdf0dfa8f74fcde562ee3a63035a
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
-Description: Vega Strike Engine
+Description: Vega Strike Engine (downloader installer)
  Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
  fight, and explore in a vast universe.
+ .
+ This lightweight installer package downloads the official verified
+ binary archive directly from Vega Strike GitHub Releases during setup.
 
 Package: vega-strike
-Version: 0.9.0-alpha10
+Version: 0.9.0~alpha10
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 248548
-Depends: freeglut3, libapparmor1, libasound2, libasyncns0, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcairo2, libcairo-gobject2, libcap2, libdatrie1, libdbus-1-3, libdecor-0-0, libdrm2, libepoxy0, libexpat1, libffi8, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgbm1, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgtk-3-0, libharfbuzz0b, libice6, libicu70, libjpeg-turbo8, liblz4-1, liblzma5, libmd0, libmount1, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.10, libsdl2-2.0-0, libselinux1, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwayland-server0, libx11-6, libx11-xcb1, libxau6, libxcb1, libxcb-randr0, libxcb-render0, libxcb-shm0, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxss1, libxt6, libxxf86vm1, libzstd1, zlib1g
+Installed-Size: 248549
+Depends: freeglut3, libapparmor1, libasound2, libasyncns0, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcairo2, libcairo-gobject2, libcap2, libdatrie1, libdbus-1-3, libdecor-0-0, libdrm2, libepoxy0, libexpat1, libffi8, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgbm1, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgtk-3-0, libharfbuzz0b, libice6, libicu70, libjpeg-turbo8, liblz4-1, liblzma5, libmd0, libmount1, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.10, libsdl2-2.0-0, libselinux1, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwayland-server0, libx11-6, libx11-xcb1, libxau6, libxcb1, libxcb-randr0, libxcb-render0, libxcb-shm0, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxss1, libxt6, libxxf86vm1, libzstd1, zlib1g, curl | wget, ca-certificates
 Provides: vegastrike
-Filename: https://github.com/vegastrike/Vega-Strike-Engine-Source/releases/download/v0.9.0-alpha10/Vega-Strike_v0.9.0-alpha10-GLVND-Linuxmint-vanessa_x86_64.deb
-Size: 79090466
-SHA256: c010f69b1a3cd3430f8d9baa98d8bfcc5c0afb84187b3762f377f3dd1bb1658e
+Filename: pool/testing/Vega-Strike_v0.9.0-alpha10-GLVND-Linuxmint-vanessa_x86_64.deb
+Size: 3194
+SHA256: 6823501f2c368d911ba33dc443eaec690fe5ccbb03272027ca022b3790f963f2
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
-Description: Vega Strike Engine
+Description: Vega Strike Engine (downloader installer)
  Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
  fight, and explore in a vast universe.
+ .
+ This lightweight installer package downloads the official verified
+ binary archive directly from Vega Strike GitHub Releases during setup.
 
 Package: vega-strike
-Version: 0.9.0-alpha9
+Version: 0.9.0~alpha9
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 248548
-Depends: freeglut3, libapparmor1, libasound2, libasyncns0, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcairo2, libcairo-gobject2, libcap2, libdatrie1, libdbus-1-3, libdecor-0-0, libdrm2, libepoxy0, libexpat1, libffi8, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgbm1, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgtk-3-0, libharfbuzz0b, libice6, libicu70, libjpeg-turbo8, liblz4-1, liblzma5, libmd0, libmount1, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.10, libsdl2-2.0-0, libselinux1, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwayland-server0, libx11-6, libx11-xcb1, libxau6, libxcb1, libxcb-randr0, libxcb-render0, libxcb-shm0, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxss1, libxt6, libxxf86vm1, libzstd1, zlib1g
+Installed-Size: 248549
+Depends: freeglut3, libapparmor1, libasound2, libasyncns0, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcairo2, libcairo-gobject2, libcap2, libdatrie1, libdbus-1-3, libdecor-0-0, libdrm2, libepoxy0, libexpat1, libffi8, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgbm1, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgtk-3-0, libharfbuzz0b, libice6, libicu70, libjpeg-turbo8, liblz4-1, liblzma5, libmd0, libmount1, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.10, libsdl2-2.0-0, libselinux1, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwayland-server0, libx11-6, libx11-xcb1, libxau6, libxcb1, libxcb-randr0, libxcb-render0, libxcb-shm0, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxss1, libxt6, libxxf86vm1, libzstd1, zlib1g, curl | wget, ca-certificates
 Provides: vegastrike
-Filename: https://github.com/vegastrike/Vega-Strike-Engine-Source/releases/download/v0.9.0-alpha9/Vega-Strike_v0.9.0-alpha9-GLVND-Linuxmint-vanessa_x86_64.deb
-Size: 79090452
-SHA256: 9748cc95d93f42c64d639959213f43e84c22331ca8cc69d30de2f54f227a911c
+Filename: pool/testing/Vega-Strike_v0.9.0-alpha9-GLVND-Linuxmint-vanessa_x86_64.deb
+Size: 3188
+SHA256: d3aead7a6f99674bf49b963477bb3817b52993f2fabd6f324850abb94e2c6648
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
-Description: Vega Strike Engine
+Description: Vega Strike Engine (downloader installer)
  Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
  fight, and explore in a vast universe.
+ .
+ This lightweight installer package downloads the official verified
+ binary archive directly from Vega Strike GitHub Releases during setup.
 
 Package: vega-strike
-Version: 0.9.0-alpha7
+Version: 0.9.0~alpha7
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 248548
-Depends: freeglut3, libapparmor1, libasound2, libasyncns0, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcairo2, libcairo-gobject2, libcap2, libdatrie1, libdbus-1-3, libdecor-0-0, libdrm2, libepoxy0, libexpat1, libffi8, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgbm1, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgtk-3-0, libharfbuzz0b, libice6, libicu70, libjpeg-turbo8, liblz4-1, liblzma5, libmd0, libmount1, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.10, libsdl2-2.0-0, libselinux1, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwayland-server0, libx11-6, libx11-xcb1, libxau6, libxcb1, libxcb-randr0, libxcb-render0, libxcb-shm0, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxss1, libxt6, libxxf86vm1, libzstd1, zlib1g
+Installed-Size: 248549
+Depends: freeglut3, libapparmor1, libasound2, libasyncns0, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcairo2, libcairo-gobject2, libcap2, libdatrie1, libdbus-1-3, libdecor-0-0, libdrm2, libepoxy0, libexpat1, libffi8, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgbm1, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgtk-3-0, libharfbuzz0b, libice6, libicu70, libjpeg-turbo8, liblz4-1, liblzma5, libmd0, libmount1, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.10, libsdl2-2.0-0, libselinux1, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwayland-server0, libx11-6, libx11-xcb1, libxau6, libxcb1, libxcb-randr0, libxcb-render0, libxcb-shm0, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxss1, libxt6, libxxf86vm1, libzstd1, zlib1g, curl | wget, ca-certificates
 Provides: vegastrike
-Filename: https://github.com/vegastrike/Vega-Strike-Engine-Source/releases/download/v0.9.0-alpha7/Vega-Strike_v0.9.0-alpha7-GLVND-Linuxmint-vanessa_x86_64.deb
-Size: 79090454
-SHA256: fb51e63e7b44cd70b0f097a1c1bc7ee2e1bdf4f61698c151facbfbe2b8c8219d
+Filename: pool/testing/Vega-Strike_v0.9.0-alpha7-GLVND-Linuxmint-vanessa_x86_64.deb
+Size: 3188
+SHA256: f0a3a80f65b3a066c243c62b64404b1507f89a9c2cb1cb4972be2ef75d8266e2
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
-Description: Vega Strike Engine
+Description: Vega Strike Engine (downloader installer)
  Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
  fight, and explore in a vast universe.
+ .
+ This lightweight installer package downloads the official verified
+ binary archive directly from Vega Strike GitHub Releases during setup.
 
 Package: vega-strike
-Version: 0.9.0-alpha6
+Version: 0.9.0~alpha6
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 248548
-Depends: freeglut3, libapparmor1, libasound2, libasyncns0, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcairo2, libcairo-gobject2, libcap2, libdatrie1, libdbus-1-3, libdecor-0-0, libdrm2, libepoxy0, libexpat1, libffi8, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgbm1, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgtk-3-0, libharfbuzz0b, libice6, libicu70, libjpeg-turbo8, liblz4-1, liblzma5, libmd0, libmount1, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.10, libsdl2-2.0-0, libselinux1, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwayland-server0, libx11-6, libx11-xcb1, libxau6, libxcb1, libxcb-randr0, libxcb-render0, libxcb-shm0, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxss1, libxt6, libxxf86vm1, libzstd1, zlib1g
+Installed-Size: 248549
+Depends: freeglut3, libapparmor1, libasound2, libasyncns0, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcairo2, libcairo-gobject2, libcap2, libdatrie1, libdbus-1-3, libdecor-0-0, libdrm2, libepoxy0, libexpat1, libffi8, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgbm1, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgtk-3-0, libharfbuzz0b, libice6, libicu70, libjpeg-turbo8, liblz4-1, liblzma5, libmd0, libmount1, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.10, libsdl2-2.0-0, libselinux1, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwayland-server0, libx11-6, libx11-xcb1, libxau6, libxcb1, libxcb-randr0, libxcb-render0, libxcb-shm0, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxss1, libxt6, libxxf86vm1, libzstd1, zlib1g, curl | wget, ca-certificates
 Provides: vegastrike
-Filename: https://github.com/vegastrike/Vega-Strike-Engine-Source/releases/download/v0.9.0-alpha6/Vega-Strike_v0.9.0-alpha6-GLVND-Linuxmint-vanessa_x86_64.deb
-Size: 79090450
-SHA256: 45c86517fde12432f8371b40506927da2cd8b37720c6da94fbd7f56562f7f2b7
+Filename: pool/testing/Vega-Strike_v0.9.0-alpha6-GLVND-Linuxmint-vanessa_x86_64.deb
+Size: 3192
+SHA256: 055c0af388c50790abc37ce3b9b31df16b7371e019980e59f9762fc888f59439
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
-Description: Vega Strike Engine
+Description: Vega Strike Engine (downloader installer)
  Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
  fight, and explore in a vast universe.
+ .
+ This lightweight installer package downloads the official verified
+ binary archive directly from Vega Strike GitHub Releases during setup.
 
 Package: vega-strike
-Version: 0.9.0-alpha5
+Version: 0.9.0~alpha5
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 248548
-Depends: freeglut3, libapparmor1, libasound2, libasyncns0, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcairo2, libcairo-gobject2, libcap2, libdatrie1, libdbus-1-3, libdecor-0-0, libdrm2, libepoxy0, libexpat1, libffi8, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgbm1, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgtk-3-0, libharfbuzz0b, libice6, libicu70, libjpeg-turbo8, liblz4-1, liblzma5, libmd0, libmount1, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.10, libsdl2-2.0-0, libselinux1, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwayland-server0, libx11-6, libx11-xcb1, libxau6, libxcb1, libxcb-randr0, libxcb-render0, libxcb-shm0, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxss1, libxt6, libxxf86vm1, libzstd1, zlib1g
+Installed-Size: 248549
+Depends: freeglut3, libapparmor1, libasound2, libasyncns0, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcairo2, libcairo-gobject2, libcap2, libdatrie1, libdbus-1-3, libdecor-0-0, libdrm2, libepoxy0, libexpat1, libffi8, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgbm1, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgtk-3-0, libharfbuzz0b, libice6, libicu70, libjpeg-turbo8, liblz4-1, liblzma5, libmd0, libmount1, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.10, libsdl2-2.0-0, libselinux1, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwayland-server0, libx11-6, libx11-xcb1, libxau6, libxcb1, libxcb-randr0, libxcb-render0, libxcb-shm0, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxss1, libxt6, libxxf86vm1, libzstd1, zlib1g, curl | wget, ca-certificates
 Provides: vegastrike
-Filename: https://github.com/vegastrike/Vega-Strike-Engine-Source/releases/download/v0.9.0-alpha5/Vega-Strike_v0.9.0-alpha5-GLVND-Linuxmint-vanessa_x86_64.deb
-Size: 79090424
-SHA256: 643fdb5d1139f9ff58aa763885728aa836534fe3774bf884990be7c03eb9d619
+Filename: pool/testing/Vega-Strike_v0.9.0-alpha5-GLVND-Linuxmint-vanessa_x86_64.deb
+Size: 3190
+SHA256: 1e10399f341ac5fe76f7d9425d69649b78d77e40a14785098f5c28504ba86a88
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
-Description: Vega Strike Engine
+Description: Vega Strike Engine (downloader installer)
  Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
  fight, and explore in a vast universe.
+ .
+ This lightweight installer package downloads the official verified
+ binary archive directly from Vega Strike GitHub Releases during setup.
 
 Package: vega-strike
-Version: 0.9.0-alpha4
+Version: 0.9.0~alpha4
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 243385
-Depends: freeglut3, libapparmor1, libasound2, libasyncns0, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcairo2, libcairo-gobject2, libcap2, libdatrie1, libdbus-1-3, libdecor-0-0, libdrm2, libepoxy0, libexpat1, libffi8, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgbm1, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgtk-3-0, libharfbuzz0b, libice6, libicu70, libjpeg-turbo8, liblz4-1, liblzma5, libmd0, libmount1, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.10, libsdl2-2.0-0, libselinux1, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwayland-server0, libx11-6, libx11-xcb1, libxau6, libxcb1, libxcb-render0, libxcb-shm0, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxss1, libxt6, libxxf86vm1, libzstd1, zlib1g
+Installed-Size: 243386
+Depends: freeglut3, libapparmor1, libasound2, libasyncns0, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcairo2, libcairo-gobject2, libcap2, libdatrie1, libdbus-1-3, libdecor-0-0, libdrm2, libepoxy0, libexpat1, libffi8, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgbm1, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgtk-3-0, libharfbuzz0b, libice6, libicu70, libjpeg-turbo8, liblz4-1, liblzma5, libmd0, libmount1, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.10, libsdl2-2.0-0, libselinux1, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwayland-server0, libx11-6, libx11-xcb1, libxau6, libxcb1, libxcb-render0, libxcb-shm0, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxss1, libxt6, libxxf86vm1, libzstd1, zlib1g, curl | wget, ca-certificates
 Provides: vegastrike
-Filename: https://github.com/vegastrike/Vega-Strike-Engine-Source/releases/download/v0.9.0-alpha4/Vega-Strike_v0.9.0-alpha4-GLVND-Linuxmint-vanessa_x86_64.deb
-Size: 77395046
-SHA256: fc4d2feee57616fa35c8d93a273dea53fdf8ebdad54e877a1ca54d266415e036
+Filename: pool/testing/Vega-Strike_v0.9.0-alpha4-GLVND-Linuxmint-vanessa_x86_64.deb
+Size: 3174
+SHA256: c438bd048dfbbefa2dab1595283aa8bd3dec5cf39e3b9311f59f35f34a196d99
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
-Description: Vega Strike Engine
+Description: Vega Strike Engine (downloader installer)
  Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
  fight, and explore in a vast universe.
+ .
+ This lightweight installer package downloads the official verified
+ binary archive directly from Vega Strike GitHub Releases during setup.
 
 Package: vega-strike
-Version: 0.9.0-alpha3
+Version: 0.9.0~alpha3
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 243385
-Depends: freeglut3, libapparmor1, libasound2, libasyncns0, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcairo2, libcairo-gobject2, libcap2, libdatrie1, libdbus-1-3, libdecor-0-0, libdrm2, libepoxy0, libexpat1, libffi8, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgbm1, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgtk-3-0, libharfbuzz0b, libice6, libicu70, libjpeg-turbo8, liblz4-1, liblzma5, libmd0, libmount1, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.10, libsdl2-2.0-0, libselinux1, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwayland-server0, libx11-6, libx11-xcb1, libxau6, libxcb1, libxcb-render0, libxcb-shm0, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxss1, libxt6, libxxf86vm1, libzstd1, zlib1g
+Installed-Size: 243386
+Depends: freeglut3, libapparmor1, libasound2, libasyncns0, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcairo2, libcairo-gobject2, libcap2, libdatrie1, libdbus-1-3, libdecor-0-0, libdrm2, libepoxy0, libexpat1, libffi8, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgbm1, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgtk-3-0, libharfbuzz0b, libice6, libicu70, libjpeg-turbo8, liblz4-1, liblzma5, libmd0, libmount1, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.10, libsdl2-2.0-0, libselinux1, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwayland-server0, libx11-6, libx11-xcb1, libxau6, libxcb1, libxcb-render0, libxcb-shm0, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxss1, libxt6, libxxf86vm1, libzstd1, zlib1g, curl | wget, ca-certificates
 Provides: vegastrike
-Filename: https://github.com/vegastrike/Vega-Strike-Engine-Source/releases/download/v0.9.0-alpha3/Vega-Strike_v0.9.0-alpha3-GLVND-Linuxmint-vanessa_x86_64.deb
-Size: 77395018
-SHA256: 5b32aba8a40c9982b80621bc206d55122f5b0099de6b8be2ceb9817c920a6d58
+Filename: pool/testing/Vega-Strike_v0.9.0-alpha3-GLVND-Linuxmint-vanessa_x86_64.deb
+Size: 3180
+SHA256: e771c627fc0142fdb0f53474331b09b3637c1065bc7f3cb707c6bef4a4088e92
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
-Description: Vega Strike Engine
+Description: Vega Strike Engine (downloader installer)
  Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
  fight, and explore in a vast universe.
+ .
+ This lightweight installer package downloads the official verified
+ binary archive directly from Vega Strike GitHub Releases during setup.
 
 Package: pwcu
 Version: 0.10.0
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 576305
-Depends: vega-strike
+Installed-Size: 576306
+Depends: vega-strike, curl | wget, ca-certificates
 Provides: vs-pwcu-privateer
-Filename: https://github.com/pwcu/privateer_wcu/releases/download/v0.10.0-alpha2/pwcu_0.10.0-alpha2.deb
-Size: 362863120
-SHA256: 25dbc71288fa79cce62878de8ccf6b4d8adbba5c74bedd66ebd657b1552af5c2
+Filename: pool/testing/pwcu_0.10.0-alpha2.deb
+Size: 2546
+SHA256: 8b8def4f68eb944d72fb38f9b672cb30041eafde57868f6870e5d5d439609261
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
-Description: Privateer: Wing Commander Universe Assets
+Description: Privateer: Wing Commander Universe Assets (downloader installer)
  Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
  fight, and explore in a vast universe.
+ .
+ This lightweight installer package downloads the official verified
+ binary archive directly from Vega Strike GitHub Releases during setup.
 
 Package: pwcu
 Version: 0.8.1
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 573857
-Depends: vega-strike
+Installed-Size: 573858
+Depends: vega-strike, curl | wget, ca-certificates
 Provides: vs-pwcu-privateer
-Filename: https://github.com/pwcu/privateer_wcu/releases/download/v0.8.1/pwcu_0.8.1.deb
-Size: 362245138
-SHA256: 92f4e6be4ca57b1d19c2ce0fef84c441214de61434fc2b27462ef9826dea22fc
+Filename: pool/testing/pwcu_0.8.1.deb
+Size: 2532
+SHA256: 2f0dec190fdc9e36f95a3268b79651fc7a1d66fdc79ea469d9c9cad7ccb534e8
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
-Description: Privateer: Wing Commander Universe Assets
+Description: Privateer: Wing Commander Universe Assets (downloader installer)
  Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,
  fight, and explore in a vast universe.
+ .
+ This lightweight installer package downloads the official verified
+ binary archive directly from Vega Strike GitHub Releases during setup.

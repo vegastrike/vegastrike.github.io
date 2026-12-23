@@ -5,14 +5,14 @@ Codename: jammy
 Components: main testing
 Architectures: amd64
 Description: Vega Strike Official Packages for Ubuntu (jammy)
-Date: Fri, 04 Dec 2026 20:43:53 UTC
+Date: Wed, 23 Dec 2026 21:41:22 UTC
 MD5Sum:
- 234e69993b53fb03b1f668915d7c38d2 8107 main/binary-amd64/Packages
- fd9de49cd85781cbd208d2b015215f4d 1622 main/binary-amd64/Packages.gz
- a767dd36bd3d764e298f784a5235439e 54472 testing/binary-amd64/Packages
- b4b0a29d94abc60e5eeb69a5901e2845 3927 testing/binary-amd64/Packages.gz
+ b2318e09a0441529ff82098b6b6720ba 9117 main/binary-amd64/Packages
+ e0731dea168d5c009712335f47d2c40b 1657 main/binary-amd64/Packages.gz
+ 7e64494b65057d3e7edb40379bc5b54b 58970 testing/binary-amd64/Packages
+ 0c35b71c26d40d339e8088efd1c7d2e1 3787 testing/binary-amd64/Packages.gz
 SHA256:
- adc5d7460aa30363907c4e98864916adb600155cb4c887e871e39934f11c1ab9 8107 main/binary-amd64/Packages
- d3e63ec883237e407416fd4e59887cad502dc4fff6f4ca632f16a4bc2d4ed0e6 1622 main/binary-amd64/Packages.gz
- 328cb2dc3786e59bed3450ad24e8f6fd899cf23a06c8fcd9854c98c8fa6bbc39 54472 testing/binary-amd64/Packages
- e79cdfcf893edd3270f32c7be9cf7c093baef720c82dde6b318338bcbe4e9dd4 3927 testing/binary-amd64/Packages.gz
+ 90a9686d621404dba99ed4788ade9e5d9cf7433706a5d03eccd12ac7b94d8c2f 9117 main/binary-amd64/Packages
+ c2098c2f37b5d926ec4cfac43ed94d92eb9c541f854e98c95369dc8ef819ecad 1657 main/binary-amd64/Packages.gz
+ 6b03a8998ca88232c2dbc80bf63936b38ea2d085e9bfd50008932dccc75b8667 58970 testing/binary-amd64/Packages
+ d5d24845658f68102ec8969413d0e6cb17a3726c892d3f882148875c1c5d1eee 3787 testing/binary-amd64/Packages.gz

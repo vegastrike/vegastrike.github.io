@@ -5,14 +5,14 @@ Codename: bookworm
 Components: main testing
 Architectures: amd64
 Description: Vega Strike Official Packages for Debian (bookworm)
-Date: Fri, 04 Dec 2026 20:43:53 UTC
+Date: Wed, 23 Dec 2026 21:41:21 UTC
 MD5Sum:
- 210bc9a4016b4bd1f1ac5e7f4c7b9e03 8117 main/binary-amd64/Packages
- c305fd7a2683944ef031b6a1c3480dc1 1671 main/binary-amd64/Packages.gz
- f6765e02aa7ae77a090042d62de32efb 56539 testing/binary-amd64/Packages
- 97199d4e6c363928e33d97cc80d7b1f6 4118 testing/binary-amd64/Packages.gz
+ 1f71e4c6e3455753ecea2b9d9c188edd 9127 main/binary-amd64/Packages
+ 77c065eb4f0c16c73d33690fc5196c6a 1709 main/binary-amd64/Packages.gz
+ e69f39c7c6fcba9d20bb178b95c802f0 61149 testing/binary-amd64/Packages
+ 2a75e18d68c388841ded241d2882109d 3968 testing/binary-amd64/Packages.gz
 SHA256:
- ea0d9f64eaab3335bdc9ed9a713523a1ccc704f92867d1f7d87c6e9d1d2fb9d2 8117 main/binary-amd64/Packages
- d475ff4e52e1c23ad16f24fed20c060adc05c6e3b4377745a2f28214e7e5d1f9 1671 main/binary-amd64/Packages.gz
- c1264e5205cd730ee0e6c87d4f7cdad7aeab8b6279dfdba925f0cfd55e99d46f 56539 testing/binary-amd64/Packages
- 8494cdea0f8064b48c64f4e4d6ecb0949a85cfbf5ea34a01229f7b70529c47a7 4118 testing/binary-amd64/Packages.gz
+ ae01470f7c09d6ac71a28148f6742ba939535291923b6ce8c7ad815202ed32f5 9127 main/binary-amd64/Packages
+ ca0d056dcf57a145d10a3c30cc3ff33349d2a95af4a2c50534b5eeafc1fed838 1709 main/binary-amd64/Packages.gz
+ 440a91f91db496185d8a1a40df6181a9697645d106f32e85633cb2078171ab5c 61149 testing/binary-amd64/Packages
+ 841f5f0556b6aa521e3ee2be5ad0fda191b7ae6bdf27106dd03a18f0fb6d8b1d 3968 testing/binary-amd64/Packages.gz

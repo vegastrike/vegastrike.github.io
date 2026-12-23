@@ -5,14 +5,14 @@ Codename: noble
 Components: main testing
 Architectures: amd64
 Description: Vega Strike Official Packages for Ubuntu (noble)
-Date: Fri, 04 Dec 2026 20:43:53 UTC
+Date: Wed, 23 Dec 2026 21:41:22 UTC
 MD5Sum:
- 2de5a90624627d369e042f9f55cd5e84 8515 main/binary-amd64/Packages
- dd131512caf389ea582892e2b3615bc8 1785 main/binary-amd64/Packages.gz
- 7d5d52601a092151a8e8ac78eb705b8d 40905 testing/binary-amd64/Packages
- 5c70c76f72c371328ac8f55bd24a22b5 3724 testing/binary-amd64/Packages.gz
+ 10f7eb48de3cee68b2347437d1f1c38a 9525 main/binary-amd64/Packages
+ e46154d6ab921e353989b625a5701888 1829 main/binary-amd64/Packages.gz
+ 5e451a514a2e96592a5aea419e29b83a 44579 testing/binary-amd64/Packages
+ 19b567df90e5fb522fc87bc597f03368 3635 testing/binary-amd64/Packages.gz
 SHA256:
- 103daa968682144dca0b90bace451413b961175afa217aab3eb2af5b759cfd4c 8515 main/binary-amd64/Packages
- de6308bf06ec073b35425108f167c330fff35772128804a819b40b991576c3f8 1785 main/binary-amd64/Packages.gz
- e2c0411162571bc54f0371fbfd84a7c54469c796fd2afb8a6ec25663e2a5737d 40905 testing/binary-amd64/Packages
- 6332780ff14c5bb1c113a1096b348ba40a40fc9a77d3cb7256d73630f619aaf7 3724 testing/binary-amd64/Packages.gz
+ 9020a230627e2eddc1684bb85c39af783fbdf7625d7566c53daaa6af5445e720 9525 main/binary-amd64/Packages
+ 885bce74548af744dddb0534526cda40bc7a3eda9eb3128dc2ce3fb50cb22d8d 1829 main/binary-amd64/Packages.gz
+ 9b891b476a04b958fc1449ed59f8c72acb383b785cd405badda48d74ce5ac357 44579 testing/binary-amd64/Packages
+ 44d577f8c03f10b3ef21d3f6744972c57fe0ecbf8e5fcdf4c924035af843eb13 3635 testing/binary-amd64/Packages.gz

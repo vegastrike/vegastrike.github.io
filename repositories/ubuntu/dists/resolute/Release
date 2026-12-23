@@ -5,14 +5,14 @@ Codename: resolute
 Components: main testing
 Architectures: amd64
 Description: Vega Strike Official Packages for Ubuntu (resolute)
-Date: Fri, 04 Dec 2026 20:43:53 UTC
+Date: Wed, 23 Dec 2026 21:41:22 UTC
 MD5Sum:
- cc27915a3d8c33a51a6edfc0a053b83c 3887 main/binary-amd64/Packages
- c83aa41628e687da95312a85e93b8ea5 805 main/binary-amd64/Packages.gz
- 143e30deb66fbb2f99103bb4620b2c66 17289 testing/binary-amd64/Packages
- 0a518faddcf28896b8625513b0e44fc5 2639 testing/binary-amd64/Packages.gz
+ 6f6f9fd54be4bf4c5e25fa2c30472fb8 4655 main/binary-amd64/Packages
+ d6e71f14ea2d7bf6787d0ef5015185aa 864 main/binary-amd64/Packages.gz
+ efaff7de0ee940677db1a10078a306e0 19789 testing/binary-amd64/Packages
+ 56eab30bae4af69a4b4cc6a8568d6b62 2601 testing/binary-amd64/Packages.gz
 SHA256:
- 1d03516f94f1db9d32049ed47a6ca7a3e1c182112273c6ee73de70ec2ec205e7 3887 main/binary-amd64/Packages
- 4531552128514b1824cd9a22272ef8f4acc110ac7be57f549ae9685359f19b94 805 main/binary-amd64/Packages.gz
- 0926a46156497abeb5fdd9b1f0e66cb22a04e0e6d210b0e7b00a742e18d81967 17289 testing/binary-amd64/Packages
- c719a0eec7f4913ab0219d255ef9968dc3712c3d2c00268c5eb31031ca59d04f 2639 testing/binary-amd64/Packages.gz
+ 5a76b2739ac8835bbafc7ccddd856f264b19bd7932e49955257593e9bcecb6ff 4655 main/binary-amd64/Packages
+ 3e6f7684313c6d34fea1f4d927d2efe34691d81e15c07306627056030358f74d 864 main/binary-amd64/Packages.gz
+ 8f26a1d28505cd83fd0ef0215ee30eafe4ebc661b3a0f677154a5e01016e3b56 19789 testing/binary-amd64/Packages
+ a83f9d89cb8e86d271960146f61673eac390ae68d11beb45e1f0d24badf491c0 2601 testing/binary-amd64/Packages.gz

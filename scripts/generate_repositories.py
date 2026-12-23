@@ -661,7 +661,7 @@ def _get_friendly_aliases(p):
     aliases = list(p.get("provides", []))
     pkg_lower = p.get("package_name", "").lower()
     if p.get("component") == "engine":
-        for a in ("vegastrike", "Vega-Strike"):
+        for a in ("vegastrike", "vega-strike", "Vega-Strike"):
             if a not in aliases:
                 aliases.append(a)
     elif pkg_lower == "vsutcs":
@@ -678,18 +678,657 @@ def _get_friendly_aliases(p):
                 aliases.append(a)
     return aliases
 
-def generate_rpm_repodata(output_dir, packages_list, meta_cache=None, allow_empty=False):
+def _canonical_pkg_id(p, fallback_name):
+    pkg_lower = (p.get("package_name") or fallback_name).lower()
+    if p.get("component") == "engine" or pkg_lower in ("vegastrike", "vega-strike"):
+        return "vega-strike"
+    if pkg_lower in ("vsutcs", "vegastrike-upon-the-coldest-sea"):
+        return "vsutcs"
+    if pkg_lower in ("vsubp", "vsu-black-paralysis"):
+        return "vsubp"
+    if pkg_lower in ("pwcu", "vs-pwcu-privateer"):
+        return "pwcu"
+    return re.sub(r"[^a-z0-9._-]+", "-", fallback_name.lower()).strip("-") or "vegastrike-pkg"
+
+def _normalize_deb_version(ver):
+    v = re.sub(r"^v(?=[0-9])", "", (ver or "").strip())
+    v = re.sub(r"-(alpha|beta|rc)([0-9]*)", r"~\1\2", v, flags=re.IGNORECASE)
+    return v or "0.0.0"
+
+def _write_if_changed(path, data):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    if os.path.exists(path):
+        with open(path, "rb") as f:
+            if f.read() == data:
+                return
+    with open(path, "wb") as f:
+        f.write(data)
+
+def _gzip_deterministic(data):
+    buf = io.BytesIO()
+    with gzip.GzipFile(filename="", mode="wb", fileobj=buf, compresslevel=9, mtime=0) as gz:
+        gz.write(data)
+    return buf.getvalue()
+
+def _build_tar_gz_deterministic(entries):
     """
-    Generates repomd.xml and primary.xml.gz inside output_dir/repodata/
-    pointing directly to package URLs on GitHub Releases.
-    Uses real RPM header metadata (name, version, arch, requires, provides)
-    extracted via HTTP Range requests and cached in _data/package_metadata_cache.json.
+    entries: list of (tar_name, mode, data_bytes_or_None_for_dir)
+    Returns byte-deterministic .tar.gz bytes.
+    """
+    tar_buf = io.BytesIO()
+    with tarfile.open(fileobj=tar_buf, mode="w", format=tarfile.GNU_FORMAT) as tf:
+        for name, mode, payload in entries:
+            ti = tarfile.TarInfo(name=name)
+            ti.uid = 0
+            ti.gid = 0
+            ti.uname = "root"
+            ti.gname = "root"
+            ti.mtime = 0
+            ti.mode = mode
+            if payload is None:
+                ti.type = tarfile.DIRTYPE
+                ti.size = 0
+                tf.addfile(ti)
+            else:
+                ti.type = tarfile.REGTYPE
+                ti.size = len(payload)
+                tf.addfile(ti, io.BytesIO(payload))
+    return _gzip_deterministic(tar_buf.getvalue())
+
+def _build_installer_scripts(pkg_id, pkg_type, download_url, expected_sha256, display_name):
+    """
+    Builds POSIX sh post-install and pre-remove scripts for downloader meta-packages.
+    Downloads the official GitHub Releases binary, verifies its pinned SHA-256,
+    extracts payload files into /, tracks every installed file in
+    /var/lib/vegastrike-installer/<pkg_id>.manifest, prunes stale files on upgrade,
+    and cleanly removes all tracked files on uninstall.
+    """
+    # Prevent legacy PWCU packages from colliding with Vega Strike's pixmaps
+    if pkg_id == "pwcu":
+        if pkg_type == "deb":
+            extract_cmd = (
+                'dpkg-deb --fsys-tarfile "$TMP_PKG" | '
+                'tar -xvf - --no-overwrite-dir '
+                "--exclude='./usr/share/pixmaps/vegastrike.xpm' "
+                "--exclude='usr/share/pixmaps/vegastrike.xpm' "
+                "--exclude='./usr/share/pixmaps/vslogo.xpm' "
+                "--exclude='usr/share/pixmaps/vslogo.xpm' "
+                '-C / >"$RAW_LIST"'
+            )
+        else:
+            extract_cmd = (
+                'rpm2cpio "$TMP_PKG" | '
+                "(cd / && cpio -idmuv -f '*usr/share/pixmaps/vegastrike.xpm' '*usr/share/pixmaps/vslogo.xpm') "
+                '2>"$RAW_LIST"'
+            )
+    else:
+        if pkg_type == "deb":
+            extract_cmd = 'dpkg-deb --fsys-tarfile "$TMP_PKG" | tar -xvf - --no-overwrite-dir -C / >"$RAW_LIST"'
+        else:
+            extract_cmd = 'rpm2cpio "$TMP_PKG" | (cd / && cpio -idmuv) 2>"$RAW_LIST"'
+
+    post_body = f"""set -eu
+PKG_ID='{pkg_id}'
+DOWNLOAD_URL='{download_url}'
+EXPECTED_SHA256='{expected_sha256}'
+MANIFEST_DIR='/var/lib/vegastrike-installer'
+MANIFEST="${{MANIFEST_DIR}}/${{PKG_ID}}.manifest"
+
+TMPDIR="$(mktemp -d /tmp/vegastrike-installer.XXXXXX)"
+trap 'rm -rf "$TMPDIR"' EXIT INT TERM
+TMP_PKG="${{TMPDIR}}/package.{pkg_type}"
+RAW_LIST="${{TMPDIR}}/extracted.raw"
+NEW_MANIFEST="${{TMPDIR}}/manifest.new"
+
+echo "Vega Strike installer: downloading {display_name} from GitHub Releases..."
+if command -v curl >/dev/null 2>&1; then
+    curl -fSL --retry 3 --retry-delay 2 -o "$TMP_PKG" "$DOWNLOAD_URL"
+elif command -v wget >/dev/null 2>&1; then
+    wget -q --tries=3 -O "$TMP_PKG" "$DOWNLOAD_URL"
+else
+    echo "Error: neither curl nor wget is installed." >&2
+    exit 1
+fi
+
+echo "Vega Strike installer: verifying SHA-256 checksum..."
+printf '%s  %s\\n' "$EXPECTED_SHA256" "$TMP_PKG" | sha256sum -c -
+
+echo "Vega Strike installer: extracting payload..."
+if ! {extract_cmd}; then
+    cat "$RAW_LIST" >&2 || true
+    exit 1
+fi
+
+mkdir -p "$MANIFEST_DIR"
+: > "$NEW_MANIFEST"
+while IFS= read -r entry; do
+    case "$entry" in
+        ""|*" blocks") continue ;;
+    esac
+    p="${{entry#./}}"
+    p="${{p#/}}"
+    [ -z "$p" ] && continue
+    p="/$p"
+    if [ -f "$p" ] || [ -L "$p" ]; then
+        printf '%s\\n' "$p" >> "$NEW_MANIFEST"
+    fi
+done < "$RAW_LIST"
+LC_ALL=C sort -u "$NEW_MANIFEST" -o "$NEW_MANIFEST"
+
+if [ -f "$MANIFEST" ]; then
+    LC_ALL=C sort -u "$MANIFEST" -o "${{TMPDIR}}/manifest.old"
+    LC_ALL=C comm -23 "${{TMPDIR}}/manifest.old" "$NEW_MANIFEST" | while IFS= read -r old_f; do
+        [ -n "$old_f" ] && rm -f "$old_f"
+    done
+fi
+mv "$NEW_MANIFEST" "$MANIFEST"
+
+FILE_COUNT="$(wc -l < "$MANIFEST" | tr -d ' ')"
+echo "Vega Strike installer: installed ${{FILE_COUNT}} files for ${{PKG_ID}}."
+if command -v ldconfig >/dev/null 2>&1; then
+    ldconfig 2>/dev/null || true
+fi
+if command -v update-desktop-database >/dev/null 2>&1; then
+    update-desktop-database /usr/share/applications 2>/dev/null || true
+fi
+"""
+
+    remove_body = f"""set -eu
+PKG_ID='{pkg_id}'
+MANIFEST="/var/lib/vegastrike-installer/${{PKG_ID}}.manifest"
+
+if [ -f "$MANIFEST" ]; then
+    DIRS_TMP="$(mktemp /tmp/vegastrike-dirs.XXXXXX)"
+    trap 'rm -f "$DIRS_TMP"' EXIT INT TERM
+    while IFS= read -r f; do
+        [ -z "$f" ] && continue
+        if [ -f "$f" ] || [ -L "$f" ]; then
+            rm -f "$f"
+        fi
+        d="$(dirname "$f")"
+        while [ "$d" != "/" ] && [ "$d" != "/usr" ] && [ "$d" != "/usr/bin" ] && [ "$d" != "/usr/lib" ] && [ "$d" != "/usr/lib64" ] && [ "$d" != "/usr/share" ] && [ "$d" != "/usr/share/applications" ] && [ "$d" != "/usr/share/pixmaps" ] && [ "$d" != "/usr/share/doc" ]; do
+            printf '%s\\n' "$d" >> "$DIRS_TMP"
+            d="$(dirname "$d")"
+        done
+    done < "$MANIFEST"
+    if [ -s "$DIRS_TMP" ]; then
+        LC_ALL=C sort -ru "$DIRS_TMP" | while IFS= read -r dir; do
+            rmdir "$dir" 2>/dev/null || true
+        done
+    fi
+    rm -f "$MANIFEST"
+    rmdir /var/lib/vegastrike-installer 2>/dev/null || true
+fi
+if command -v ldconfig >/dev/null 2>&1; then
+    ldconfig 2>/dev/null || true
+fi
+if command -v update-desktop-database >/dev/null 2>&1; then
+    update-desktop-database /usr/share/applications 2>/dev/null || true
+fi
+"""
+
+    if pkg_type == "deb":
+        post_script = (
+            "#!/bin/sh\n"
+            "set -eu\n"
+            'case "${1:-}" in\n'
+            "    configure)\n"
+            + "\n".join("        " + line if line else "" for line in post_body.splitlines())
+            + "\n        ;;\n"
+            "esac\n"
+            "exit 0\n"
+        )
+        preun_script = (
+            "#!/bin/sh\n"
+            "set -eu\n"
+            'case "${1:-}" in\n'
+            "    remove|purge)\n"
+            + "\n".join("        " + line if line else "" for line in remove_body.splitlines())
+            + "\n        ;;\n"
+            "esac\n"
+            "exit 0\n"
+        )
+    else:
+        # RPM %post and %preun run under /bin/sh directly; %preun receives $1=0 on final removal
+        post_script = post_body
+        preun_script = (
+            "set -eu\n"
+            'if [ "${1:-0}" -eq 0 ]; then\n'
+            + "\n".join("    " + line if line else "" for line in remove_body.splitlines())
+            + "\nfi\n"
+        )
+    return post_script, preun_script
+
+def _pack_ar_member(name, data):
+    header = (
+        f"{name:<16}"
+        f"{'0':<12}"
+        f"{'0':<6}"
+        f"{'0':<6}"
+        f"{'100644':<8}"
+        f"{len(data):<10}"
+        "`\n"
+    ).encode("ascii")
+    assert len(header) == 60
+    pad = b"\n" if (len(data) % 2 == 1) else b""
+    return header + data + pad
+
+def build_deb_downloader_stub(
+    output_path,
+    pkg_name,
+    version,
+    arch,
+    depends_str,
+    provides_list,
+    section,
+    priority,
+    display_name,
+    pkg_id,
+    download_url,
+    expected_sha256,
+    recommends="",
+    suggests="",
+    conflicts="",
+    replaces="",
+    upstream_installed_size_kb=0,
+):
+    """
+    Pure-Python deterministic .deb downloader meta-package builder.
+    Writes output_path only when content changes and returns (size, sha256, installed_size_kb).
+    """
+    doc_rel = f"usr/share/doc/{pkg_name}/README.vegastrike-installer"
+    doc_bytes = (
+        f"Vega Strike Downloader Meta-Package: {display_name}\n"
+        f"Package: {pkg_name} ({version}, {arch})\n"
+        f"Upstream Asset: {download_url}\n"
+        f"Expected SHA-256: {expected_sha256}\n"
+        f"Installed files manifest: /var/lib/vegastrike-installer/{pkg_id}.manifest\n"
+    ).encode("utf-8")
+
+    data_entries = [
+        ("./", 0o755, None),
+        ("./usr/", 0o755, None),
+        ("./usr/share/", 0o755, None),
+        ("./usr/share/doc/", 0o755, None),
+        (f"./usr/share/doc/{pkg_name}/", 0o755, None),
+        (f"./{doc_rel}", 0o644, doc_bytes),
+    ]
+    data_tar_gz = _build_tar_gz_deterministic(data_entries)
+
+    stub_installed_size_kb = max(1, (len(doc_bytes) + 1023) // 1024)
+    installed_size_kb = stub_installed_size_kb + max(0, int(upstream_installed_size_kb))
+    postinst_str, prerm_str = _build_installer_scripts(
+        pkg_id=pkg_id,
+        pkg_type="deb",
+        download_url=download_url,
+        expected_sha256=expected_sha256,
+        display_name=display_name,
+    )
+
+    control_lines = [
+        f"Package: {pkg_name}",
+        f"Version: {version}",
+        f"Architecture: {arch}",
+        "Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>",
+        f"Installed-Size: {installed_size_kb}",
+    ]
+    if depends_str:
+        control_lines.append(f"Depends: {depends_str}")
+    if recommends:
+        control_lines.append(f"Recommends: {recommends}")
+    if suggests:
+        control_lines.append(f"Suggests: {suggests}")
+    if conflicts:
+        control_lines.append(f"Conflicts: {conflicts}")
+    if replaces:
+        control_lines.append(f"Replaces: {replaces}")
+    if provides_list:
+        control_lines.append(f"Provides: {', '.join(provides_list)}")
+    control_lines.extend([
+        f"Section: {section}",
+        f"Priority: {priority}",
+        "Homepage: https://www.vega-strike.org",
+        f"Description: {display_name} (downloader installer)",
+        " Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,",
+        " fight, and explore in a vast universe.",
+        " .",
+        " This lightweight installer package downloads the official verified",
+        " binary archive directly from Vega Strike GitHub Releases during setup.",
+    ])
+    control_bytes = ("\n".join(control_lines) + "\n").encode("utf-8")
+    md5sums_bytes = f"{hashlib.md5(doc_bytes).hexdigest()}  {doc_rel}\n".encode("utf-8")
+
+    control_entries = [
+        ("./", 0o755, None),
+        ("./control", 0o644, control_bytes),
+        ("./md5sums", 0o644, md5sums_bytes),
+        ("./postinst", 0o755, postinst_str.encode("utf-8")),
+        ("./prerm", 0o755, prerm_str.encode("utf-8")),
+    ]
+    control_tar_gz = _build_tar_gz_deterministic(control_entries)
+
+    deb_bytes = (
+        b"!<arch>\n"
+        + _pack_ar_member("debian-binary", b"2.0\n")
+        + _pack_ar_member("control.tar.gz", control_tar_gz)
+        + _pack_ar_member("data.tar.gz", data_tar_gz)
+    )
+    _write_if_changed(output_path, deb_bytes)
+    return len(deb_bytes), hashlib.sha256(deb_bytes).hexdigest(), installed_size_kb
+
+def _rpm_str_to_flags(flag_str):
+    return {"EQ": 0x08, "LT": 0x02, "GT": 0x04, "LE": 0x0A, "GE": 0x0C}.get(flag_str or "", 0)
+
+def _format_rpm_evr(entry):
+    ver = entry.get("ver") or ""
+    if not ver:
+        return ""
+    epoch = str(entry.get("epoch") or "0")
+    rel = entry.get("rel") or ""
+    out = f"{epoch}:{ver}" if epoch != "0" else ver
+    if rel:
+        out = f"{out}-{rel}"
+    return out
+
+def _build_cpio_newc(files):
+    """
+    files: list of (cpio_path, mode, mtime, payload_bytes)
+    Returns SVR4 newc CPIO archive bytes.
+    """
+    out = bytearray()
+    ino = 1
+    for path, mode, mtime, data in files:
+        name_bytes = path.encode("utf-8") + b"\x00"
+        hdr = (
+            "070701"
+            f"{ino:08x}"
+            f"{mode:08x}"
+            f"{0:08x}"
+            f"{0:08x}"
+            f"{1:08x}"
+            f"{mtime:08x}"
+            f"{len(data):08x}"
+            f"{0:08x}"
+            f"{0:08x}"
+            f"{0:08x}"
+            f"{0:08x}"
+            f"{len(name_bytes):08x}"
+            f"{0:08x}"
+        ).encode("ascii")
+        assert len(hdr) == 110
+        out.extend(hdr)
+        out.extend(name_bytes)
+        while len(out) % 4 != 0:
+            out.append(0)
+        out.extend(data)
+        while len(out) % 4 != 0:
+            out.append(0)
+        ino += 1
+    trailer_name = b"TRAILER!!!\x00"
+    trailer_hdr = (
+        "070701"
+        + ("00000000" * 4)
+        + "00000001"
+        + ("00000000" * 6)
+        + f"{len(trailer_name):08x}"
+        + "00000000"
+    ).encode("ascii")
+    assert len(trailer_hdr) == 110
+    out.extend(trailer_hdr)
+    out.extend(trailer_name)
+    while len(out) % 4 != 0:
+        out.append(0)
+    return bytes(out)
+
+def _build_rpm_header_section(tag_entries, region_tag=None):
+    """
+    tag_entries: list of (tag, rtype, value)
+      rtype: 3=INT16, 4=INT32, 6=STRING, 7=BIN, 8=STRING_ARRAY, 9=I18NSTRING
+    Returns RPM header bytes (magic + counts + index + data store).
+    """
+    sorted_entries = sorted(tag_entries, key=lambda x: x[0])
+    index_records = []
+    store = bytearray()
+
+    for tag, rtype, val in sorted_entries:
+        if rtype == 3:  # INT16
+            vals = val if isinstance(val, (list, tuple)) else [val]
+            while len(store) % 2 != 0:
+                store.append(0)
+            off = len(store)
+            for v in vals:
+                store.extend(struct.pack(">H", v & 0xFFFF))
+            cnt = len(vals)
+        elif rtype == 4:  # INT32
+            vals = val if isinstance(val, (list, tuple)) else [val]
+            while len(store) % 4 != 0:
+                store.append(0)
+            off = len(store)
+            for v in vals:
+                store.extend(struct.pack(">I", v & 0xFFFFFFFF))
+            cnt = len(vals)
+        elif rtype == 6:  # STRING
+            off = len(store)
+            store.extend(val.encode("utf-8") + b"\x00")
+            cnt = 1
+        elif rtype == 7:  # BIN
+            off = len(store)
+            store.extend(val)
+            cnt = len(val)
+        elif rtype in (8, 9):  # STRING_ARRAY / I18NSTRING
+            vals = val if isinstance(val, (list, tuple)) else [val]
+            off = len(store)
+            for v in vals:
+                store.extend(v.encode("utf-8") + b"\x00")
+            cnt = len(vals)
+        else:
+            raise ValueError(f"Unsupported RPM tag type: {rtype}")
+        index_records.append((tag, rtype, off, cnt))
+
+    if region_tag is not None:
+        total_nindex = len(index_records) + 1
+        region_off = len(store)
+        trailer = struct.pack(">iiiI", region_tag, 7, -(total_nindex * 16), 16)
+        store.extend(trailer)
+        index_records.insert(0, (region_tag, 7, region_off, 16))
+
+    magic = b"\x8e\xad\xe8\x01\x00\x00\x00\x00"
+    nindex = len(index_records)
+    hsize = len(store)
+    out = bytearray(magic)
+    out.extend(struct.pack(">II", nindex, hsize))
+    for tag, rtype, off, cnt in index_records:
+        out.extend(struct.pack(">IIII", tag, rtype, off, cnt))
+    out.extend(store)
+    return bytes(out)
+
+def build_rpm_downloader_stub(
+    output_path,
+    pkg_name,
+    epoch,
+    version,
+    release,
+    arch,
+    license_str,
+    summary,
+    description,
+    provides_entries,
+    requires_entries,
+    conflicts_entries,
+    obsoletes_entries,
+    pkg_id,
+    download_url,
+    expected_sha256,
+    display_name,
+    upstream_installed_size_bytes=0,
+):
+    """
+    Pure-Python deterministic RPM v3.0/v4 downloader meta-package builder (for openSUSE Zypper).
+    Writes output_path only when content changes and returns
+    (stub_size, stub_sha256, header_start, header_end, installed_size, cpio_size).
+    """
+    build_time = 1700000000
+    doc_dir = "/usr/share/doc/vegastrike-installer/"
+    doc_base = f"{pkg_id}.txt"
+    doc_bytes = (
+        f"Vega Strike Downloader Meta-Package: {display_name}\n"
+        f"Package: {pkg_name}-{version}-{release}.{arch}\n"
+        f"Upstream Asset: {download_url}\n"
+        f"Expected SHA-256: {expected_sha256}\n"
+        f"Installed files manifest: /var/lib/vegastrike-installer/{pkg_id}.manifest\n"
+    ).encode("utf-8")
+    doc_sha256 = hashlib.sha256(doc_bytes).hexdigest()
+
+    cpio_bytes = _build_cpio_newc([
+        (f".{doc_dir}{doc_base}", 0o100644, build_time, doc_bytes),
+    ])
+    payload_gz = _gzip_deterministic(cpio_bytes)
+    payload_sha256 = hashlib.sha256(payload_gz).hexdigest()
+    payload_alt_sha256 = hashlib.sha256(cpio_bytes).hexdigest()
+
+    post_script, preun_script = _build_installer_scripts(
+        pkg_id=pkg_id,
+        pkg_type="rpm",
+        download_url=download_url,
+        expected_sha256=expected_sha256,
+        display_name=display_name,
+    )
+
+    # Assemble binary RPM header Requires (rpmlib markers + non-rpmlib deps)
+    RPMSENSE_LESS = 0x02
+    RPMSENSE_EQUAL = 0x08
+    RPMSENSE_RPMLIB = 0x01000000
+    req_names = []
+    req_flags = []
+    req_vers = []
+    for n, fl, v in [
+        ("rpmlib(CompressedFileNames)", RPMSENSE_RPMLIB | RPMSENSE_LESS | RPMSENSE_EQUAL, "3.0.4-1"),
+        ("rpmlib(FileDigests)", RPMSENSE_RPMLIB | RPMSENSE_LESS | RPMSENSE_EQUAL, "4.6.0-1"),
+        ("rpmlib(PayloadFilesHavePrefix)", RPMSENSE_RPMLIB | RPMSENSE_LESS | RPMSENSE_EQUAL, "4.0-1"),
+    ]:
+        req_names.append(n)
+        req_flags.append(fl)
+        req_vers.append(v)
+    for r in requires_entries:
+        req_names.append(r["name"])
+        req_flags.append(_rpm_str_to_flags(r.get("flags")))
+        req_vers.append(_format_rpm_evr(r))
+
+    prov_names = [p_ent["name"] for p_ent in provides_entries]
+    prov_flags = [_rpm_str_to_flags(p_ent.get("flags")) for p_ent in provides_entries]
+    prov_vers = [_format_rpm_evr(p_ent) for p_ent in provides_entries]
+
+    total_installed_size = len(doc_bytes) + max(0, int(upstream_installed_size_bytes))
+    main_tags = [
+        (100, 8, ["C"]),  # HEADERI18NTABLE
+        (1000, 6, pkg_name),
+        (1001, 6, version),
+        (1002, 6, release),
+        (1004, 9, [summary]),
+        (1005, 9, [description]),
+        (1006, 4, build_time),
+        (1007, 6, "vegastrike.org"),
+        (1009, 4, min(total_installed_size, 0xFFFFFFFF)),
+        (1011, 6, "Vega Strike"),
+        (1014, 6, license_str),
+        (1015, 6, "Vega Strike Team"),
+        (1016, 9, ["Amusements/Games"]),
+        (1020, 6, "https://www.vega-strike.org"),
+        (1021, 6, "linux"),
+        (1022, 6, arch),
+        (1024, 6, post_script),
+        (1025, 6, preun_script),
+        (1028, 4, [len(doc_bytes)]),
+        (1030, 3, [0o100644]),
+        (1033, 3, [0]),
+        (1034, 4, [build_time]),
+        (1035, 8, [doc_sha256]),
+        (1036, 8, [""]),
+        (1037, 4, [0x02]),  # RPMFILE_DOC
+        (1039, 8, ["root"]),
+        (1040, 8, ["root"]),
+        (1044, 6, f"{pkg_name}-{version}-{release}.src.rpm"),
+        (1047, 8, prov_names),
+        (1048, 4, req_flags),
+        (1049, 8, req_names),
+        (1050, 8, req_vers),
+        (1086, 6, "/bin/sh"),
+        (1087, 6, "/bin/sh"),
+        (1095, 4, [0]),  # FILEDEVICES
+        (1096, 4, [1]),  # FILEINODES
+        (1097, 8, [""]),  # FILELANGS
+        (1112, 4, prov_flags),
+        (1113, 8, prov_vers),
+        (1116, 4, [0]),  # DIRINDEXES
+        (1117, 8, [doc_base]),  # BASENAMES
+        (1118, 8, [doc_dir]),  # DIRNAMES
+        (1124, 6, "cpio"),
+        (1125, 6, "gzip"),
+        (1126, 6, "9"),
+        (5011, 4, 8),  # FILEDIGESTALGO = SHA256
+        (5092, 8, [payload_sha256]),  # PAYLOADSHA256 (STRING_ARRAY)
+        (5097, 8, [payload_alt_sha256]),  # PAYLOADSHA256ALT (STRING_ARRAY)
+    ]
+    if str(epoch) not in ("", "0"):
+        main_tags.append((1003, 4, int(epoch)))
+    if conflicts_entries:
+        main_tags.append((1053, 4, [_rpm_str_to_flags(c.get("flags")) for c in conflicts_entries]))
+        main_tags.append((1054, 8, [c["name"] for c in conflicts_entries]))
+        main_tags.append((1055, 8, [_format_rpm_evr(c) for c in conflicts_entries]))
+    if obsoletes_entries:
+        main_tags.append((1090, 8, [o["name"] for o in obsoletes_entries]))
+        main_tags.append((1114, 4, [_rpm_str_to_flags(o.get("flags")) for o in obsoletes_entries]))
+        main_tags.append((1115, 8, [_format_rpm_evr(o) for o in obsoletes_entries]))
+
+    main_header = _build_rpm_header_section(main_tags, region_tag=63)
+    header_plus_payload = main_header + payload_gz
+
+    sig_tags = [
+        (269, 6, hashlib.sha1(main_header).hexdigest()),
+        (273, 6, hashlib.sha256(main_header).hexdigest()),
+        (1000, 4, len(header_plus_payload)),
+        (1004, 7, hashlib.md5(header_plus_payload).digest()),
+        (1007, 4, len(cpio_bytes)),
+    ]
+    sig_header = _build_rpm_header_section(sig_tags, region_tag=62)
+    sig_pad = b"\x00" * ((8 - (len(sig_header) % 8)) % 8)
+
+    arch_num = 255 if arch == "noarch" else 1
+    lead_name = f"{pkg_name}-{version}-{release}".encode("utf-8")[:65]
+    lead = struct.pack(
+        ">4sBBHH66sHH16s",
+        b"\xed\xab\xee\xdb",
+        3,
+        0,
+        0,
+        arch_num,
+        lead_name.ljust(66, b"\x00"),
+        1,
+        5,
+        b"\x00" * 16,
+    )
+    assert len(lead) == 96
+
+    header_start = len(lead) + len(sig_header) + len(sig_pad)
+    header_end = header_start + len(main_header)
+    rpm_bytes = lead + sig_header + sig_pad + header_plus_payload
+    _write_if_changed(output_path, rpm_bytes)
+    return len(rpm_bytes), hashlib.sha256(rpm_bytes).hexdigest(), header_start, header_end, total_installed_size, len(cpio_bytes)
+
+def generate_rpm_repodata(output_dir, packages_list, meta_cache=None, allow_empty=False, use_meta_stubs=False):
+    """
+    Generates repomd.xml and primary.xml.gz inside output_dir/repodata/.
+    When use_meta_stubs=False (Fedora, Rocky), points directly to GitHub Releases CDN URLs.
+    When use_meta_stubs=True (openSUSE/Zypper), builds lightweight deterministic downloader
+    stub RPMs under output_dir/pool/ so Zypper works natively on static GitHub Pages.
     """
     if not packages_list and not allow_empty:
         return
 
     repodata_dir = os.path.join(output_dir, "repodata")
     os.makedirs(repodata_dir, exist_ok=True)
+    pool_dir = os.path.join(output_dir, "pool")
+    active_pool_files = set()
 
     now_ts = int(datetime.now(timezone.utc).timestamp())
 
@@ -700,6 +1339,8 @@ def generate_rpm_repodata(output_dir, packages_list, meta_cache=None, allow_empt
         rpm_name = meta.get("name") or p["package_name"]
         rpm_epoch = str(meta.get("epoch", "0"))
         rpm_ver = meta.get("version") or p["version"].replace("-", ".")
+        if use_meta_stubs:
+            rpm_ver = re.sub(r"^v(?=[0-9])", "", rpm_ver)
         rpm_rel = meta.get("release") or "1"
         rpm_arch = meta.get("arch") or p["arch"]
         nevra = (rpm_name, rpm_epoch, rpm_ver, rpm_rel, rpm_arch)
@@ -720,6 +1361,8 @@ def generate_rpm_repodata(output_dir, packages_list, meta_cache=None, allow_empt
         arch = meta.get("arch") or p["arch"]
         epoch = str(meta.get("epoch", "0"))
         ver = meta.get("version") or p["version"].replace("-", ".")
+        if use_meta_stubs:
+            ver = re.sub(r"^v(?=[0-9])", "", ver)
         rel = meta.get("release") or "1"
         sha256 = p["sha256"] or "0" * 64
         size = p["size"]
@@ -752,6 +1395,40 @@ def generate_rpm_repodata(output_dir, packages_list, meta_cache=None, allow_empt
         requires_entries = list(meta.get("requires") or [])
         conflicts_entries = list(meta.get("conflicts") or [])
         obsoletes_entries = list(meta.get("obsoletes") or [])
+        archive_size = installed_size
+        header_start = meta.get("header_start")
+        header_end = meta.get("header_end")
+
+        if use_meta_stubs:
+            existing_req_names = {e["name"] for e in requires_entries}
+            for extra_req in ("curl", "ca-certificates", "ca-certificates-mozilla", "cpio", "rpm", "/bin/sh"):
+                if extra_req not in existing_req_names:
+                    requires_entries.append({"name": extra_req})
+                    existing_req_names.add(extra_req)
+            stub_filename = p["filename"]
+            stub_path = os.path.join(pool_dir, stub_filename)
+            active_pool_files.add(stub_filename)
+            size, sha256, header_start, header_end, installed_size, archive_size = build_rpm_downloader_stub(
+                output_path=stub_path,
+                pkg_name=pkg_name,
+                epoch=epoch,
+                version=ver,
+                release=rel,
+                arch=arch,
+                license_str=license_str,
+                summary=summary,
+                description=description,
+                provides_entries=provides_entries,
+                requires_entries=requires_entries,
+                conflicts_entries=conflicts_entries,
+                obsoletes_entries=obsoletes_entries,
+                pkg_id=_canonical_pkg_id(p, pkg_name),
+                download_url=p["download_url"],
+                expected_sha256=p["sha256"] or "0" * 64,
+                display_name=p["display_name"],
+                upstream_installed_size_bytes=installed_size,
+            )
+            url = f"pool/{stub_filename}"
 
         primary_xml_lines.append('  <package type="rpm">')
         primary_xml_lines.append(f'    <name>{xml_escape(pkg_name)}</name>')
@@ -763,14 +1440,14 @@ def generate_rpm_repodata(output_dir, packages_list, meta_cache=None, allow_empt
         primary_xml_lines.append('    <packager>Vega Strike Team</packager>')
         primary_xml_lines.append('    <url>https://www.vega-strike.org</url>')
         primary_xml_lines.append(f'    <time file="{now_ts}" build="{now_ts}"/>')
-        primary_xml_lines.append(f'    <size package="{size}" installed="{installed_size}" archive="{installed_size}"/>')
+        primary_xml_lines.append(f'    <size package="{size}" installed="{installed_size}" archive="{archive_size}"/>')
         primary_xml_lines.append(f'    <location href={xml_quoteattr(url)}/>')
         primary_xml_lines.append('    <format>')
         primary_xml_lines.append(f'      <rpm:license>{xml_escape(license_str)}</rpm:license>')
         primary_xml_lines.append('      <rpm:vendor>Vega Strike</rpm:vendor>')
         primary_xml_lines.append('      <rpm:group>Amusements/Games</rpm:group>')
-        if meta.get("header_start") and meta.get("header_end"):
-            primary_xml_lines.append(f'      <rpm:header-range start="{meta["header_start"]}" end="{meta["header_end"]}"/>')
+        if header_start and header_end:
+            primary_xml_lines.append(f'      <rpm:header-range start="{header_start}" end="{header_end}"/>')
         primary_xml_lines.append('      <rpm:provides>')
         for prov in provides_entries:
             primary_xml_lines.append(_format_rpm_entry(prov))
@@ -823,11 +1500,17 @@ def generate_rpm_repodata(output_dir, packages_list, meta_cache=None, allow_empt
     with open(os.path.join(repodata_dir, "repomd.xml"), "w", encoding="utf-8") as f_repomd:
         f_repomd.write(repomd_xml)
 
-def generate_deb_repository(output_dir, suite, components_pkgs, distro_label="Debian", meta_cache=None):
+    # Prune obsolete stub RPMs from pool/ if present
+    if use_meta_stubs and os.path.isdir(pool_dir):
+        for fn in os.listdir(pool_dir):
+            if fn.endswith(".rpm") and fn not in active_pool_files:
+                os.remove(os.path.join(pool_dir, fn))
+
+def generate_deb_repository(output_dir, suite, components_pkgs, distro_label="Debian", meta_cache=None, active_pool_paths=None):
     """
     components_pkgs: dict like {"main": [pkgs], "testing": [pkgs]}
-    Generates dists/<suite>/Release and dists/<suite>/<comp>/binary-<arch>/Packages[.gz]
-    using real DEB control metadata extracted via HTTP Range requests.
+    Generates dists/<suite>/Release, dists/<suite>/<comp>/binary-<arch>/Packages[.gz],
+    and lightweight deterministic downloader stub .deb packages under output_dir/pool/<comp>/.
     """
     dists_suite_dir = os.path.join(output_dir, "dists", suite)
     os.makedirs(dists_suite_dir, exist_ok=True)
@@ -873,8 +1556,8 @@ def generate_deb_repository(output_dir, suite, components_pkgs, distro_label="De
             deduped = {}
             for p in arch_pkgs:
                 meta = (meta_cache or {}).get(p["download_url"]) or {}
-                deb_pkg = meta.get("package") or p["package_name"]
-                deb_ver = meta.get("version") or f'{p["version"].replace("-", "~")}-1'
+                deb_pkg = (meta.get("package") or p["package_name"]).lower()
+                deb_ver = _normalize_deb_version(meta.get("version") or f'{p["version"].replace("-", "~")}-1')
                 key = (deb_pkg, deb_ver, arch)
                 if key not in deduped or _pkg_preference_key(p) > _pkg_preference_key(deduped[key]):
                     deduped[key] = p
@@ -882,13 +1565,52 @@ def generate_deb_repository(output_dir, suite, components_pkgs, distro_label="De
             pkg_entries = []
             for p in sorted(deduped.values(), key=lambda x: (x["package_name"], _pkg_preference_key(x)), reverse=True):
                 meta = (meta_cache or {}).get(p["download_url"]) or {}
-                deb_pkg = meta.get("package") or p["package_name"]
-                deb_ver = meta.get("version") or f'{p["version"].replace("-", "~")}-1'
-                sha256 = p["sha256"] or "0" * 64
-                size = p["size"]
-                installed_size = meta.get("installed_size") or str(max(1, size // 1024))
+                deb_pkg = (meta.get("package") or p["package_name"]).lower()
+                deb_ver = _normalize_deb_version(meta.get("version") or f'{p["version"].replace("-", "~")}-1')
                 section = meta.get("section") or "games"
                 priority = meta.get("priority") or "optional"
+
+                # Merge real DEB Depends with downloader runtime tools (curl | wget, ca-certificates)
+                dep_parts = [x.strip() for x in (meta.get("depends") or "").split(",") if x.strip()]
+                dep_lower_set = {x.lower() for x in dep_parts}
+                if not any("curl" in x or "wget" in x for x in dep_lower_set):
+                    dep_parts.append("curl | wget")
+                if not any("ca-certificates" in x for x in dep_lower_set):
+                    dep_parts.append("ca-certificates")
+                depends_str = ", ".join(dep_parts)
+
+                # Merge real DEB Provides with friendly lowercase aliases
+                prov_list = [x.strip() for x in (meta.get("provides") or "").split(",") if x.strip()]
+                for alias in _get_friendly_aliases(p):
+                    alias_l = alias.lower()
+                    if alias_l != deb_pkg.lower() and alias_l not in prov_list:
+                        prov_list.append(alias_l)
+
+                stub_rel_path = f"pool/{comp_name}/{p['filename']}"
+                stub_abs_path = os.path.join(output_dir, stub_rel_path)
+                if active_pool_paths is not None:
+                    active_pool_paths.add(os.path.abspath(stub_abs_path))
+
+                upstream_installed_kb = int(meta["installed_size"]) if str(meta.get("installed_size") or "").isdigit() else max(1, (p["size"] + 1023) // 1024)
+                size, sha256, installed_size = build_deb_downloader_stub(
+                    output_path=stub_abs_path,
+                    pkg_name=deb_pkg,
+                    version=deb_ver,
+                    arch=arch,
+                    depends_str=depends_str,
+                    provides_list=prov_list,
+                    section=section,
+                    priority=priority,
+                    display_name=p["display_name"],
+                    pkg_id=_canonical_pkg_id(p, deb_pkg),
+                    download_url=p["download_url"],
+                    expected_sha256=p["sha256"] or "0" * 64,
+                    recommends=meta.get("recommends") or "",
+                    suggests=meta.get("suggests") or "",
+                    conflicts=meta.get("conflicts") or "",
+                    replaces=meta.get("replaces") or "",
+                    upstream_installed_size_kb=upstream_installed_kb,
+                )
 
                 entry = [
                     f"Package: {deb_pkg}",
@@ -897,8 +1619,8 @@ def generate_deb_repository(output_dir, suite, components_pkgs, distro_label="De
                     f"Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>",
                     f"Installed-Size: {installed_size}",
                 ]
-                if meta.get("depends"):
-                    entry.append(f"Depends: {meta['depends']}")
+                if depends_str:
+                    entry.append(f"Depends: {depends_str}")
                 if meta.get("recommends"):
                     entry.append(f"Recommends: {meta['recommends']}")
                 if meta.get("suggests"):
@@ -907,26 +1629,22 @@ def generate_deb_repository(output_dir, suite, components_pkgs, distro_label="De
                     entry.append(f"Conflicts: {meta['conflicts']}")
                 if meta.get("replaces"):
                     entry.append(f"Replaces: {meta['replaces']}")
-
-                # Merge real DEB Provides with friendly lowercase aliases
-                prov_list = [x.strip() for x in (meta.get("provides") or "").split(",") if x.strip()]
-                for alias in _get_friendly_aliases(p):
-                    alias_l = alias.lower()
-                    if alias_l != deb_pkg.lower() and alias_l not in prov_list:
-                        prov_list.append(alias_l)
                 if prov_list:
                     entry.append(f"Provides: {', '.join(prov_list)}")
 
                 entry.extend([
-                    f"Filename: {p['download_url']}",
+                    f"Filename: {stub_rel_path}",
                     f"Size: {size}",
                     f"SHA256: {sha256}",
                     f"Section: {section}",
                     f"Priority: {priority}",
                     f"Homepage: https://www.vega-strike.org",
-                    f"Description: {p['display_name']}",
+                    f"Description: {p['display_name']} (downloader installer)",
                     f" Vega Strike is an Open Source 3D Action-Space-Sim that lets you trade,",
-                    f" fight, and explore in a vast universe."
+                    f" fight, and explore in a vast universe.",
+                    f" .",
+                    f" This lightweight installer package downloads the official verified",
+                    f" binary archive directly from Vega Strike GitHub Releases during setup."
                 ])
                 pkg_entries.append("\n".join(entry))
 
@@ -1406,9 +2124,20 @@ metadata_expire=1d
         stable_v_pkgs = [p for p in opensuse_pkgs if p["distro_version"] == v and not p.get("prerelease", False)]
         testing_v_pkgs = [p for p in opensuse_pkgs if p["distro_version"] == v and p.get("prerelease", False)]
         # Always write Stable repodata (empty stub for testing-only versions like 16.0) to avoid 404s
-        generate_rpm_repodata(os.path.join(opensuse_dir, "leap", v, "x86_64"), stable_v_pkgs, meta_cache, allow_empty=True)
+        generate_rpm_repodata(
+            os.path.join(opensuse_dir, "leap", v, "x86_64"),
+            stable_v_pkgs,
+            meta_cache,
+            allow_empty=True,
+            use_meta_stubs=True,
+        )
         if testing_v_pkgs:
-            generate_rpm_repodata(os.path.join(opensuse_testing_dir, "leap", v, "x86_64"), testing_v_pkgs, meta_cache)
+            generate_rpm_repodata(
+                os.path.join(opensuse_testing_dir, "leap", v, "x86_64"),
+                testing_v_pkgs,
+                meta_cache,
+                use_meta_stubs=True,
+            )
 
     # 3. Rocky Linux / EL RPM repositories (Stable & Testing)
     rocky_dir = os.path.join(REPOS_DIR, "rocky")
@@ -1487,6 +2216,7 @@ Trusted: yes
     stable_assets = [p for p in deb_asset_pkgs if not p.get("prerelease", False)]
     testing_assets = [p for p in deb_asset_pkgs if p.get("prerelease", False)]
 
+    debian_active_pool = set()
     for s in deb_suites:
         suite_sources = f"""Types: deb
 URIs: https://www.vega-strike.org/repositories/debian
@@ -1504,7 +2234,16 @@ Trusted: yes
             "main": stable_s_pkgs + stable_assets,
             "testing": testing_s_pkgs + testing_assets
         }
-        generate_deb_repository(debian_dir, s, components_pkgs, "Debian", meta_cache)
+        generate_deb_repository(debian_dir, s, components_pkgs, "Debian", meta_cache, active_pool_paths=debian_active_pool)
+
+    # Prune obsolete DEB stubs in debian/pool/
+    deb_pool_root = os.path.join(debian_dir, "pool")
+    if os.path.isdir(deb_pool_root):
+        for root, _, files in os.walk(deb_pool_root):
+            for fn in files:
+                full = os.path.abspath(os.path.join(root, fn))
+                if fn.endswith(".deb") and full not in debian_active_pool:
+                    os.remove(full)
 
     # 5. Ubuntu APT repositories (Components: main = stable, testing = prerelease)
     ubuntu_dir = os.path.join(REPOS_DIR, "ubuntu")
@@ -1529,6 +2268,7 @@ Trusted: yes
     with open(os.path.join(ubuntu_dir, "vegastrike.list"), "w") as f:
         f.write(ubuntu_list)
 
+    ubuntu_active_pool = set()
     for s in ubuntu_suites:
         suite_sources = f"""Types: deb
 URIs: https://www.vega-strike.org/repositories/ubuntu
@@ -1546,7 +2286,16 @@ Trusted: yes
             "main": stable_s_pkgs + stable_assets,
             "testing": testing_s_pkgs + testing_assets
         }
-        generate_deb_repository(ubuntu_dir, s, components_pkgs, "Ubuntu", meta_cache)
+        generate_deb_repository(ubuntu_dir, s, components_pkgs, "Ubuntu", meta_cache, active_pool_paths=ubuntu_active_pool)
+
+    # Prune obsolete DEB stubs in ubuntu/pool/
+    ubuntu_pool_root = os.path.join(ubuntu_dir, "pool")
+    if os.path.isdir(ubuntu_pool_root):
+        for root, _, files in os.walk(ubuntu_pool_root):
+            for fn in files:
+                full = os.path.abspath(os.path.join(root, fn))
+                if fn.endswith(".deb") and full not in ubuntu_active_pool:
+                    os.remove(full)
 
     # 6. Generate landing page
     generate_landing_page(packages)
