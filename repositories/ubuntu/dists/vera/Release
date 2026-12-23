@@ -5,14 +5,14 @@ Codename: vera
 Components: main testing
 Architectures: amd64
 Description: Vega Strike Official Packages for Ubuntu (vera)
-Date: Wed, 23 Dec 2026 21:07:15 UTC
+Date: Wed, 23 Dec 2026 21:41:22 UTC
 MD5Sum:
- 7b13f05b706026a4ebc831a244c105d8 9075 main/binary-amd64/Packages
- d5200ccee4901b0092f1f1421f9b9db6 1621 main/binary-amd64/Packages.gz
- c48cc759b42a3e009e5ea552bec0405a 54442 testing/binary-amd64/Packages
- a1d9de5ed51f9ae8b07f287b61e7d80e 3488 testing/binary-amd64/Packages.gz
+ e58df2253b2860c7f7f039db13c27e5c 9121 main/binary-amd64/Packages
+ 9d1b6be01b9f4b485270d74f8c9257b4 1659 main/binary-amd64/Packages.gz
+ 91cc7a1abcbe037ff4e27e2b3d333a84 54627 testing/binary-amd64/Packages
+ 4c0080593235e3c8ee50466c72ab255b 3581 testing/binary-amd64/Packages.gz
 SHA256:
- 81a6e532146cf4b2b7b434a501fb245c5bee5042dd6383db27734140a594b755 9075 main/binary-amd64/Packages
- a119eaf4e2458d95951bf483f5b521e928bd6c065df338f161c0911779c3b9ac 1621 main/binary-amd64/Packages.gz
- 406a32e6493283a87802140976656aab9553cf70de0a1cb32315523be9fb06df 54442 testing/binary-amd64/Packages
- 37ea30afbdd73700616638c0cb0514cad2fd42dadaaf9f7b1281d2aa05d8d0e4 3488 testing/binary-amd64/Packages.gz
+ d02c24fa4f59abf51d3b9f96bcbb537b8979d30e57f606671a3dac1fd1a213d5 9121 main/binary-amd64/Packages
+ 2372a104be71a969c55cfe5d3514c5f61cf723e84c8812a3ec88ef7f7128f010 1659 main/binary-amd64/Packages.gz
+ 65ee24f8d2526a0c1e11b5c0fb0b2d5f34ad1adf59fef033e85b0d5cadae9f5f 54627 testing/binary-amd64/Packages
+ 74e2a36fbfebb0b4d7b46cf4cb54e64debbbc8cba26e929640192e8355438dc7 3581 testing/binary-amd64/Packages.gz

@@ -2,12 +2,12 @@ Package: vsutcs
 Version: 0.10.0
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 1456820
 Depends: vega-strike, curl | wget, ca-certificates
 Provides: vegastrike-upon-the-coldest-sea
 Filename: pool/testing/vsUTCS_0.10.0-alpha3.deb
-Size: 2532
-SHA256: 38add07757f62e2b922546075557f322ada5ab12b1291ee05464880ecba157c3
+Size: 2534
+SHA256: 1061485bbbece7b3c120415312fd24b85dd29b83108ce239671823035b22bc29
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -22,12 +22,12 @@ Package: vsutcs
 Version: 0.9.1
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 1381206
 Depends: vega-strike, curl | wget, ca-certificates
 Provides: vegastrike-upon-the-coldest-sea
 Filename: pool/testing/vsUTCS_v0.9.1-beta3.deb
-Size: 2528
-SHA256: 1d3f028463b221b6713a4aacad112796a184a15be4fc7b7c42e5422a0af79a40
+Size: 2532
+SHA256: ac61aff186b79dbe8912e968a7f28a9130bc2d849eb4a425068f3994231a76f5
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -42,12 +42,12 @@ Package: vsutcs
 Version: 0.9.0
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 1381080
 Depends: vega-strike, curl | wget, ca-certificates
 Provides: vegastrike-upon-the-coldest-sea
 Filename: pool/testing/vsUTCS_v0.9.0-beta2.deb
-Size: 2528
-SHA256: c4b9cba746bcfdfcb81bc77164fd2e83693cfc54623fe49e65b246f2163f5d75
+Size: 2534
+SHA256: beb1903bb0bed9ae306fdf73382106a163f9253418dc204ecef7f6ac78e40fdc
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -62,12 +62,12 @@ Package: vsutcs
 Version: 0.8.1~beta1
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 1378976
 Depends: vega-strike, curl | wget, ca-certificates
 Provides: vegastrike-upon-the-coldest-sea
 Filename: pool/testing/vsUTCS_v0.8.1-beta1.deb
-Size: 2536
-SHA256: 11965b9127b1795bf5605ea1d9dd62b2159a1bfaa2f194944ea0663cb8092f29
+Size: 2540
+SHA256: b43ce723f85db1003e2ec99ccba900cf6e282dd3577ce645df50b340f61a9ac5
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -82,12 +82,12 @@ Package: vsutcs
 Version: 0.8.0~beta1
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 1378976
 Depends: vega-strike, curl | wget, ca-certificates
 Provides: vegastrike-upon-the-coldest-sea
 Filename: pool/testing/vsUTCS_v0.8.0-beta1.deb
-Size: 2538
-SHA256: bf578efe71f06bf969c57d682c99f49733d0e32437f32faba8e4c5897e5c4e86
+Size: 2542
+SHA256: 83d8457a23df1427fbb24befc0c5a27ea0a12ea80f041dd7271aa12533ba0cc5
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -102,12 +102,12 @@ Package: vsutcs
 Version: 0.8.0~alpha2
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 1378976
 Depends: vega-strike, curl | wget, ca-certificates
 Provides: vegastrike-upon-the-coldest-sea
 Filename: pool/testing/vsUTCS_v0.8.0-alpha2.deb
-Size: 2538
-SHA256: b9b5a9a29b7d2d66642c67cd9c6c4b402cf3be2148ff8e76fd33b593a3d07fd4
+Size: 2544
+SHA256: 855f332287cd654c4ab9cf1d96fcb4497bee9f9ca0da335209de89bb2ba310cf
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -122,12 +122,12 @@ Package: vsutcs
 Version: 0.8.0
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 1378976
 Depends: vega-strike, curl | wget, ca-certificates
 Provides: vegastrike-upon-the-coldest-sea
 Filename: pool/testing/vsUTCS_v0.8.0-alpha1.deb
-Size: 2530
-SHA256: e71e024495175a979861d073f314541516a6006af6382558d48580f122c5c36f
+Size: 2534
+SHA256: b41af74ce77161755554d3bad0342dd4d5b409a12ccac1674cd373152f341555
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -142,12 +142,12 @@ Package: vsutcs
 Version: 0.7.1
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 1378646
 Depends: vega-strike, curl | wget, ca-certificates
 Provides: vegastrike-upon-the-coldest-sea
 Filename: pool/testing/vsUTCS_v0.7.1-beta1.deb
-Size: 2530
-SHA256: 41559c853b6ff04ac12f3ec2599d7c9c86e2f17b391fc7df4e2cb9e03d636ed2
+Size: 2536
+SHA256: 442806e7db8003e062f24975be14dda063d07edef62b39e2247a49beae5dae9f
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -162,12 +162,12 @@ Package: vsutcs
 Version: 0.7.0
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 1378646
 Depends: vega-strike, curl | wget, ca-certificates
 Provides: vegastrike-upon-the-coldest-sea
 Filename: pool/testing/vsUTCS_v0.7.0-beta4.deb
-Size: 2530
-SHA256: e73bb49cad3ac485f063bb36f2676dfb8596703a402e8c029403356d8c27ea9b
+Size: 2536
+SHA256: 95e9b8e90e87e7c10ee6b49d4921a6022f2385f8700505988a349bd8a3279e16
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -182,12 +182,12 @@ Package: vsutcs
 Version: 0.6.0
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 1378607
 Depends: vega-strike, curl | wget, ca-certificates
 Provides: vegastrike-upon-the-coldest-sea
 Filename: pool/testing/vsUTCS_v0.6.1.deb
-Size: 2522
-SHA256: b75cbe400b592b5280307a00df3362a60ab27499391eabb164561a5edb4e6fc7
+Size: 2528
+SHA256: b72279ea2b8856a7217028dbc73b2605a305739b8907c55944439987090485d9
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -202,12 +202,12 @@ Package: vsubp
 Version: 0.1.3
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 136887
 Depends: vega-strike, curl | wget, ca-certificates
 Provides: vsu-black-paralysis
 Filename: pool/testing/vsubp_0.1.3.deb
-Size: 2480
-SHA256: b593809506a4cf359894f1dcb5cf126bb085580a64b0333c0a38942f0a7caef8
+Size: 2488
+SHA256: a8d70fc57213c81d08ca9f95e85a8b0520a251679da08d19af961d138951de66
 Section: games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -222,12 +222,12 @@ Package: vsubp
 Version: 0.1.2
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 136923
 Depends: vega-strike, curl | wget, ca-certificates
 Provides: vsu-black-paralysis
 Filename: pool/testing/vsubp_0.1.2.deb
-Size: 2486
-SHA256: b400755122b0291cdfee27ccf58a9095e8177b77d0e925a33a34bb0ddde0c44e
+Size: 2490
+SHA256: 2c3757c74edf2bec91e5a105329ffc48b652ee6159ae03934d4a7001ceeec419
 Section: games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -242,12 +242,12 @@ Package: vsubp
 Version: 0.1.1
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 136923
 Depends: vega-strike, curl | wget, ca-certificates
 Provides: vsu-black-paralysis
 Filename: pool/testing/vsubp_v0.1.1.deb
-Size: 2486
-SHA256: 8afb7218ea4eb8b7a5802a1cf963705cc82a5c8e706bf6a37592b3a070f15a8f
+Size: 2490
+SHA256: c5b423ba0855b022bb8c576aeac264af3721b851621af5a22af360ea3fc6b34f
 Section: games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -262,12 +262,12 @@ Package: vsubp
 Version: 0.1.0
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 136923
 Depends: vega-strike, curl | wget, ca-certificates
 Provides: vsu-black-paralysis
 Filename: pool/testing/vsubp_v0.1.0.deb
-Size: 2482
-SHA256: 871843a241a8aa25bc487397f57baa5c20042c1f1f20ea1f834b5b9181411961
+Size: 2488
+SHA256: 945c684596eec9adb31711a4ce04068661584e671f1f7ba76e72ff5b44961ea8
 Section: games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -282,12 +282,12 @@ Package: vega-strike
 Version: 0.9.0~alpha11
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 276359
 Depends: freeglut3, libasound2, libasyncns0, libatk-bridge2.0-0, libatk1.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcairo-gobject2, libcairo2, libcom-err2, libdatrie1, libdbus-1-3, libdrm2, libepoxy0, libexpat1, libffi7, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgbm1, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgssapi-krb5-2, libgtk-3-0, libharfbuzz0b, libice6, libicu67, libjpeg62-turbo, libk5crypto3, libkeyutils1, libkrb5-3, libkrb5support0, liblz4-1, liblzma5, libmd0, libmount1, libnsl2, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.9, libsdl2-2.0-0, libselinux1, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libtirpc3, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwayland-server0, libwrap0, libx11-6, libxau6, libxcb-render0, libxcb-shm0, libxcb1, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxss1, libxt6, libxxf86vm1, libzstd1, zlib1g, curl | wget, ca-certificates
 Provides: vegastrike
 Filename: pool/testing/Vega-Strike_v0.9.0-alpha11-GLVND-Debian-bullseye_x86_64.deb
-Size: 3220
-SHA256: 5020bf324e2ec17a7fc4bac88ebf93180bb3215c9b50ddb232c08ddc3f7c64ed
+Size: 3226
+SHA256: 3a9fa9f9cc12a77a554517827ce3b06aabf3ab0c960ac01c11a940d03ee6c5e7
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -302,12 +302,12 @@ Package: vega-strike
 Version: 0.9.0~alpha10
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 275248
 Depends: freeglut3, libasound2, libasyncns0, libatk-bridge2.0-0, libatk1.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcairo-gobject2, libcairo2, libcom-err2, libdatrie1, libdbus-1-3, libdrm2, libepoxy0, libexpat1, libffi7, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgbm1, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgssapi-krb5-2, libgtk-3-0, libharfbuzz0b, libice6, libicu67, libjpeg62-turbo, libk5crypto3, libkeyutils1, libkrb5-3, libkrb5support0, liblz4-1, liblzma5, libmd0, libmount1, libnsl2, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.9, libsdl2-2.0-0, libselinux1, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libtirpc3, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwayland-server0, libwrap0, libx11-6, libxau6, libxcb-render0, libxcb-shm0, libxcb1, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxss1, libxt6, libxxf86vm1, libzstd1, zlib1g, curl | wget, ca-certificates
 Provides: vegastrike
 Filename: pool/testing/Vega-Strike_v0.9.0-alpha10-GLVND-Debian-bullseye_x86_64.deb
-Size: 3218
-SHA256: c60d1c5485b7d8332b468ed02a8d7f84e019dcdb6358b0a7b634fc908841688c
+Size: 3224
+SHA256: b039a8a73cbc4cfff604cb38475cee80170b252e2268a738402e2aa691e74391
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -322,12 +322,12 @@ Package: vega-strike
 Version: 0.9.0~alpha9
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 275248
 Depends: freeglut3, libasound2, libasyncns0, libatk-bridge2.0-0, libatk1.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcairo-gobject2, libcairo2, libcom-err2, libdatrie1, libdbus-1-3, libdrm2, libepoxy0, libexpat1, libffi7, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgbm1, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgssapi-krb5-2, libgtk-3-0, libharfbuzz0b, libice6, libicu67, libjpeg62-turbo, libk5crypto3, libkeyutils1, libkrb5-3, libkrb5support0, liblz4-1, liblzma5, libmd0, libmount1, libnsl2, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.9, libsdl2-2.0-0, libselinux1, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libtirpc3, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwayland-server0, libwrap0, libx11-6, libxau6, libxcb-render0, libxcb-shm0, libxcb1, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxss1, libxt6, libxxf86vm1, libzstd1, zlib1g, curl | wget, ca-certificates
 Provides: vegastrike
 Filename: pool/testing/Vega-Strike_v0.9.0-alpha9-GLVND-Debian-bullseye_x86_64.deb
-Size: 3220
-SHA256: fea388a34796c6fffaaa55023a82af98e8236a93e5a95c459bbb975826c7f73f
+Size: 3222
+SHA256: 44618c2fefd097a348fcb36d7498b3246654fdb106c517c04125dc9935b4812f
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -342,12 +342,12 @@ Package: vega-strike
 Version: 0.9.0~alpha7
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 275248
 Depends: freeglut3, libasound2, libasyncns0, libatk-bridge2.0-0, libatk1.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcairo-gobject2, libcairo2, libcom-err2, libdatrie1, libdbus-1-3, libdrm2, libepoxy0, libexpat1, libffi7, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgbm1, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgssapi-krb5-2, libgtk-3-0, libharfbuzz0b, libice6, libicu67, libjpeg62-turbo, libk5crypto3, libkeyutils1, libkrb5-3, libkrb5support0, liblz4-1, liblzma5, libmd0, libmount1, libnsl2, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.9, libsdl2-2.0-0, libselinux1, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libtirpc3, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwayland-server0, libwrap0, libx11-6, libxau6, libxcb-render0, libxcb-shm0, libxcb1, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxss1, libxt6, libxxf86vm1, libzstd1, zlib1g, curl | wget, ca-certificates
 Provides: vegastrike
 Filename: pool/testing/Vega-Strike_v0.9.0-alpha7-GLVND-Debian-bullseye_x86_64.deb
-Size: 3214
-SHA256: 0f36d99688544a44385615754aa6a12986d27d4527cfbf4368bd7d22e62ace8e
+Size: 3218
+SHA256: 40165cbf99b4f93e906d09457b5e4e91e4fda48a8b3b95d1e75716cf5d368952
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -362,12 +362,12 @@ Package: vega-strike
 Version: 0.9.0~alpha6
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 275248
 Depends: freeglut3, libasound2, libasyncns0, libatk-bridge2.0-0, libatk1.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcairo-gobject2, libcairo2, libcom-err2, libdatrie1, libdbus-1-3, libdrm2, libepoxy0, libexpat1, libffi7, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgbm1, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgssapi-krb5-2, libgtk-3-0, libharfbuzz0b, libice6, libicu67, libjpeg62-turbo, libk5crypto3, libkeyutils1, libkrb5-3, libkrb5support0, liblz4-1, liblzma5, libmd0, libmount1, libnsl2, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.9, libsdl2-2.0-0, libselinux1, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libtirpc3, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwayland-server0, libwrap0, libx11-6, libxau6, libxcb-render0, libxcb-shm0, libxcb1, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxss1, libxt6, libxxf86vm1, libzstd1, zlib1g, curl | wget, ca-certificates
 Provides: vegastrike
 Filename: pool/testing/Vega-Strike_v0.9.0-alpha6-GLVND-Debian-bullseye_x86_64.deb
 Size: 3220
-SHA256: cc4bb22c8261aaba2157983d85547eea7651f480282f68caa7030ce94693ae05
+SHA256: a09150815214538c76cbfa476d9bf60f0452b9c59e331ce4e245988c71c66122
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -382,12 +382,12 @@ Package: vega-strike
 Version: 0.9.0~alpha5
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 275248
 Depends: freeglut3, libasound2, libasyncns0, libatk-bridge2.0-0, libatk1.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcairo-gobject2, libcairo2, libcom-err2, libdatrie1, libdbus-1-3, libdrm2, libepoxy0, libexpat1, libffi7, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgbm1, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgssapi-krb5-2, libgtk-3-0, libharfbuzz0b, libice6, libicu67, libjpeg62-turbo, libk5crypto3, libkeyutils1, libkrb5-3, libkrb5support0, liblz4-1, liblzma5, libmd0, libmount1, libnsl2, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.9, libsdl2-2.0-0, libselinux1, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libtirpc3, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwayland-server0, libwrap0, libx11-6, libxau6, libxcb-render0, libxcb-shm0, libxcb1, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxss1, libxt6, libxxf86vm1, libzstd1, zlib1g, curl | wget, ca-certificates
 Provides: vegastrike
 Filename: pool/testing/Vega-Strike_v0.9.0-alpha5-GLVND-Debian-bullseye_x86_64.deb
-Size: 3216
-SHA256: 428ebf3a5f7c26eebcc7ffa5eaec66eaa1c44dc143da8905f74afd6c997a23f0
+Size: 3220
+SHA256: e3dc749caefe7241d4a59c6d8525438dce2d65531d7be6940a690eb197a56ad4
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -402,12 +402,12 @@ Package: vega-strike
 Version: 0.9.0~alpha4
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 269750
 Depends: freeglut3, libasound2, libasyncns0, libatk-bridge2.0-0, libatk1.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcairo-gobject2, libcairo2, libcom-err2, libdatrie1, libdbus-1-3, libdrm2, libepoxy0, libexpat1, libffi7, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgbm1, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgssapi-krb5-2, libgtk-3-0, libharfbuzz0b, libice6, libicu67, libjpeg62-turbo, libk5crypto3, libkeyutils1, libkrb5-3, libkrb5support0, liblz4-1, liblzma5, libmd0, libmount1, libnsl2, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.9, libsdl2-2.0-0, libselinux1, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libtirpc3, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwayland-server0, libwrap0, libx11-6, libxau6, libxcb-render0, libxcb-shm0, libxcb1, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxss1, libxt6, libxxf86vm1, libzstd1, zlib1g, curl | wget, ca-certificates
 Provides: vegastrike
 Filename: pool/testing/Vega-Strike_v0.9.0-alpha4-GLVND-Debian-bullseye_x86_64.deb
-Size: 3218
-SHA256: a55fecdccda2d06a6d6d77c2e53a84433667c976a94493c20822879b71e3d09c
+Size: 3222
+SHA256: f662724155fd335b0ade90c89f5d19b561bf38175b9f908e895d3c296d0f2445
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -422,12 +422,12 @@ Package: vega-strike
 Version: 0.9.0~alpha3
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 269750
 Depends: freeglut3, libasound2, libasyncns0, libatk-bridge2.0-0, libatk1.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcairo-gobject2, libcairo2, libcom-err2, libdatrie1, libdbus-1-3, libdrm2, libepoxy0, libexpat1, libffi7, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgbm1, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgssapi-krb5-2, libgtk-3-0, libharfbuzz0b, libice6, libicu67, libjpeg62-turbo, libk5crypto3, libkeyutils1, libkrb5-3, libkrb5support0, liblz4-1, liblzma5, libmd0, libmount1, libnsl2, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.9, libsdl2-2.0-0, libselinux1, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libtirpc3, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwayland-server0, libwrap0, libx11-6, libxau6, libxcb-render0, libxcb-shm0, libxcb1, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxss1, libxt6, libxxf86vm1, libzstd1, zlib1g, curl | wget, ca-certificates
 Provides: vegastrike
 Filename: pool/testing/Vega-Strike_v0.9.0-alpha3-GLVND-Debian-bullseye_x86_64.deb
-Size: 3220
-SHA256: 39996459a107374ecd9b686e95de255c02e181a3de047b809e0dc008dcb774ce
+Size: 3222
+SHA256: 16cad206bc9c5d2b6ece1370bca48bee1694fa74fbcd3b642f0ed171be5d6cef
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -442,12 +442,12 @@ Package: vega-strike
 Version: 0.8.1~beta2
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 416651
 Depends: freeglut3, libasound2, libasyncns0, libatk-bridge2.0-0, libatk1.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcaca0, libcairo-gobject2, libcairo2, libcom-err2, libdatrie1, libdbus-1-3, libepoxy0, libexpat1, libffi7, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgssapi-krb5-2, libgtk-3-0, libharfbuzz0b, libice6, libicu67, libjpeg62-turbo, libk5crypto3, libkeyutils1, libkrb5-3, libkrb5support0, liblz4-1, liblzma5, libmd0, libmount1, libncursesw6, libnsl2, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.9, libsdl1.2debian, libselinux1, libslang2, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libtinfo6, libtirpc3, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwrap0, libx11-6, libxau6, libxcb-render0, libxcb-shm0, libxcb1, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxt6, libxxf86vm1, libzstd1, zlib1g, curl | wget, ca-certificates
 Provides: vegastrike
 Filename: pool/testing/Vega-Strike_v0.8.1-beta2-py3-GLVND-Debian-bullseye_x86_64.deb
-Size: 3228
-SHA256: 5c4c649201861f3a49d4a5bb88ff596c31d2cb11385651fc6a43f1a6c74ba9b7
+Size: 3232
+SHA256: 9bea71a700d1eb5717d44b9fbacbd257fd14c0eff774a92cf0b340fd756c4fdd
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -462,12 +462,12 @@ Package: vega-strike
 Version: 0.8.1~beta1
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 416651
 Depends: freeglut3, libasound2, libasyncns0, libatk-bridge2.0-0, libatk1.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcaca0, libcairo-gobject2, libcairo2, libcom-err2, libdatrie1, libdbus-1-3, libepoxy0, libexpat1, libffi7, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgssapi-krb5-2, libgtk-3-0, libharfbuzz0b, libice6, libicu67, libjpeg62-turbo, libk5crypto3, libkeyutils1, libkrb5-3, libkrb5support0, liblz4-1, liblzma5, libmd0, libmount1, libncursesw6, libnsl2, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.9, libsdl1.2debian, libselinux1, libslang2, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libtinfo6, libtirpc3, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwrap0, libx11-6, libxau6, libxcb-render0, libxcb-shm0, libxcb1, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxt6, libxxf86vm1, libzstd1, zlib1g, curl | wget, ca-certificates
 Provides: vegastrike
 Filename: pool/testing/Vega-Strike_v0.8.1-beta1-py3-GLVND-Debian-bullseye_x86_64.deb
-Size: 3230
-SHA256: 290644f6deeced34dd25ded001500f4242e8bdad379bbc6f28a8fb0196e08000
+Size: 3234
+SHA256: 542144b7370b907b9af8d718987006ba4d52aabfa783b66956497686332fb3fa
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -482,12 +482,12 @@ Package: vega-strike
 Version: 0.8.0~beta1
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 416651
 Depends: freeglut3, libasound2, libasyncns0, libatk-bridge2.0-0, libatk1.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcaca0, libcairo-gobject2, libcairo2, libcom-err2, libdatrie1, libdbus-1-3, libepoxy0, libexpat1, libffi7, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgssapi-krb5-2, libgtk-3-0, libharfbuzz0b, libice6, libicu67, libjpeg62-turbo, libk5crypto3, libkeyutils1, libkrb5-3, libkrb5support0, liblz4-1, liblzma5, libmd0, libmount1, libncursesw6, libnsl2, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.9, libsdl1.2debian, libselinux1, libslang2, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libtinfo6, libtirpc3, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwrap0, libx11-6, libxau6, libxcb-render0, libxcb-shm0, libxcb1, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxt6, libxxf86vm1, libzstd1, zlib1g, curl | wget, ca-certificates
 Provides: vegastrike
 Filename: pool/testing/Vega-Strike_v0.8.0-beta1-py3-GLVND-Debian-bullseye_x86_64.deb
-Size: 3228
-SHA256: 5e40d38561786d8980dd5c819519eb005e186f824f5618568a1ad47d10ace362
+Size: 3232
+SHA256: be05c7bcdb1c577f0daed74b31c516f5c73a04b02fbce2ca847a660ef01a6ddf
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -502,12 +502,12 @@ Package: vega-strike
 Version: 0.8.0~alpha5
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 416651
 Depends: freeglut3, libasound2, libasyncns0, libatk-bridge2.0-0, libatk1.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcaca0, libcairo-gobject2, libcairo2, libcom-err2, libdatrie1, libdbus-1-3, libepoxy0, libexpat1, libffi7, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgssapi-krb5-2, libgtk-3-0, libharfbuzz0b, libice6, libicu67, libjpeg62-turbo, libk5crypto3, libkeyutils1, libkrb5-3, libkrb5support0, liblz4-1, liblzma5, libmd0, libmount1, libncursesw6, libnsl2, libogg0, libopenal1, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.9, libsdl1.2debian, libselinux1, libslang2, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libtinfo6, libtirpc3, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwrap0, libx11-6, libxau6, libxcb-render0, libxcb-shm0, libxcb1, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxt6, libxxf86vm1, libzstd1, zlib1g, curl | wget, ca-certificates
 Provides: vegastrike
 Filename: pool/testing/Vega-Strike_v0.8.0-alpha5-py3-LEGACY-Debian-bullseye_x86_64.deb
-Size: 3228
-SHA256: 814b5cef717af40019e0105948b69862e48599533aeb2f05b606933f816fc58f
+Size: 3234
+SHA256: a5b84a2f9d39904fe8659f8605767d188c2af3a230aeeb854fd467dc22c766b2
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -522,12 +522,12 @@ Package: vega-strike
 Version: 0.8.0~alpha3-543b3fb719000c1bafe7ace3abd42247460d7470
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 416651
 Depends: freeglut3, libasound2, libasyncns0, libatk-bridge2.0-0, libatk1.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcaca0, libcairo-gobject2, libcairo2, libcom-err2, libdatrie1, libdbus-1-3, libepoxy0, libexpat1, libffi7, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgssapi-krb5-2, libgtk-3-0, libharfbuzz0b, libice6, libicu67, libjpeg62-turbo, libk5crypto3, libkeyutils1, libkrb5-3, libkrb5support0, liblz4-1, liblzma5, libmd0, libmount1, libncursesw6, libnsl2, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.9, libsdl1.2debian, libselinux1, libslang2, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libtinfo6, libtirpc3, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwrap0, libx11-6, libxau6, libxcb-render0, libxcb-shm0, libxcb1, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxt6, libxxf86vm1, libzstd1, zlib1g, curl | wget, ca-certificates
 Provides: vegastrike
 Filename: pool/testing/Vega-Strike_0.8.0-alpha3-543b3fb719000c1bafe7ace3abd42247460d7470-py3-GLVND-Debian-bullseye_x86_64.deb
-Size: 3294
-SHA256: b378ffdee7b899cfcdc16d1e5f101790efb37e7b7baf5d2ca045e53701a5ed2c
+Size: 3300
+SHA256: bff41a225af7b93b79542dff553eb4bd54cf91f3b7f4b0685688798e32acdb03
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -542,12 +542,12 @@ Package: vega-strike
 Version: 0.8.0~alpha2
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 416545
 Depends: freeglut3, libasound2, libasyncns0, libatk-bridge2.0-0, libatk1.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.74.0, libboost-chrono1.74.0, libboost-date-time1.74.0, libboost-filesystem1.74.0, libboost-log1.74.0, libboost-python1.74.0, libboost-regex1.74.0, libboost-system1.74.0, libboost-thread1.74.0, libbrotli1, libbsd0, libc6, libcaca0, libcairo-gobject2, libcairo2, libcom-err2, libdatrie1, libdbus-1-3, libepoxy0, libexpat1, libffi7, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgssapi-krb5-2, libgtk-3-0, libharfbuzz0b, libice6, libicu67, libjpeg62-turbo, libk5crypto3, libkeyutils1, libkrb5-3, libkrb5support0, liblz4-1, liblzma5, libmd0, libmount1, libncursesw6, libnsl2, libogg0, libopenal1, libopengl0, libopus0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.9, libsdl1.2debian, libselinux1, libslang2, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libtinfo6, libtirpc3, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwrap0, libx11-6, libxau6, libxcb-render0, libxcb-shm0, libxcb1, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxt6, libxxf86vm1, libzstd1, zlib1g, curl | wget, ca-certificates
 Provides: vegastrike
 Filename: pool/testing/Vega-Strike_v0.8.0-alpha2-py3-GLVND-Debian-bullseye_x86_64.deb
-Size: 3234
-SHA256: 71988433bcf4bd29af64b5ce46e2806de8bc9ca97fc433b9665790e3735ba891
+Size: 3238
+SHA256: 2345fa0ecee8fdd69369b73a30f5a2b40adecd79444705e55b6a7b954e4d8f1d
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -562,12 +562,12 @@ Package: pwcu
 Version: 0.10.0
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 576306
 Depends: vega-strike, curl | wget, ca-certificates
 Provides: vs-pwcu-privateer
 Filename: pool/testing/pwcu_0.10.0-alpha2.deb
-Size: 2542
-SHA256: ebc0433194036d247d28b9c35bed8e30a2ea6536cf922f9767509bcd02ba08f7
+Size: 2546
+SHA256: 8b8def4f68eb944d72fb38f9b672cb30041eafde57868f6870e5d5d439609261
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -582,12 +582,12 @@ Package: pwcu
 Version: 0.8.1
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 573858
 Depends: vega-strike, curl | wget, ca-certificates
 Provides: vs-pwcu-privateer
 Filename: pool/testing/pwcu_0.8.1.deb
-Size: 2526
-SHA256: 85d9d7671b278c29d8df759b128c57f8d8c59c61688a8b3fb283b74b4149c185
+Size: 2532
+SHA256: 2f0dec190fdc9e36f95a3268b79651fc7a1d66fdc79ea469d9c9cad7ccb534e8
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org

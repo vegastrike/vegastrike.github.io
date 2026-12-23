@@ -5,14 +5,14 @@ Codename: victoria
 Components: main testing
 Architectures: amd64
 Description: Vega Strike Official Packages for Ubuntu (victoria)
-Date: Wed, 23 Dec 2026 21:07:15 UTC
+Date: Wed, 23 Dec 2026 21:41:22 UTC
 MD5Sum:
- 892da163a6347aa551c48db4d14972eb 9083 main/binary-amd64/Packages
- ab5bae02015294665552379e01211935 1626 main/binary-amd64/Packages.gz
- a43811c3f30b9f9de3da18b7ed3fb089 36808 testing/binary-amd64/Packages
- d953c6dafd347b1f896d11753db201e2 2963 testing/binary-amd64/Packages.gz
+ ff5eff6921084acc370e905a1d6be732 9129 main/binary-amd64/Packages
+ 7c174b3a013840534586e8e42c9ce938 1661 main/binary-amd64/Packages.gz
+ fb16308bd6714f6e42649a4c54369efd 36953 testing/binary-amd64/Packages
+ 115089c077be43e83049a13d80ddc4e4 3043 testing/binary-amd64/Packages.gz
 SHA256:
- a9ecc2c81688ba08019f7a818356d04465c1704365f285f1fb3304b789ab4f99 9083 main/binary-amd64/Packages
- cf7859458bd2c87ad152e83af293932271235e98d30431c5f4872c9ab92f4444 1626 main/binary-amd64/Packages.gz
- 8af3cfc04278bce7e0b8e5cb5e0d250067747e8c56614c89ade2ac46671b99e6 36808 testing/binary-amd64/Packages
- 58e47c10e85f61287fee53e5c7379e738fc94132e9555552adcae75179ae2307 2963 testing/binary-amd64/Packages.gz
+ 82e29e06ad379b3f07d37b1d1ecbaee6622bf0c4ab0d458948715aad3a657c93 9129 main/binary-amd64/Packages
+ 9feb45cee3a514963f123eb9d79443a157fff3c67e9b917757b75413a054f6c5 1661 main/binary-amd64/Packages.gz
+ 6b82532ae8f0c3518ac09cc3854c1b21cb71eb756776e71598ae83063d863367 36953 testing/binary-amd64/Packages
+ 007fc6a1b68c0ac9e29887acda259738b754bc4e4ff4fb5f62686255b7d9499f 3043 testing/binary-amd64/Packages.gz

@@ -930,6 +930,7 @@ def build_deb_downloader_stub(
     suggests="",
     conflicts="",
     replaces="",
+    upstream_installed_size_kb=0,
 ):
     """
     Pure-Python deterministic .deb downloader meta-package builder.
@@ -954,7 +955,8 @@ def build_deb_downloader_stub(
     ]
     data_tar_gz = _build_tar_gz_deterministic(data_entries)
 
-    installed_size_kb = max(1, (len(doc_bytes) + 1023) // 1024)
+    stub_installed_size_kb = max(1, (len(doc_bytes) + 1023) // 1024)
+    installed_size_kb = stub_installed_size_kb + max(0, int(upstream_installed_size_kb))
     postinst_str, prerm_str = _build_installer_scripts(
         pkg_id=pkg_id,
         pkg_type="deb",
@@ -1158,6 +1160,7 @@ def build_rpm_downloader_stub(
     download_url,
     expected_sha256,
     display_name,
+    upstream_installed_size_bytes=0,
 ):
     """
     Pure-Python deterministic RPM v3.0/v4 downloader meta-package builder (for openSUSE Zypper).
@@ -1215,6 +1218,7 @@ def build_rpm_downloader_stub(
     prov_flags = [_rpm_str_to_flags(p_ent.get("flags")) for p_ent in provides_entries]
     prov_vers = [_format_rpm_evr(p_ent) for p_ent in provides_entries]
 
+    total_installed_size = len(doc_bytes) + max(0, int(upstream_installed_size_bytes))
     main_tags = [
         (100, 8, ["C"]),  # HEADERI18NTABLE
         (1000, 6, pkg_name),
@@ -1224,7 +1228,7 @@ def build_rpm_downloader_stub(
         (1005, 9, [description]),
         (1006, 4, build_time),
         (1007, 6, "vegastrike.org"),
-        (1009, 4, len(doc_bytes)),
+        (1009, 4, min(total_installed_size, 0xFFFFFFFF)),
         (1011, 6, "Vega Strike"),
         (1014, 6, license_str),
         (1015, 6, "Vega Strike Team"),
@@ -1309,7 +1313,7 @@ def build_rpm_downloader_stub(
     header_end = header_start + len(main_header)
     rpm_bytes = lead + sig_header + sig_pad + header_plus_payload
     _write_if_changed(output_path, rpm_bytes)
-    return len(rpm_bytes), hashlib.sha256(rpm_bytes).hexdigest(), header_start, header_end, len(doc_bytes), len(cpio_bytes)
+    return len(rpm_bytes), hashlib.sha256(rpm_bytes).hexdigest(), header_start, header_end, total_installed_size, len(cpio_bytes)
 
 def generate_rpm_repodata(output_dir, packages_list, meta_cache=None, allow_empty=False, use_meta_stubs=False):
     """
@@ -1422,6 +1426,7 @@ def generate_rpm_repodata(output_dir, packages_list, meta_cache=None, allow_empt
                 download_url=p["download_url"],
                 expected_sha256=p["sha256"] or "0" * 64,
                 display_name=p["display_name"],
+                upstream_installed_size_bytes=installed_size,
             )
             url = f"pool/{stub_filename}"
 
@@ -1586,6 +1591,7 @@ def generate_deb_repository(output_dir, suite, components_pkgs, distro_label="De
                 if active_pool_paths is not None:
                     active_pool_paths.add(os.path.abspath(stub_abs_path))
 
+                upstream_installed_kb = int(meta["installed_size"]) if str(meta.get("installed_size") or "").isdigit() else max(1, (p["size"] + 1023) // 1024)
                 size, sha256, installed_size = build_deb_downloader_stub(
                     output_path=stub_abs_path,
                     pkg_name=deb_pkg,
@@ -1603,6 +1609,7 @@ def generate_deb_repository(output_dir, suite, components_pkgs, distro_label="De
                     suggests=meta.get("suggests") or "",
                     conflicts=meta.get("conflicts") or "",
                     replaces=meta.get("replaces") or "",
+                    upstream_installed_size_kb=upstream_installed_kb,
                 )
 
                 entry = [

@@ -5,14 +5,14 @@ Codename: questing
 Components: main testing
 Architectures: amd64
 Description: Vega Strike Official Packages for Ubuntu (questing)
-Date: Wed, 23 Dec 2026 21:07:15 UTC
+Date: Wed, 23 Dec 2026 21:41:22 UTC
 MD5Sum:
- 5fb88ec9d696f7865395e5d6eb2c4a5b 4619 main/binary-amd64/Packages
- 975418fdc9ce982d3565cd60255ed2d5 839 main/binary-amd64/Packages.gz
- dec8505e979db5c90603cad5809f6f9d 14467 testing/binary-amd64/Packages
- 2ae3885459af073b75e3745909f86317 2245 testing/binary-amd64/Packages.gz
+ 6f6f9fd54be4bf4c5e25fa2c30472fb8 4655 main/binary-amd64/Packages
+ d6e71f14ea2d7bf6787d0ef5015185aa 864 main/binary-amd64/Packages.gz
+ 595a0524f6ff9f07d9d36a6894958fdf 14562 testing/binary-amd64/Packages
+ 0e5cf3990174f88159653179a437064b 2304 testing/binary-amd64/Packages.gz
 SHA256:
- 504bad893f896751ab63145266f03ea145b022d29c3e07a5388ac465ea506a36 4619 main/binary-amd64/Packages
- 6f590322cfa816daed765829bda6889999ffdc711e2c9a36c5421fa4b3eb1256 839 main/binary-amd64/Packages.gz
- c5292efa9d5eb572f7442c029395090a3882ee303795a8c88436041cba69a065 14467 testing/binary-amd64/Packages
- c4c0d34664a4210ffe28d2142dd16f84e3e56103f04fcbde8adff56498ee7fc0 2245 testing/binary-amd64/Packages.gz
+ 5a76b2739ac8835bbafc7ccddd856f264b19bd7932e49955257593e9bcecb6ff 4655 main/binary-amd64/Packages
+ 3e6f7684313c6d34fea1f4d927d2efe34691d81e15c07306627056030358f74d 864 main/binary-amd64/Packages.gz
+ 465ed78321d6b64ce10522452f4a79d4331354f419dcda86ae8d02469b76fe96 14562 testing/binary-amd64/Packages
+ e2a4f200c9f7b6b454b243bc0edd6f72b0cfb651ecfe3c53b1d2efda96ba89c0 2304 testing/binary-amd64/Packages.gz

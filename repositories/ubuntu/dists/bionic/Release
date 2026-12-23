@@ -5,14 +5,14 @@ Codename: bionic
 Components: main testing
 Architectures: amd64
 Description: Vega Strike Official Packages for Ubuntu (bionic)
-Date: Wed, 23 Dec 2026 21:07:15 UTC
+Date: Wed, 23 Dec 2026 21:41:21 UTC
 MD5Sum:
- 0b9219d1bb98136b3883c16ae4888dc1 8706 main/binary-amd64/Packages
- a36627e196d434c36a18616408f2e957 1704 main/binary-amd64/Packages.gz
- 6d3e9a4e904bde8a872112a54e860a15 26975 testing/binary-amd64/Packages
- 19e79ff5fde389815d0823ac35071df2 2808 testing/binary-amd64/Packages.gz
+ b8b8c21078e110fe93aea6ac2f6f7715 8755 main/binary-amd64/Packages
+ e3fc2a395d5390d68d9d1224aff94fa3 1750 main/binary-amd64/Packages.gz
+ e006d0930915a6bf539e83abba707a6e 27103 testing/binary-amd64/Packages
+ c9b3115adbd91f97ea069742f56b81e8 2882 testing/binary-amd64/Packages.gz
 SHA256:
- 7b5eb5f90eb28403f57a0fa942fd8c037a6b8c782dc4927eec58cc6e10f0c7aa 8706 main/binary-amd64/Packages
- 5159cd47571d3286ed6df215a54865acd92fdee3e513b0b2bc9387f9d64787ed 1704 main/binary-amd64/Packages.gz
- 52382f14020880a8f809e219705588fdfc36db9a6e3b0ce355466cec0b2ed9f9 26975 testing/binary-amd64/Packages
- be85864c54bb16ddf8860a822aa509cd694da7178ed702345b1c1c8ead69a0b0 2808 testing/binary-amd64/Packages.gz
+ 78714ec2c1e1b3aef6cb34a6a6c7b78e91394b850595a87f10063103c7416775 8755 main/binary-amd64/Packages
+ 53a992668c4b92d661f2d57d7ffacd99c6e1edd55df91d01f63f33edc92ee54a 1750 main/binary-amd64/Packages.gz
+ 872d4e26f389a5097ca18641cad2b0907e5d3d13638cb2b0d7e7ca64d877116c 27103 testing/binary-amd64/Packages
+ 5081dff760e648a2b3b2e63e31a167e0580ff09b8abac12d64685b8401b6b727 2882 testing/binary-amd64/Packages.gz

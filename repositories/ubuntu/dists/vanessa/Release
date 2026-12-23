@@ -5,14 +5,14 @@ Codename: vanessa
 Components: main testing
 Architectures: amd64
 Description: Vega Strike Official Packages for Ubuntu (vanessa)
-Date: Wed, 23 Dec 2026 21:07:15 UTC
+Date: Wed, 23 Dec 2026 21:41:22 UTC
 MD5Sum:
- 1131e94cef1b1edba69efa81c9ee1899 9081 main/binary-amd64/Packages
- 6cfb9efeef5422892b94e426f6eeee79 1625 main/binary-amd64/Packages.gz
- c2edc41aedb67134591760a570096f9c 54499 testing/binary-amd64/Packages
- 3f51d9780988e6b7859e36bacee36480 3504 testing/binary-amd64/Packages.gz
+ c35ec79ed8406929c5b561917951271e 9127 main/binary-amd64/Packages
+ eb783fe964322726b0f7e960f187cf6a 1661 main/binary-amd64/Packages.gz
+ ec7a5ccc9ef3c64eb6011fdd4a5f548c 54684 testing/binary-amd64/Packages
+ 0f66887d9e6f7f9ce84d92828052ae72 3588 testing/binary-amd64/Packages.gz
 SHA256:
- 9c0b1e833b714f81f8c17ac78b50cecc3b14473a9540682df2efb47f01a7b6c7 9081 main/binary-amd64/Packages
- e13b7fe2fb5da06807a7207b75a0681d6cf155fc77eef10a468095741596f7a6 1625 main/binary-amd64/Packages.gz
- 05f343826a2e6225e98f9a9b6f7fa19ffa6d946efcc8c033dce418a47d359bf8 54499 testing/binary-amd64/Packages
- bb45ebd8191416a0cd41280ce7548a42291bbcdd5209ecbeaf123f98e26b51d8 3504 testing/binary-amd64/Packages.gz
+ deaf8689b8de81698f46e448572a4f0d7a2ae29943e494888f9356fa71ee7d16 9127 main/binary-amd64/Packages
+ 5a3da712e7c347370278c68824a4dfd7ce4698e3c9c73e61f125751e00badc70 1661 main/binary-amd64/Packages.gz
+ 1cbe0df8e0aa4437ee95be874325032cb1fe76e047c1548c08b7940f8adf8630 54684 testing/binary-amd64/Packages
+ ddd806973feb16aaf1a5a85028388b8d1e6e9c92a737b914cb78997d414d282c 3588 testing/binary-amd64/Packages.gz

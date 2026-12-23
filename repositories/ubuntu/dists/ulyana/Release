@@ -5,14 +5,14 @@ Codename: ulyana
 Components: main testing
 Architectures: amd64
 Description: Vega Strike Official Packages for Ubuntu (ulyana)
-Date: Wed, 23 Dec 2026 21:07:15 UTC
+Date: Wed, 23 Dec 2026 21:41:22 UTC
 MD5Sum:
- ef585902436b3930778bc82c2a23eef2 6734 main/binary-amd64/Packages
- bf8e885c4996f2a4d21b6b7b61c6e587 1513 main/binary-amd64/Packages.gz
- 8d5b7723860b3fcf4288ccc60c50453b 41846 testing/binary-amd64/Packages
- 4a9a10fc2e7ec908307c3844d187faff 3159 testing/binary-amd64/Packages.gz
+ 66407b2c24280359e5190cb25abef747 6775 main/binary-amd64/Packages
+ aec3f1f9331b8a6ed7b629651a67bdfa 1547 main/binary-amd64/Packages.gz
+ 06a1ad69fbfb7d2ca1a6fbedbf6e834e 42006 testing/binary-amd64/Packages
+ 34185e822e8bed0a5d34b4669a1027de 3246 testing/binary-amd64/Packages.gz
 SHA256:
- a250bccddc4f09f48b2951a8cd6545e8f94303a6323c275bf0e1dcfad67e7327 6734 main/binary-amd64/Packages
- 844d7e106b495cc040d4ed24b7fbb0968db333d1f937297e0f0082d291d260d6 1513 main/binary-amd64/Packages.gz
- 5afc5976d2dd7f8f939f4ac4bb71f43518eaf57a72fae90507befcb46009b852 41846 testing/binary-amd64/Packages
- d7744e042b41d82cbd535a7274639c93d546131598be753baf29a854befc4e85 3159 testing/binary-amd64/Packages.gz
+ 9c42e965cab469151c1047adedbe61a23b6c1cf2e7ffbab32e304e8733a69954 6775 main/binary-amd64/Packages
+ 98e776b1d0ecb6f9b16a3e5aec4f1b33b2c9818172156e9ecac238f15692b0b8 1547 main/binary-amd64/Packages.gz
+ 430a3e628bacd0fbd7fad9de93529e2141b3e0d802ba99166497a9753e2144cd 42006 testing/binary-amd64/Packages
+ 9135ad08752330eccc87ea7186a5f6676a890eaa63896f7605060f16a65af8c9 3246 testing/binary-amd64/Packages.gz

@@ -5,14 +5,14 @@ Codename: focal
 Components: main testing
 Architectures: amd64
 Description: Vega Strike Official Packages for Ubuntu (focal)
-Date: Wed, 23 Dec 2026 21:07:15 UTC
+Date: Wed, 23 Dec 2026 21:41:21 UTC
 MD5Sum:
- 44ce09f4d43a56c4870ca189ffa12547 7822 main/binary-amd64/Packages
- 4b17f16963e9c6ad1b6416e8d345740d 1664 main/binary-amd64/Packages.gz
- 4026033291dca24a07c878e77bf19a18 42892 testing/binary-amd64/Packages
- 56b261c655db1466438117e5c0eabb28 3291 testing/binary-amd64/Packages.gz
+ 4623d4d78e4f5c3ea0ed7170657056c0 7868 main/binary-amd64/Packages
+ f514c99997a00136bbdb0ffdc08fe9c7 1704 main/binary-amd64/Packages.gz
+ ad7dfed88e8d6c8fedebd5c6acca4a73 43057 testing/binary-amd64/Packages
+ f53d8f56e822ed0c3d92134b45748a77 3396 testing/binary-amd64/Packages.gz
 SHA256:
- a390ed6c3c559c25bbcfbf2dfb6585b87e9b90a28c0e78061b8d41d8cf26939b 7822 main/binary-amd64/Packages
- 508d904f69e88e46e190e235a84f0c65d93f15a8f507d329d3ab7b34cd7b03c6 1664 main/binary-amd64/Packages.gz
- 975c2f5621f9f261bd9712f6caf2020d87badc486ba4b6d4869f593c73f91b88 42892 testing/binary-amd64/Packages
- 1a0b9a41d5617c478c02cfe2b7814c48f1edd3d85ef2d50d27279f80de52e094 3291 testing/binary-amd64/Packages.gz
+ 30844f48b2b8316606f79aef6daee887d2aeef1fbba946ce20b0d3c5178865cb 7868 main/binary-amd64/Packages
+ f32ac1b080d4b0d8b793396c382fe08fdec6dbdf6a6a388400d1a82f8e383efd 1704 main/binary-amd64/Packages.gz
+ 7192f433de294a498b8581a9bc31d51835b71759219470cd96db30db4747ac01 43057 testing/binary-amd64/Packages
+ c805f344e2a4767afbd6fa8dfe01a234aa8e201ab2de5e0c931ad9b99ac17695 3396 testing/binary-amd64/Packages.gz

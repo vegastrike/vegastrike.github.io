@@ -5,14 +5,14 @@ Codename: buster
 Components: main testing
 Architectures: amd64
 Description: Vega Strike Official Packages for Debian (buster)
-Date: Wed, 23 Dec 2026 21:07:15 UTC
+Date: Wed, 23 Dec 2026 21:41:21 UTC
 MD5Sum:
- 1d3b1d4097584c26221c422e66d52712 7864 main/binary-amd64/Packages
- cba329b54b27422d54cbb105faae0fed 1639 main/binary-amd64/Packages.gz
- 55b0a5f53a0378671eb1d054d3ff7af8 30556 testing/binary-amd64/Packages
- 4c584b6cbd05ae42a9696f5d942368aa 2906 testing/binary-amd64/Packages.gz
+ c8ab387e45df010fcae125d759491996 7910 main/binary-amd64/Packages
+ bac12a48f0087c5fae4b395fa5e731ca 1673 main/binary-amd64/Packages.gz
+ 0ed44fbf6fcb1d2ab504649e47986793 30691 testing/binary-amd64/Packages
+ 79f9cbe9a1e35bb31df7da54c9de055d 2978 testing/binary-amd64/Packages.gz
 SHA256:
- b3a689ebe20c096130aacd26bf12ba1f3c06c597eeb4e611da513cd4b440d55e 7864 main/binary-amd64/Packages
- c4a629a9cb7656d94a403d2f95fb1d0316e773ce030720929cf1df4b9fd43cff 1639 main/binary-amd64/Packages.gz
- 276cfbf11f126215a34a14e69a437e8cdd15c84079e6ebbf5f602dc214dcf9a7 30556 testing/binary-amd64/Packages
- 3ec8733e7c99812b069a84c739b5fe835fb21aa8f9e3a837b3080c46d8664302 2906 testing/binary-amd64/Packages.gz
+ 6ff11e713380897b135a77ae49963e7ebb247ef07046e19535293a83a751a390 7910 main/binary-amd64/Packages
+ c1a29a014dd45a70a4f19fb8c64f8644c4e199fb4192e00b21ce2aab88f06e16 1673 main/binary-amd64/Packages.gz
+ f2289033ea35bf039a2e44fefc68663965b2a339a18407d19ca325d0030f86d7 30691 testing/binary-amd64/Packages
+ 42396830082c356bf1a221827ec901d2cc9f742b8bcaea0dd30a5f58edab5811 2978 testing/binary-amd64/Packages.gz

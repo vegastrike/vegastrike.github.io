@@ -2,12 +2,12 @@ Package: vsutcs
 Version: 0.9.1
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 1381206
 Depends: vega-strike, curl | wget, ca-certificates
 Provides: vegastrike-upon-the-coldest-sea
 Filename: pool/main/vsUTCS_v0.9.1.deb
-Size: 2518
-SHA256: ad0d8beac20373d209f9503ff87d7a80fc81a4186af3e35176615312c56473af
+Size: 2522
+SHA256: 88514772d8c6046d9b75510157123b3d4feb714ba66c8fa1146b138d64661bd1
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -22,12 +22,12 @@ Package: vsutcs
 Version: 0.9.0
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 1381080
 Depends: vega-strike, curl | wget, ca-certificates
 Provides: vegastrike-upon-the-coldest-sea
 Filename: pool/main/vsUTCS_v0.9.0.deb
-Size: 2516
-SHA256: 84ed44476ad7b2a58f9f2a397b85f940472332aba1bc6ec84b530104579c82bf
+Size: 2522
+SHA256: 5c532639942dcebe52c79e201162aa4fcf6f5219ddb7180a57695f5f627bbbc0
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -42,12 +42,12 @@ Package: vsutcs
 Version: 0.8.0
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 1378976
 Depends: vega-strike, curl | wget, ca-certificates
 Provides: vegastrike-upon-the-coldest-sea
 Filename: pool/main/vsUTCS_v0.8.0.deb
-Size: 2522
-SHA256: 424cfa64a4169fd3cfaaa950159382c9c4c25cf66ecdfe4f4e69b4b5592f6655
+Size: 2526
+SHA256: dbbf5ba664f69c80d16e3a9716e7026b76a3cc599d883492da6122983620825d
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -62,12 +62,12 @@ Package: vsutcs
 Version: 0.7.1
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 1378646
 Depends: vega-strike, curl | wget, ca-certificates
 Provides: vegastrike-upon-the-coldest-sea
 Filename: pool/main/vsUTCS_v0.7.1.deb
-Size: 2514
-SHA256: 172c97f29929ba62e2b33b1ca1a4c1303bff45042adb9c6557fa8626989dacc9
+Size: 2520
+SHA256: 1ef1da84995dab70fc60fce4ab2d1119ada02052ce6ed1c90ee21671b099d99c
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -82,12 +82,12 @@ Package: vsutcs
 Version: 0.7.0
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 1378646
 Depends: vega-strike, curl | wget, ca-certificates
 Provides: vegastrike-upon-the-coldest-sea
 Filename: pool/main/vsUTCS_v0.7.0.deb
-Size: 2518
-SHA256: 69f0a9c042829728df5b5353e7b1011bc8581b2a5771d5ca73f9eb72a9995184
+Size: 2522
+SHA256: 130f3107856308220de17fd3238f1d66710a1119765f4ed38baa44242438c8d8
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -102,12 +102,12 @@ Package: vsutcs
 Version: 0.6.2
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 1378607
 Depends: vega-strike, curl | wget, ca-certificates
 Provides: vegastrike-upon-the-coldest-sea
 Filename: pool/main/vsUTCS_v0.6.2.deb
-Size: 2518
-SHA256: 2b0c8684a5b39977737ecbe1040d11accd85f6941d6792e32e22251040259b7d
+Size: 2524
+SHA256: 93cb8b523497b0bc41187520a90b851325afbe286d940bd7d1c61e7004cee82a
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -122,12 +122,12 @@ Package: vega-strike
 Version: 0.8.0
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 483023
 Depends: freeglut3, libapparmor1, libasound2, libasyncns0, libatk-bridge2.0-0, libatk1.0-0, libatspi2.0-0, libblkid1, libboost-atomic1.71.0, libboost-chrono1.71.0, libboost-date-time1.71.0, libboost-filesystem1.71.0, libboost-log1.71.0, libboost-python1.71.0, libboost-regex1.71.0, libboost-system1.71.0, libboost-thread1.71.0, libbsd0, libc6, libcaca0, libcairo-gobject2, libcairo2, libdatrie1, libdbus-1-3, libepoxy0, libexpat1, libffi7, libflac8, libfontconfig1, libfreetype6, libfribidi0, libgcc-s1, libgcrypt20, libgdk-pixbuf2.0-0, libgl1, libglib2.0-0, libglu1-mesa, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgtk-3-0, libharfbuzz0b, libice6, libicu66, libjpeg62, liblz4-1, liblzma5, libmount1, libncursesw6, libogg0, libopenal1, libopengl0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpcre3, libpixman-1-0, libpng16-16, libpulse0, libpython3.8, libsdl1.2debian, libselinux1, libslang2, libsm6, libsndfile1, libsndio7.0, libstdc++6, libsystemd0, libthai0, libtinfo6, libuuid1, libvorbis0a, libvorbisenc2, libvorbisfile3, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwrap0, libx11-6, libxau6, libxcb-render0, libxcb-shm0, libxcb1, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxmu6, libxrandr2, libxrender1, libxt6, libxxf86vm1, zlib1g, curl | wget, ca-certificates
 Provides: vegastrike
 Filename: pool/main/Vega-Strike_v0.8.0-py3-GLVND-Ubuntu-focal_x86_64.deb
-Size: 3142
-SHA256: ab481fbae9df6666dabdaf3987e11e1025d8e35ffd7dcf3b54310409458a485a
+Size: 3146
+SHA256: 558768eadb4184a5612cc48e7a21c7fc9ca4e75ffa9946fc7b56530e0eb007a1
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -142,12 +142,12 @@ Package: vega-strike
 Version: 0.7.0
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 471611
 Depends: libpython2.7, libjpeg62, libpng16-16, freeglut3, libgtk-3-0, libvorbis0a, libopenal1, libsdl-gfx1.2-5, xdg-utils, libgl1, libopengl0, libboost-atomic1.67.0, libboost-chrono1.67.0, libboost-date-time1.67.0, libboost-filesystem1.67.0, libboost-log1.67.0, libboost-python1.67.0, libboost-regex1.67.0, libboost-system1.67.0, libboost-thread1.67.0, curl | wget, ca-certificates
 Provides: vegastrike
 Filename: pool/main/Vega-Strike_v0.7.0-py2-Ubuntu-focal_x86_64.deb
 Size: 2658
-SHA256: 414e5ed06e00a6752b21af83f418a904692193b46a2abcda394bbfad90f86c4a
+SHA256: adae6824df975979073f99ca893bd80f8ed3a2a6cd51b0d205490a08a21a6664
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org

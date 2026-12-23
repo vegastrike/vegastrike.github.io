@@ -2,12 +2,12 @@ Package: vsutcs
 Version: 0.10.0
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 1456820
 Depends: vega-strike, curl | wget, ca-certificates
 Provides: vegastrike-upon-the-coldest-sea
 Filename: pool/testing/vsUTCS_0.10.0-alpha3.deb
-Size: 2532
-SHA256: 38add07757f62e2b922546075557f322ada5ab12b1291ee05464880ecba157c3
+Size: 2534
+SHA256: 1061485bbbece7b3c120415312fd24b85dd29b83108ce239671823035b22bc29
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -22,12 +22,12 @@ Package: vsutcs
 Version: 0.9.1
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 1381206
 Depends: vega-strike, curl | wget, ca-certificates
 Provides: vegastrike-upon-the-coldest-sea
 Filename: pool/testing/vsUTCS_v0.9.1-beta3.deb
-Size: 2528
-SHA256: 1d3f028463b221b6713a4aacad112796a184a15be4fc7b7c42e5422a0af79a40
+Size: 2532
+SHA256: ac61aff186b79dbe8912e968a7f28a9130bc2d849eb4a425068f3994231a76f5
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -42,12 +42,12 @@ Package: vsutcs
 Version: 0.9.0
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 1381080
 Depends: vega-strike, curl | wget, ca-certificates
 Provides: vegastrike-upon-the-coldest-sea
 Filename: pool/testing/vsUTCS_v0.9.0-beta2.deb
-Size: 2528
-SHA256: c4b9cba746bcfdfcb81bc77164fd2e83693cfc54623fe49e65b246f2163f5d75
+Size: 2534
+SHA256: beb1903bb0bed9ae306fdf73382106a163f9253418dc204ecef7f6ac78e40fdc
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -62,12 +62,12 @@ Package: vsutcs
 Version: 0.8.1~beta1
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 1378976
 Depends: vega-strike, curl | wget, ca-certificates
 Provides: vegastrike-upon-the-coldest-sea
 Filename: pool/testing/vsUTCS_v0.8.1-beta1.deb
-Size: 2536
-SHA256: 11965b9127b1795bf5605ea1d9dd62b2159a1bfaa2f194944ea0663cb8092f29
+Size: 2540
+SHA256: b43ce723f85db1003e2ec99ccba900cf6e282dd3577ce645df50b340f61a9ac5
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -82,12 +82,12 @@ Package: vsutcs
 Version: 0.8.0~beta1
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 1378976
 Depends: vega-strike, curl | wget, ca-certificates
 Provides: vegastrike-upon-the-coldest-sea
 Filename: pool/testing/vsUTCS_v0.8.0-beta1.deb
-Size: 2538
-SHA256: bf578efe71f06bf969c57d682c99f49733d0e32437f32faba8e4c5897e5c4e86
+Size: 2542
+SHA256: 83d8457a23df1427fbb24befc0c5a27ea0a12ea80f041dd7271aa12533ba0cc5
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -102,12 +102,12 @@ Package: vsutcs
 Version: 0.8.0~alpha2
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 1378976
 Depends: vega-strike, curl | wget, ca-certificates
 Provides: vegastrike-upon-the-coldest-sea
 Filename: pool/testing/vsUTCS_v0.8.0-alpha2.deb
-Size: 2538
-SHA256: b9b5a9a29b7d2d66642c67cd9c6c4b402cf3be2148ff8e76fd33b593a3d07fd4
+Size: 2544
+SHA256: 855f332287cd654c4ab9cf1d96fcb4497bee9f9ca0da335209de89bb2ba310cf
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -122,12 +122,12 @@ Package: vsutcs
 Version: 0.8.0
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 1378976
 Depends: vega-strike, curl | wget, ca-certificates
 Provides: vegastrike-upon-the-coldest-sea
 Filename: pool/testing/vsUTCS_v0.8.0-alpha1.deb
-Size: 2530
-SHA256: e71e024495175a979861d073f314541516a6006af6382558d48580f122c5c36f
+Size: 2534
+SHA256: b41af74ce77161755554d3bad0342dd4d5b409a12ccac1674cd373152f341555
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -142,12 +142,12 @@ Package: vsutcs
 Version: 0.7.1
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 1378646
 Depends: vega-strike, curl | wget, ca-certificates
 Provides: vegastrike-upon-the-coldest-sea
 Filename: pool/testing/vsUTCS_v0.7.1-beta1.deb
-Size: 2530
-SHA256: 41559c853b6ff04ac12f3ec2599d7c9c86e2f17b391fc7df4e2cb9e03d636ed2
+Size: 2536
+SHA256: 442806e7db8003e062f24975be14dda063d07edef62b39e2247a49beae5dae9f
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -162,12 +162,12 @@ Package: vsutcs
 Version: 0.7.0
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 1378646
 Depends: vega-strike, curl | wget, ca-certificates
 Provides: vegastrike-upon-the-coldest-sea
 Filename: pool/testing/vsUTCS_v0.7.0-beta4.deb
-Size: 2530
-SHA256: e73bb49cad3ac485f063bb36f2676dfb8596703a402e8c029403356d8c27ea9b
+Size: 2536
+SHA256: 95e9b8e90e87e7c10ee6b49d4921a6022f2385f8700505988a349bd8a3279e16
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -182,12 +182,12 @@ Package: vsutcs
 Version: 0.6.0
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 1378607
 Depends: vega-strike, curl | wget, ca-certificates
 Provides: vegastrike-upon-the-coldest-sea
 Filename: pool/testing/vsUTCS_v0.6.1.deb
-Size: 2522
-SHA256: b75cbe400b592b5280307a00df3362a60ab27499391eabb164561a5edb4e6fc7
+Size: 2528
+SHA256: b72279ea2b8856a7217028dbc73b2605a305739b8907c55944439987090485d9
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -202,12 +202,12 @@ Package: vsubp
 Version: 0.1.3
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 136887
 Depends: vega-strike, curl | wget, ca-certificates
 Provides: vsu-black-paralysis
 Filename: pool/testing/vsubp_0.1.3.deb
-Size: 2480
-SHA256: b593809506a4cf359894f1dcb5cf126bb085580a64b0333c0a38942f0a7caef8
+Size: 2488
+SHA256: a8d70fc57213c81d08ca9f95e85a8b0520a251679da08d19af961d138951de66
 Section: games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -222,12 +222,12 @@ Package: vsubp
 Version: 0.1.2
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 136923
 Depends: vega-strike, curl | wget, ca-certificates
 Provides: vsu-black-paralysis
 Filename: pool/testing/vsubp_0.1.2.deb
-Size: 2486
-SHA256: b400755122b0291cdfee27ccf58a9095e8177b77d0e925a33a34bb0ddde0c44e
+Size: 2490
+SHA256: 2c3757c74edf2bec91e5a105329ffc48b652ee6159ae03934d4a7001ceeec419
 Section: games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -242,12 +242,12 @@ Package: vsubp
 Version: 0.1.1
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 136923
 Depends: vega-strike, curl | wget, ca-certificates
 Provides: vsu-black-paralysis
 Filename: pool/testing/vsubp_v0.1.1.deb
-Size: 2486
-SHA256: 8afb7218ea4eb8b7a5802a1cf963705cc82a5c8e706bf6a37592b3a070f15a8f
+Size: 2490
+SHA256: c5b423ba0855b022bb8c576aeac264af3721b851621af5a22af360ea3fc6b34f
 Section: games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -262,12 +262,12 @@ Package: vsubp
 Version: 0.1.0
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 136923
 Depends: vega-strike, curl | wget, ca-certificates
 Provides: vsu-black-paralysis
 Filename: pool/testing/vsubp_v0.1.0.deb
-Size: 2482
-SHA256: 871843a241a8aa25bc487397f57baa5c20042c1f1f20ea1f834b5b9181411961
+Size: 2488
+SHA256: 945c684596eec9adb31711a4ce04068661584e671f1f7ba76e72ff5b44961ea8
 Section: games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -282,12 +282,12 @@ Package: vega-strike
 Version: 0.11.0~alpha2
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 253137
 Depends: libpython3.13, libjpeg62-turbo, libpng16-16, freeglut3, libgtk-3-0, libvorbis0a, libopenal1, libsdl3-0, libsdl3-image0, xdg-utils, libgl1, libopengl0, libboost-atomic1.83.0, libboost-chrono1.83.0, libboost-date-time1.83.0, libboost-filesystem1.83.0, libboost-log1.83.0, libboost-python1.83.0, libboost-regex1.83.0, libboost-thread1.83.0, libboost-json1.83.0, libboost-program-options1.83.0, curl | wget, ca-certificates
 Provides: vegastrike
 Filename: pool/testing/Vega-Strike_v0.11.0-alpha2-GLVND-Debian-trixie_x86_64.deb
-Size: 2702
-SHA256: 5780cc500f5c27686b6c591e4ee4dcb2269fff390cdafc29c84a588c125f52e2
+Size: 2704
+SHA256: 4e1a4f5a8ec1c1ed0fcbbb8065d4c5fbd29a5113095b35625d72c72227901d2c
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -302,12 +302,12 @@ Package: vega-strike
 Version: 0.10.0~alpha7
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 264052
 Depends: libpython3.13, libjpeg62-turbo, libpng16-16, freeglut3, libgtk-3-0, libvorbis0a, libopenal1, libsdl2-2.0-0, libsdl2-image-2.0-0, xdg-utils, libgl1, libopengl0, libboost-atomic1.83.0, libboost-chrono1.83.0, libboost-date-time1.83.0, libboost-filesystem1.83.0, libboost-log1.83.0, libboost-python1.83.0, libboost-regex1.83.0, libboost-thread1.83.0, libboost-json1.83.0, libboost-program-options1.83.0, curl | wget, ca-certificates
 Provides: vegastrike
 Filename: pool/testing/Vega-Strike_v0.10.0-alpha7-GLVND-Debian-trixie_x86_64.deb
-Size: 2706
-SHA256: 19d9c1fd27e81ffb486e17446b1a4fc16c265f17b933f6c67a461eceb44f2832
+Size: 2710
+SHA256: 18f3dfa1dd0bfd7652e80e6108414406cc45ed456efb898f296f7e283ad71b54
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -322,12 +322,12 @@ Package: vega-strike
 Version: 0.10.0~alpha6
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 263598
 Depends: libpython3.13, libjpeg62-turbo, libpng16-16, freeglut3, libgtk-3-0, libvorbis0a, libopenal1, libsdl2-2.0-0, libsdl2-image-2.0-0, xdg-utils, libgl1, libopengl0, libboost-atomic1.83.0, libboost-chrono1.83.0, libboost-date-time1.83.0, libboost-filesystem1.83.0, libboost-log1.83.0, libboost-python1.83.0, libboost-regex1.83.0, libboost-thread1.83.0, libboost-json1.83.0, libboost-program-options1.83.0, curl | wget, ca-certificates
 Provides: vegastrike
 Filename: pool/testing/Vega-Strike_v0.10.0-alpha6-GLVND-Debian-trixie_x86_64.deb
-Size: 2704
-SHA256: 11b4a969bf5c03a954b90ce22841b4c43ab00ba11d03ed8e4cb0e57d93885e76
+Size: 2708
+SHA256: eb28b27d5ab55e9b8e048cd7ac3fb48f96add2e3f918cd55d78901265e34388f
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -342,12 +342,12 @@ Package: vega-strike
 Version: 0.10.0~alpha3
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 485922
 Depends: libpython3.13, libjpeg62-turbo, libpng16-16, freeglut3, libgtk-3-0, libvorbis0a, libopenal1, libsdl2-2.0-0, libsdl2-image-2.0-0, xdg-utils, libgl1, libopengl0, libboost-atomic1.83.0, libboost-chrono1.83.0, libboost-date-time1.83.0, libboost-filesystem1.83.0, libboost-log1.83.0, libboost-python1.83.0, libboost-regex1.83.0, libboost-thread1.83.0, libboost-json1.83.0, libboost-program-options1.83.0, curl | wget, ca-certificates
 Provides: vegastrike
 Filename: pool/testing/Vega-Strike_v0.10.0-alpha3-GLVND-Debian-trixie_x86_64.deb
-Size: 2706
-SHA256: 37106b6bd7953b0e3dc8d03245583d76c5140bc14ad2c87c3ad47234bc716de6
+Size: 2710
+SHA256: 16b29b8ee82aab425e4e45f8020a580208113524eae25d55f11cadd1ce2fa4a4
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -362,12 +362,12 @@ Package: pwcu
 Version: 0.10.0
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 576306
 Depends: vega-strike, curl | wget, ca-certificates
 Provides: vs-pwcu-privateer
 Filename: pool/testing/pwcu_0.10.0-alpha2.deb
-Size: 2542
-SHA256: ebc0433194036d247d28b9c35bed8e30a2ea6536cf922f9767509bcd02ba08f7
+Size: 2546
+SHA256: 8b8def4f68eb944d72fb38f9b672cb30041eafde57868f6870e5d5d439609261
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
@@ -382,12 +382,12 @@ Package: pwcu
 Version: 0.8.1
 Architecture: amd64
 Maintainer: Vega Strike Development Team <maintainer@vega-strike.org>
-Installed-Size: 1
+Installed-Size: 573858
 Depends: vega-strike, curl | wget, ca-certificates
 Provides: vs-pwcu-privateer
 Filename: pool/testing/pwcu_0.8.1.deb
-Size: 2526
-SHA256: 85d9d7671b278c29d8df759b128c57f8d8c59c61688a8b3fb283b74b4149c185
+Size: 2532
+SHA256: 2f0dec190fdc9e36f95a3268b79651fc7a1d66fdc79ea469d9c9cad7ccb534e8
 Section: Amusements/Games
 Priority: optional
 Homepage: https://www.vega-strike.org
